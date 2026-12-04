@@ -8,7 +8,7 @@ Round S01-R1: common self-contained prompt in discussions/S01/ROUND_01_PROMPT.md
 | Grok | Received (owner label Groq) | PENDING |
 | Gemini | Received targeted consultation | Not mandatory |
 | Claude | Received targeted consultation | PENDING (final review last) |
-Next: independent delta-review S01 v0.2 by Grok xAI; first formal correction (1/3). v0.1 CHANGES_REQUIRED. Owner label GROQ needs clarification; Claude preliminary only. Candidate manifest after freeze. See audits/S01/v0.1-disposition.md and prompts/S01/SPEC_V0_2_GROK.md. No S02/RC2 changes.
+Next: independent delta-review S01 v0.2 by Grok xAI; first formal correction (1/3). v0.1 CHANGES_REQUIRED. Owner label GROQ needs clarification; Claude preliminary only. Candidate 35f62678ec861436dc3ecb9f2d364e5d8232dec6; SPEC blob 425d4fe335fe3faae2093d5c89ff43cb0af8cd2d; CANDIDATE_V0_2.md. See audits/S01/v0.1-disposition.md and prompts/S01/SPEC_V0_2_GROK.md. No S02/RC2 changes.
 
 R1 replies and comparison saved in discussions/S01. No final verdict, no actual scientific evaluation. Owner relay only; Gemini remains targeted consultant, Claude's preliminary input does not replace final audit.
 
@@ -53,3 +53,5 @@ S01 integrated v0.1 assembled; R01–R10/SR01–SR11 and carry-forwards integrat
 Formal candidate v0.1 commit aaee00da8ad8555cdb264059c4057c849a4f4099; tree ea9fc7c710ceb55a514faecaf6a8ebaf4eab3905; SPEC blob a73e6ab64ef1c915b47001962f239730fa7afd90; Grok request blob b1fd302b7cb2b6f96922c74b1159c5d391e6fff0; full pinned manifest CANDIDATE_V0_1.md. 10/10 unique R and 11/11 unique SR rows verified; main unchanged. Formal corrections used 0. Await Grok initial review; no ChatGPT PASS or Claude final review yet. Direct raw transfer to local TXT unavailable; pinned GitHub source is authoritative.
 
 v0.1 reviews received; 15 findings assessed and corrected in v0.2. Formal corrections 1/3. No final PASS, no empirical readiness or results.
+
+Frozen formal v0.2 35f62678ec861436dc3ecb9f2d364e5d8232dec6, SPEC 425d4fe335fe3faae2093d5c89ff43cb0af8cd2d, disposition 4eab5ee7204a2fd3784e589f8fd865bc24b4a844. Verified 10 R, 12 SR and 44 symmetric edges; no ambiguous R1–4 in normative body. Formal corrections 1/3. Await actual Grok xAI review; Claude final only after ChatGPT/Grok PASS. No local artifact verified.

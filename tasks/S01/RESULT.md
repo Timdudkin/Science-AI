@@ -48,3 +48,5 @@ Integrated S01 SPEC v0.1 candidate assembled. 10/10 R and 11/11 SR row presence,
 Frozen candidate aaee00da8ad8555cdb264059c4057c849a4f4099, SPEC blob a73e6ab64ef1c915b47001962f239730fa7afd90. Full manifest CANDIDATE_V0_1.md. Initial independent formal review by Grok pending; no final approvals. Main unchanged; download via pinned repository if local transfer unavailable.
 
 v0.1 CHANGES_REQUIRED, 15 findings assessed. First formal correction v0.2 (1/3). Claude preliminary; GROQ attribution unresolved. No formal acceptance, empirical results, readiness, main or RC2 changes.
+
+Frozen v0.2 candidate 35f62678ec861436dc3ecb9f2d364e5d8232dec6, SPEC 425d4fe335fe3faae2093d5c89ff43cb0af8cd2d. Full manifest CANDIDATE_V0_2.md. 10/12 rows, reciprocal mapping 44 edges checked; no thematic short IDs in normative body. Old REQUIREMENTS and main unchanged. Review pending; no empirical tests.
