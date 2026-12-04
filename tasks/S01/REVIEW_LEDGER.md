@@ -8,7 +8,7 @@ Round S01-R1: common self-contained prompt in discussions/S01/ROUND_01_PROMPT.md
 | Grok | Received (owner label Groq) | PENDING |
 | Gemini | Received targeted consultation | Not mandatory |
 | Claude | Received targeted consultation | PENDING (final review last) |
-Next: independent delta review of R4 v1.1 (SYNTHESIS_R4_V1_1.md). v1.0 Gemini/Grok SUPPORT, Claude/ChatGPT REVISE; six findings evaluated in SYNTHESIS_R4_V1_DISPOSITION.md. First bounded R4 correction, await all three same-version replies. No formal PASS, no implementation; R1/R2/R3 unchanged, RC2 frozen.
+Next: independent delta review of R4 v1.2 (SYNTHESIS_R4_V1_2.md). v1.1 Gemini/Grok SUPPORT, Claude/ChatGPT REVISE. Four findings assessed in SYNTHESIS_R4_V1_1_DISPOSITION.md. Second bounded R4 correction; await all three same-version replies. R1/R2/R3 unchanged, integration requirements for future SPEC, no formal PASS, implementation or RC2 changes.
 
 R1 replies and comparison saved in discussions/S01. No final verdict, no actual scientific evaluation. Owner relay only; Gemini remains targeted consultant, Claude's preliminary input does not replace final audit.
 
@@ -41,3 +41,5 @@ R4 independent comparison: separate statistical guarantees from access/compute q
 R4 synthesis: preallocated fixed confirmatory program and distinct budgets, crash-aware tokens and audit rerun without feedback, separate statistical/security/utility reports, full-cycle simulations and bounded novelty. R4 v1.0 frozen for review, no consensus or empirical results.
 
 R4 v1.1: line/program FWER allocation, partial overlap, nonrefundable default on invalidation, audit status/metadata and human disclosure controls. Frozen for review; no empirical results or agreement claimed.
+
+R4 v1.2: planned closure before audit, emergency quarantine of outstanding permits, transitive exposure lineage across Memory/Academy/contexts/weights, external-use audit. Frozen for review. No empirical results or consensus.
