@@ -1,0 +1,4 @@
+# S02 review ledger
+Base 9404ee0629d665fe42cd67bd05e9ccf598f20303; coordination 315c17969486c0b8f23ac984914c99208df3ca0b; contract pins 13/13 verified. Current phase Gate 0 documentary, R1 independent alternatives pending; no formal candidate, correction count 0/3. Owner approved initial feasibility scope under ADR-019, not DESIGN. No actual external response or reviewer selection assumed. Own critical draft specifications/S02/DESIGN.md before receiving colleagues' ideas.
+Open: S02-R1-01 actual admitted source/family inventory; S02-R1-02 independent roles/ethalon; S02-R1-03 precision/coverage/critical thresholds; S02-R1-04 baseline and measured resource; S02-R1-05 old training exposure; S02-R1-06 protected separation; S02-R1-07 source rights. All actual gates pending. R1 prompt prompts/S02/R1.md ready for coordinator; no actual external transmission from this branch. Claude final reserved. No source code or empirical tests; no protected data or spending. 
+
