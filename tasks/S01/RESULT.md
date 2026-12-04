@@ -26,3 +26,5 @@ R3 independent responses received; compared with frozen ChatGPT position, R3-01â
 R3 reciprocal critiques received and assessed (R3-C01â€“09); complete R3 v1.0 synthesis frozen for independent review. New chats supported. No accepted architecture, experiments, thresholds or RC2 changes.
 
 R3 v1.0 reviewed, REVISE from all; eight findings assessed. v1.1 frozen for first bounded delta review. No acceptance/implementation/thresholds. R1/R2 and RC2 unchanged.
+
+R3 v1.1 review: Gemini/Grok SUPPORT, Claude/ChatGPT REVISE; three Claude findings, one Gemini minor and one Grok residual assessed. v1.2 frozen for second bounded delta review. No SPEC acceptance, implementation, thresholds or RC2 changes.

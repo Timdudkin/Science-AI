@@ -8,7 +8,7 @@ Round S01-R1: common self-contained prompt in discussions/S01/ROUND_01_PROMPT.md
 | Grok | Received (owner label Groq) | PENDING |
 | Gemini | Received targeted consultation | Not mandatory |
 | Claude | Received targeted consultation | PENDING (final review last) |
-Next: delta review of integrated R3 v1.1 (SYNTHESIS_R3_V1_1.md), same complete context for new chats. All three v1.0 reviews REVISE; eight findings assessed in SYNTHESIS_R3_V1_DISPOSITION.md. First bounded R3 correction. Await all three, no formal PASS/implementation. R1/R2 v1.3 unchanged, RC2 frozen.
+Next: independent delta review of R3 v1.2 (SYNTHESIS_R3_V1_2.md), identical self-contained text. v1.1 Gemini SUPPORT, Grok SUPPORT, Claude REVISE, ChatGPT REVISE. Five findings/residuals evaluated in SYNTHESIS_R3_V1_1_DISPOSITION.md. Second bounded R3 correction. Await all three same-version responses; no formal PASS, no implementation. R1/R2 unchanged, RC2 frozen.
 
 R1 replies and comparison saved in discussions/S01. No final verdict, no actual scientific evaluation. Owner relay only; Gemini remains targeted consultant, Claude's preliminary input does not replace final audit.
 
@@ -31,3 +31,5 @@ R3 findings: separate logical claim/result and span, uncertain cohort overlap, n
 R3 synthesis: immutable raw/parsed artifacts, contextual claims/results, lazy comparison with actual versioned dependencies, query-scope/coverage guard for new evidence, versioned overlap and bitemporal history, requirement-linked minimality. No SQL/API, training or results. Peer review pending.
 
 R3 v1.1 frozen: complete versioned used-judgment dependencies, staged completeness, stable locators, entity scan, unresolved event guard and scoped watermark, lazy revalidation, mandatory coverage/cost metrics. No empirical evidence or thresholds.
+
+R3 v1.2 frozen for re-review: independent applicability proof, event lifecycle and ledger completeness, comparison admission, versioned revalidation cache and bounded scan. No empirical results or consensus.
