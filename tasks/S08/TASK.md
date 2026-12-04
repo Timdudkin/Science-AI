@@ -10,3 +10,6 @@ Manually verify base/pins, scoped diff, sources, model/method alternatives, full
 No money or dedicated CPU/GPU hours authorized. First conflict blocks affected action, report to coordinator; security/budget failure immediate stop. Preserve prior branch, no reset/merge. Any experiment leak/invalid key/unauthorized access blocks admission or invalidates run; keep attempts, never choose favourable seeds. Revert adapters to immutable M0 if permitted later.
 ## Audits
 See REVIEW_LEDGER; no formal S08 verdict, 0/3 formal corrections, historical partial R1 not a PASS. Claude last only after same-version ChatGPT and active independent PASS plus owner decision. Separate code/implementation audit. Queue one common packet via coordinator only, 10/day combined streams. No new task automatically after checkpoint.
+
+## R1/R2 completed — integrated documentary pre-design
+Main 55c2e005da4db03e259db623f0ed5e356179e9c4 original responses and coordinator comments read; own disposition and integrated DESIGN v0.3 + PARAMETERS + FEASIBILITY, exact snapshot package for independent audit. Gate 0 remains documentary; no executable approval, resource/role/rights unknown. Next independent critique of integrated candidate only; no repeated R1/R2. Coordinator dispatches, no uncoordinated sends. No new task.
