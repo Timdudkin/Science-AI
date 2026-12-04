@@ -1,0 +1,2 @@
+# ADR-019 collective review
+Independent critique of bounded parallel pilot S02→S06 + S08 A0. Check S01 §0/4/9 precedence, no scientific gate relaxation, separate paths/base/resources/closed data, serial integration, stop. Identify defect/alternative/test, not automatic assent. Grok (DeepSeek if unavailable): full documentary delta, Gemini optional targeted check. 150–250 words, SHA/read scope and PASS/CHANGES_REQUIRED/INSUFFICIENT_EVIDENCE. Claude last, no re-audit unchanged S01.
