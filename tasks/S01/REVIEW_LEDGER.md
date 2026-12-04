@@ -5,7 +5,9 @@ Round S01-R1: common self-contained prompt in discussions/S01/ROUND_01_PROMPT.md
 | Model | R1 proposal | Formal S01 verdict |
 |---|---|---|
 | ChatGPT | Recorded | PENDING |
-| Grok | Awaiting | PENDING |
-| Gemini | Awaiting targeted consultation | Not mandatory |
-| Claude | Awaiting targeted consultation | PENDING (final review last) |
-Next: collect independent replies, evaluate each proposal under §4.2 (problem/severity/solution/evidence/cost/test), resolve conflicts; use results to draft SPEC. Preserve R01–R10 and SR01–SR11, no code/training or changes to RC2. REQUIREMENTS remains preliminary until accepted S01.
+| Grok | Received (owner label Groq) | PENDING |
+| Gemini | Received targeted consultation | Not mandatory |
+| Claude | Received targeted consultation | PENDING (final review last) |
+Next: reciprocal critique R1. Owner explicitly requires that each peer receives ChatGPT's position and critiques it. Common self-contained ROUND_01_RECIPROCAL.md; exact original ChatGPT answer remains frozen. All three critique replies pending. Review each under §4.2, resolve material conflicts before R2 or drafting SPEC. Preserve R01–R10 and SR01–SR11, no code/training or changes to RC2. REQUIREMENTS remains preliminary until accepted S01.
+
+R1 replies and comparison saved in discussions/S01. No final verdict, no actual scientific evaluation. Owner relay only; Gemini remains targeted consultant, Claude's preliminary input does not replace final audit.
