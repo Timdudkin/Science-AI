@@ -1,0 +1,2 @@
+# Gemini — R4 independent proposal
+Конспект ответа владельца, не стенограмма. Exploration only, dev, sealed у custodian; exploratory_signal → registered_hypothesis → confirmed/refuted/inconclusive/invalidated. FWER/FDR/alpha-spending на dataset/family, одноразовый доступ по hash спецификации, exploration count. Ledger/anchor, fixed aggregates/error codes; unknown exposure consumes. Novelty unfound vs novel candidate, synthetic demo vs significant sealed vs external replication. Критерии журнал/бюджет/воспроизводимость/статусы, полный нулевой цикл. Не вердикт синтеза.

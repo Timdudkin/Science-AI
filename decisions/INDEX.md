@@ -20,8 +20,17 @@
 
 | ADR-015 | ACCEPTED (правило владельца) | [Критическая оценка идей и краткие ответы](ADR-015.md) |
 
-| ADR-016 | ACCEPTED (правило владельца) | [Grok вместо DeepSeek, остальные гейты сохранены](ADR-016.md) |
+| ADR-016 | ACCEPTED (основной аудитор; исключительность уточнена ADR-018) | [Grok вместо DeepSeek, остальные гейты сохранены](ADR-016.md) |
 
 | ADR-017 | ACCEPTED (правило владельца) | [Gemini — точечный консультант; три обязательных аудитора](ADR-017.md) |
 
 Для новых ADR: контекст, варианты, аргументы/источники, риски, принятое решение/кто утвердил, последствия, тесты, условие пересмотра. Не переписывать историю.
+
+S01 thematic proposals: R1/R2 v1.3, R3 v1.2, R4 v1.3 SUPPORT in limited conceptual scope, see closure files in discussions/S01. Existing ADR statuses unchanged until formal integrated SPEC acceptance. Not a new accepted ADR.
+
+Integrated SPEC v0.1 UNDER_REVIEW (not accepted ADR); old R01–R10 registry remains until formal gate and owner acceptance.
+
+| ADR-018 | ACCEPTED (правило владельца; документальная интеграция под ревью) | [Один общий запрос, коллективный синтез, DeepSeek резерв, Claude финальный](ADR-018.md) |
+
+## 2026-12-04 — S01 v0.4 ACCEPTED by owner
+Owner explicit decision: «что же, я  даю добро на s01 v0.4». Acceptance of unchanged documentary candidate 4941c32f82d481f71ba4411bc1db91c672532162, SPEC blob 9a0c7b99c0e8b523e5349a074a86da977a1b9110; ChatGPT PASS, active independent DeepSeek PASS (Grok previously reported rate-limited), Gemini targeted PASS, Claude FINAL_PASS last, recorded in audits/S01/v0.4-*.md and preceding ledger entries. Scope and limitations as in actual reports; not independent full-file audits by every model, not empirical or implementation validation. Corrections 3/3 closed. DS-A2 mandatory carryover to S08 DESIGN and ledger remains OPEN for that stage, nonblocking for S01. 165/165 frozen pinned files checked before acceptance. Canonical requirements pointer replaced by the exact text authorized in SPEC §9 lines 199–202; this is the sole permitted planned content-file transition on acceptance, all other pins must remain identical. Frozen SPEC text (including its historical candidate header) is preserved byte-for-byte; acceptance status is recorded here, in RESULT and handoff, not by changing the audited blob. Status ACCEPTED (document requirements), pending actual Git integration result; merge authorized in context of owner approval. No S02 empirical readiness, no code/training/RC2 changes. Next: S02 feasibility under WIP=1, or separately accepted WIP<=2 amendment before simultaneous official S08. Parallel proposal is not part of this acceptance; no new official implementation yet.

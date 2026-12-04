@@ -1,0 +1,2 @@
+# Claude Sonnet 5.5 — review R3 v1.0
+Конспект через владельца. D1 high: unresolved DOI/retraction events и lag watermark, current guard. D2 high: lazy prioritized revalidation, явный unverified status, dependency impact. D3 medium: обязательная лишняя инвалидация/отказы, stop; предлагает расширение только по признаку связи. Упрощение статусов overlap и публикации. REVISE. Риски cohort identity, стоимость, корпус/права.

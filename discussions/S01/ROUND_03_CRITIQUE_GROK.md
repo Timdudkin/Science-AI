@@ -1,0 +1,2 @@
+# Grok (xAI) — встречная критика R3
+Конспект через владельца, модель указана в тексте. (1) Scope-hash ID/вопросов/поиска и selective stale при скрытом overlap; 0 пропущенных на известном тестовом графе. (2) parser_version/extraction_hash, все старые claims при смене парсера re-extract-required либо исключены. (3) Только supports/differs/not_comparable, прямые связи, overlap атрибут пары claims, фиксированный множитель числа рёбер (пример 3×).
