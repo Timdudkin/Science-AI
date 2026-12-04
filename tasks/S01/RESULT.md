@@ -38,3 +38,5 @@ R4 reciprocal critiques received; R4-C01–09 assessed and complete R4 v1.0 froz
 R4 v1.0 reviewed: Gemini/Grok SUPPORT, Claude/ChatGPT REVISE. Six findings assessed; R4 v1.1 frozen for first bounded correction review. No formal acceptance, experiments, thresholds or RC2 changes.
 
 R4 v1.1 reviewed: Gemini/Grok SUPPORT, Claude/ChatGPT REVISE. Four findings assessed; v1.2 frozen for second bounded delta review. Cross-module exposure requirements carried to SPEC, older R2/R3 unchanged. No acceptance, implementation, experiments, thresholds or RC2 changes.
+
+R4 v1.2 reviewed: Gemini/Grok SUPPORT, Claude/ChatGPT REVISE. Two findings assessed, v1.3 frozen for third bounded delta review; escalate further material disputes. No formal acceptance, implementation, experiments, thresholds or RC2 changes.
