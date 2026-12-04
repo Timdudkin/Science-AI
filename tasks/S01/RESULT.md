@@ -16,3 +16,5 @@ R2 reciprocal critiques evaluated (R2-C01–08); integrated R1/R2 v1.0 frozen fo
 Synthesis v1.0: all three repeat reviews received; nine findings evaluated. v1.1 frozen for short independent delta review; old version and verdicts preserved. No consensus, SPEC acceptance, actual experiments, RC2 changes or numerical thresholds. See SYNTHESIS_V1_DISPOSITION.md.
 
 v1.1 re-review complete; Gemini/Groq SUPPORT/SUPPORT, Claude REVISE/REVISE; five findings critically assessed and v1.2 frozen for delta review. No formal approval, resources, experiments or RC2 changes.
+
+v1.2 review received; attribution provisional, two SUPPORT/SUPPORT and one SUPPORT/REVISE. Two Claude findings and one Grok residual assessed; v1.3 frozen for bounded delta review. Third synthesis correction; escalate material disputes rather than reset. No SPEC acceptance or RC2 changes.

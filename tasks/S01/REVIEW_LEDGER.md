@@ -8,7 +8,7 @@ Round S01-R1: common self-contained prompt in discussions/S01/ROUND_01_PROMPT.md
 | Grok | Received (owner label Groq) | PENDING |
 | Gemini | Received targeted consultation | Not mandatory |
 | Claude | Received targeted consultation | PENDING (final review last) |
-Next: independent delta review of R1/R2 synthesis v1.2, same complete text for all three peers. v1.1 verdicts Gemini SUPPORT/SUPPORT, Groq SUPPORT/SUPPORT, Claude REVISE/REVISE, ChatGPT REVISE/REVISE. All five findings assessed in SYNTHESIS_V1_1_DISPOSITION.md. Prior versions retained. Await v1.2 responses; resolve material objections before R3. No formal PASS. R01–R10/SR01–SR11 full SPEC pending; RC2 frozen.
+Next: bounded delta review of R1/R2 synthesis v1.3. v1.2 responses: inferred Grok SUPPORT/SUPPORT, Gemini SUPPORT/SUPPORT, Claude SUPPORT/REVISE; ChatGPT SUPPORT/REVISE. Attribution provisional (unsigned replies). Findings evaluated in SYNTHESIS_V1_2_DISPOSITION.md. Third synthesis correction, no reset of formal gate budget; if material dispute persists, BLOCKED/escalate to owner. No automatic approval or transition to R3. R01–R10/SR01–SR11 full SPEC pending; RC2 frozen.
 
 R1 replies and comparison saved in discussions/S01. No final verdict, no actual scientific evaluation. Owner relay only; Gemini remains targeted consultant, Claude's preliminary input does not replace final audit.
 
@@ -21,3 +21,5 @@ Synthesis v1.0: A randomized synthetic acquisition with cross-exposure controls;
 Synthesis v1.1: critical vs ordinary omissions, explicit annotation reliability gate, preregistered dev/locked sealed boundary, exclusive cross-exposure and baseline controls, generator/heldout composition diagnostics, matched nonconflicting update control for causal attribution. No source/weight/training changes, no formal SPEC PASS. First synthesis correction cycle (not a reset of any formal gate budget). Before moving on resolve material objections; avoid endless re-review.
 
 Synthesis v1.2 frozen for review: separate reliability of severity labels, independent paired training replicates for confirmatory claims, symmetric structure controls without automatic subtraction, control corpus inference audit, transfer vs in-context baseline and matched rule-specific control for stronger claims. Second synthesis correction cycle, not reset of formal gate. Owner relay; no experiments or consensus claimed.
+
+v1.3 frozen: independent enriched rare-critical controls separate from natural prevalence and dev calibration, common repeated training/uncertainty rule across A/B/C. Await same-version peer review. No training, experiment results, numerical thresholds or formal S01 PASS.
