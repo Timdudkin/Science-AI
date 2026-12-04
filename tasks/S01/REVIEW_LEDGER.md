@@ -8,7 +8,7 @@ Round S01-R1: common self-contained prompt in discussions/S01/ROUND_01_PROMPT.md
 | Grok | Received (owner label Groq) | PENDING |
 | Gemini | Received targeted consultation | Not mandatory |
 | Claude | Received targeted consultation | PENDING (final review last) |
-Next: R4 reciprocal critique of ChatGPT. Three independent replies received and compared in ROUND_04_COMPARISON.md (R4-01–11); send common self-contained ROUND_04_RECIPROCAL.md. Await all three, then synthesize and independently re-review. R1/R2/R3 thematic agreement unchanged; no formal S01 PASS or implementation; WIP=1, RC2 frozen.
+Next: independent review of complete R4 v1.0 (SYNTHESIS_R4_V1.md), same self-contained context for fresh chats. All three reciprocal critiques received and evaluated R4-C01–09 in ROUND_04_RESOLUTION.md. Await all three same-version responses before closure or bounded corrections. R1/R2/R3 unchanged; no formal S01 PASS, implementation, or reset of formal review budget.
 
 R1 replies and comparison saved in discussions/S01. No final verdict, no actual scientific evaluation. Owner relay only; Gemini remains targeted consultant, Claude's preliminary input does not replace final audit.
 
@@ -37,3 +37,5 @@ R3 v1.2 frozen for re-review: independent applicability proof, event lifecycle a
 R3 v1.2 closure: supported by all four in conceptual scope; N/A admission rules, training lineage/invalidation and explicit historical axes carried forward, not new reviewed version. Two R3 correction cycles consumed. R4 distinct thematic question, no reset formal gate budget.
 
 R4 independent comparison: separate statistical guarantees from access/compute quotas and technical isolation; protocol/attempt/result/approval statuses; handle retry/crash/concurrency and unknown exposure; evaluate full-cycle nulls, alternatives, usefulness, bounded novelty. No consensus on R4 yet.
+
+R4 synthesis: preallocated fixed confirmatory program and distinct budgets, crash-aware tokens and audit rerun without feedback, separate statistical/security/utility reports, full-cycle simulations and bounded novelty. R4 v1.0 frozen for review, no consensus or empirical results.

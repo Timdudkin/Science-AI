@@ -1,0 +1,2 @@
+# Claude Sonnet 5.5 — встречная критика R4
+Конспект через владельца. Три замечания: parent family + split + common observations/dependence; distinction rerun vs confirmation, предлагает signal совпадения custodian и no disclosure before output; три независимых отчёта, человек-custodian документирует отсутствие раскрытия. Контрпримеры коррелированные исходы, rerun feedback, статистика vs isolation. Не формальный аудит.

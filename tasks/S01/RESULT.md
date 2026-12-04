@@ -32,3 +32,5 @@ R3 v1.1 review: Gemini/Grok SUPPORT, Claude/ChatGPT REVISE; three Claude finding
 R3 v1.2 thematic SUPPORT by all four. Three nonblocking Claude findings and Grok residual carried to future SPEC/S03/S06/S08/S09. Reviewed v1.2 unchanged. R4 independent prompt and ChatGPT position frozen. No formal acceptance, empirical results or RC2 changes.
 
 R4 independent replies received; R4-01–11 compared against frozen ChatGPT proposal, shared reciprocal critique prepared. Await peer critiques; no R4 synthesis/approval, empirical results, numeric thresholds or RC2 changes.
+
+R4 reciprocal critiques received; R4-C01–09 assessed and complete R4 v1.0 frozen for independent re-review. No R4 approval, formal SPEC, experiments, thresholds or RC2 changes.
