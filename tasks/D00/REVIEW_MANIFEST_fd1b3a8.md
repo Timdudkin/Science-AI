@@ -1,0 +1,50 @@
+# D00 — кандидат второго аудита
+Candidate: fd1b3a8a4e18150dd596cf527faf903cad5807a6
+Base: 11ed55f410101265496b999d7cec2b8d9c2d4b9c
+Tree: 42e16e41808f30b24912c4678ebe489791929321
+Scope: все файлы кандидата, кроме tasks/D00/REVIEW_LEDGER.md (изменяемые метаданные). Этот новый manifest и последующие записи аудита допускаются только по явному списку metadata и при проверке отсутствия содержательных изменений. Старый ledger в candidate — исторический снимок, не текущий статус. Актуальный ledger закрепляет данный SHA. History 4 файла должны совпадать с исходным кандидатом 5d8f1bde7e83bde121722e57d28fef4545107fef. Перед приёмкой сравнить все содержательные пути и blob SHA с манифестом, проверить base и новые файлы; любые неучтённые содержательные изменения требуют новой версии.
+| Path | Git blob SHA | Bytes |
+|---|---|---:|
+| AGENTS.md | 72494b26b5a365957978fff26488104fa169bbc8 | 4885 |
+| README.md | 396af9edd6b4c7a0b542000ba739e66cf89dc8ba | 1192 |
+| audits/D00/5d8f1bd-Gemini-access.md | 10fffe6b0169b853919273320bb22b29d06a0126 | 3220 |
+| audits/D00/5d8f1bd-Gemini-continuation.md | 13b68fc5fb35537040fbe3b7c801ec64fe312652 | 6075 |
+| audits/D00/5d8f1bd-Gemini-final.md | d1506d3575ae7686b8c7e851874486706bb53fca | 3744 |
+| audits/D00/5d8f1bd-Gemini-partial.md | 83e922ad252128f4611d527de4c135ea9feca5cc | 3423 |
+| audits/D00/SELF_REVIEW.md | ff674c13463e5ec6f6ed4f71c7208eec08b9660f | 2057 |
+| audits/README.md | 679e54b03c077e2c12e516f54cf7b961b524cc86 | 272 |
+| decisions/ADR-014.md | beb4226124838ad9fddae90abdd91559221417ab | 2387 |
+| decisions/INDEX.md | ae6225c9c99bfe30b5457a80b79630cf8e9b7a32 | 2779 |
+| discussions/INDEX.md | 83ef089f9d29bbb44b3b3fce6add36d9f590cf69 | 1678 |
+| discussions/history/Science_AI_Full_History_2026-12-02.md | 24f77e2bd9bd91ffc372ddedd2c254bd1162dd7b | 104804 |
+| discussions/round_01/Claude-original.txt | 43fea303fc0ab7c5f8da9fd4244e71e3167da266 | 18187 |
+| discussions/round_01/NOTES.md | bbce7c6c326ce33525ed3f50e2182c14c3a3506f | 4300 |
+| discussions/round_02/DeepSeek-original.txt | 831905ff6ffef57f35836996a0785cbbc0e6549b | 22724 |
+| discussions/round_02/Gemini-original.txt | 2f862cc0bcf04ba777379da58629be88f8ece6f7 | 24717 |
+| discussions/round_02/NOTES.md | b11d50cbb68c4417360d46e8a79c76e384e8657f | 4089 |
+| docs/ARCHITECTURE.md | a9b70fdc11aa44a35cab31a2807209d0a2cc6f9b | 13627 |
+| docs/CURRENT_STATE.md | ccd3dcc93498d0170bc008b6e82f02578fe573f4 | 4511 |
+| docs/GLOSSARY.md | 0d8e8f2fec34a1532bb8dc953be30b08b79d1b76 | 1395 |
+| docs/MULTI_MODEL_REVIEW.md | 9258923800230cda830d12c84d7d5b95f1b905c4 | 14470 |
+| docs/OPEN_QUESTIONS.md | 890637b991832b46ff6817d601050c4ea1baa4e4 | 2123 |
+| docs/PROJECT_VISION.md | e9322e6be67e8a75006226f6a33fa93565a013c6 | 2912 |
+| docs/REQUIREMENTS.md | 683e0d9fd318275e2c42e2a5bb2b72fbc1c598e4 | 3501 |
+| docs/ROADMAP.md | b4b59d6dcf2e0f88b97c1e773a0e244211c369cc | 6933 |
+| docs/SOURCE_REGISTER.md | b7e57527ec0ed7e406b19f1ce11265f3b503d54d | 3790 |
+| docs/TASK_PROTOCOL.md | 7f2319a9625d24ca44328e9f85dfdf5b7b7d7488 | 5544 |
+| docs/WORKFLOW.md | ccc2cb25f9286fd2bcb0d1febd0895bb46fd3f8b | 8196 |
+| experiments/classifier_rc2/STATUS.md | 6d11e667bcc496245e38f4513aae56e94aa41b3a | 2630 |
+| handoff/LATEST.md | 290e67b3037d97bb13bac6cb702d08d7b0ba5b3d | 4153 |
+| handoff/LITE.md | b5d4dac5207c7f72ac42a43a3e2f3ffe218958fa | 1934 |
+| prompts/NEXT_CHAT.md | 0ac06a3624cb11a1ffdc1fed8ab94dc5a74d945d | 2094 |
+| prompts/REVIEW_REQUESTS.md | 1cdd7cea35097d8ccc9b33500e6f5786aea9fdb9 | 2553 |
+| research/governance/CONCEPT.md | f96c43369d87681c7e6170f26fd10a723f8bd9c1 | 8978 |
+| research/llm_training/CONCEPT.md | 680372c1b85d77ed56be4ceed281162d050891a1 | 6195 |
+| research/scientific_benchmark/CONCEPT.md | 941c701f2c3404487da9fead8cdb0def67a116ef | 2851 |
+| research/scientific_memory/CONCEPT.md | 3a89177cd55e50f79ff1678fcd2606082eb32f4a | 4630 |
+| specifications/README.md | 9bf19de182085732fcf43af9727fafbe3c9d4c08 | 278 |
+| tasks/D00/RESULT.md | b16b6ef81e28d06df920d662733330b880e77dfd | 1980 |
+| tasks/D00/REVIEW_MANIFEST_5d8f1bd.md | 76bf5c1e93dfc81f8f1e81195ab2dc77f043742f | 3977 |
+| tasks/REVIEW_LEDGER_TEMPLATE.md | 8b88e86127cd61ca0d09641b243699032269383b | 740 |
+| tasks/S01/TASK.md | 5918c372e1e8294efe9ebe4aac50c6cd9bc659c8 | 5973 |
+| tasks/TEMPLATE.md | 115e560abe79eab98b1759d81bb9e19b3409ecfc | 1929 |
