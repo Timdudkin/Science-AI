@@ -183,3 +183,5 @@ Base 48156dacea643f62c48fc13f565f54069ed03d2a; candidate 326ad4b75f5863c8d139245
 | tasks/S01/REVIEW_LEDGER.md | 168e33e97c4b54ffdb23a2eab13b87c52e588aef |
 | tasks/S01/TASK.md | af021c9888447dc0cc3f58508f2861e282ce07a7 |
 | tasks/TEMPLATE.md | d7a6fecf376487aabc53028e54a81babb26767e7 |
+
+2026-12-04 — Claude INSUFFICIENT_EVIDENCE on ADR-019 v0.1, incomplete source access; original audits/ADR-019/v0.1-claude.md, critical disposition audits/ADR-019/v0.1-to-v0.2-disposition.md. First substantive correction 1/3: explicit stop and numeric owner budget, bounded review queue, strict base-change evidence/delta-review, feasibility UNKNOWN handling, preamble precedence. New v0.2 requires current-version independent and ChatGPT PASS, Claude last. No official activation or merge; main remains S01 accepted, WIP=1. Full offline review packet to be prepared after freeze. No actual pilot tests.

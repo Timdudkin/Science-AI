@@ -68,3 +68,5 @@ Owner explicit decision: «что же, я  даю добро на s01 v0.4». A
 
 
 2026-12-04: S01 v0.4 merged PR #2 at 48156dacea643f62c48fc13f565f54069ed03d2a. Owner approved trying parallel development. ADR-019 v0.1 proposed for separate document review; WIP=1 until actual PASS/FINAL_PASS and owner acceptance. S08 preparation at 95f2ac3c7215013df5ac3e65822add9816708079 separate; DS-A2 carryover mandatory. No official second slot or training/RC2 changes. Next: shared short review of organizational exception.
+
+2026-12-04 — Claude INSUFFICIENT_EVIDENCE on ADR-019 v0.1, incomplete source access; original audits/ADR-019/v0.1-claude.md, critical disposition audits/ADR-019/v0.1-to-v0.2-disposition.md. First substantive correction 1/3: explicit stop and numeric owner budget, bounded review queue, strict base-change evidence/delta-review, feasibility UNKNOWN handling, preamble precedence. New v0.2 requires current-version independent and ChatGPT PASS, Claude last. No official activation or merge; main remains S01 accepted, WIP=1. Full offline review packet to be prepared after freeze. No actual pilot tests.
