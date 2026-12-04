@@ -8,7 +8,7 @@ Mandatory tests and evidence:
 |---|---|---|---|---|
 | ChatGPT | — | PENDING | — | — |
 | Gemini | — | PENDING | — | — |
-| DeepSeek | — | PENDING | — | — |
+| Grok | — | PENDING | — | — |
 | Claude (last) | — | PENDING | — | — |
 Open findings / accepted minor risks:
 Owner authorization (after consensus):
