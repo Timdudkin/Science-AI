@@ -32,3 +32,5 @@ S01 SPEC v0.1 candidate in specifications/S01/SPEC.md, WAITING_FOR_REVIEW (integ
 S01 v0.2 first formal correction, UNDER_REVIEW. v0.1 CHANGES_REQUIRED, see ledger/disposition; no accepted SPEC or S02 readiness.
 
 S01 resumption: WAITING_FOR_REVIEW on docs/s01-requirements. Frozen v0.2 candidate 35f62678ec861436dc3ecb9f2d364e5d8232dec6 verified against all 151 pinned blobs at inspected head; 1/3 formal corrections consumed. Next action: actual Grok xAI delta-review via owner, then ChatGPT/Grok same-version approval and Claude final. See tasks/S01/REVIEW_LEDGER.md. No technical or empirical advancement claimed.
+
+Grok (xAI, owner relay, self-reported) CHANGES_REQUIRED on 35f62678ec861436dc3ecb9f2d364e5d8232dec6. A01–A08 recorded; 7 substantive clarifications/fixes prepared, A08 preserved. Second formal correction (2/3); v0.3 not yet approved. Static checks: unchanged 10 R and 12 SR rows, 44 reciprocal edges, exact edit anchors; no empirical tests. Next: freeze v0.3, Grok delta-review, ChatGPT same-version approval, Claude final, owner. See audits/S01/v0.2-grok.md and v0.2-disposition.md.
