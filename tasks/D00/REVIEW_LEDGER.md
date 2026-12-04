@@ -1,14 +1,14 @@
 # D00 — финальное ревью документации
 Gate: FINAL_DOCUMENT. Candidate: 6970ffdb613c15218e95e2f4e73d88ceda03c7cc; [манифест](REVIEW_MANIFEST_6970ffd.md). Base: 11ed55f410101265496b999d7cec2b8d9c2d4b9c.
 Gemini CHANGES_REQUIRED на 5d8f1bd; 001/002 CLOSED, 003–009/011 FIX_PROPOSED, 010 INCOMPLETE. [Итог](../../audits/D00/5d8f1bd-Gemini-final.md), [критическая оценка](../../audits/D00/Gemini-critique.md).
-DeepSeek INSUFFICIENT_EVIDENCE на 4194c83; CHANGES_REQUIRED на фактически прочитанном fd1b3a8. DS-D00-01–05 FIX_PROPOSED, [отчёт и оценка](../../audits/D00/DeepSeek-4194c83.md). Новый кандидат содержит правки после обоих аудитов и ADR-015. Ни один старый вердикт не считается PASS на новой версии.
+DeepSeek INSUFFICIENT_EVIDENCE на 4194c83; CHANGES_REQUIRED на фактически прочитанном fd1b3a8. DS-D00-01–05 CLOSED в targeted scope (см. последний ответ ниже), [отчёт и оценка](../../audits/D00/DeepSeek-4194c83.md). Новый кандидат содержит правки после обоих аудитов и ADR-015. Ни один старый вердикт не считается PASS на новой версии.
 | Reviewer | Verdict on current candidate |
 |---|---|
 | ChatGPT | PENDING |
 | Gemini | PENDING_REVIEW |
-| DeepSeek | INSUFFICIENT_EVIDENCE (вложение не получено; требуется повторный аудит) |
+| DeepSeek | TARGETED PASS (9 файлов); полный D00 INSUFFICIENT_EVIDENCE |
 | Claude (last) | PENDING |
-Owner approval: pending. Gate: WAITING_FOR_REVIEW. Цикл содержательных исправлений №2. Merge/S01 запрещены. Следующий шаг: единая актуальная выгрузка без наложения ревизий, проверка доступности и полного чтения S01/TASK и текущего manifest; DeepSeek завершает независимый аудит, затем Gemini/DeepSeek и ChatGPT подтверждают одну версию, Claude последний. Запросить точечную проверку GEM-D00-010. RC2 неизменён. Не требовать исторических технических архивов для D00.
+Owner approval: pending. Gate: WAITING_FOR_REVIEW. Цикл содержательных исправлений №2. Merge/S01 запрещены. Следующий шаг: DeepSeek завершает полный независимый аудит актуального кандидата; targeted PASS уже получен. Затем Gemini/DeepSeek и ChatGPT подтверждают одну версию, Claude последний. Запросить точечную проверку GEM-D00-010. RC2 неизменён. Не требовать исторических технических архивов для D00.
 
 ## Единый пакет для повторного аудита
 Кандидат 6970ffdb613c15218e95e2f4e73d88ceda03c7cc, tree fc5819fa39b27e51d9c9f24abe5186e367329cd7. Экспорт be6681386a84a769c7d380b85b7956e2f1cb7bc7 (отдельная ветка, не PR). [CORE — 46 файлов](https://github.com/Timdudkin/Science-AI/blob/be6681386a84a769c7d380b85b7956e2f1cb7bc7/review_export/D00_CORE_6970ffd.txt), [COMPLETE — 50 файлов](https://github.com/Timdudkin/Science-AI/blob/be6681386a84a769c7d380b85b7956e2f1cb7bc7/review_export/D00_COMPLETE_6970ffd.txt). Выбирать один вариант; COMPLETE включает 4 исторических файла, CORE включает все актуальные документы и хэши исторических. Без наложения ревизий. Первые три текста: текущий ledger, manifest, S01/TASK. Концевые маркеры manifest и пакета позволяют заметить обрезание. Проверено: все 50 исходных текстов совпадают по Git blob SHA-1; хэши двух опубликованных экспортов совпадают; нет битых относительных Markdown-ссылок в core; RC2 STATUS и 4 исторических файла неизменны. От административного snapshot до кандидата отличались только ledger и новый manifest. Эта запись — metadata. Содержательной/научной независимой приёмки ещё нет.
@@ -19,3 +19,13 @@ Owner approval: pending. Gate: WAITING_FOR_REVIEW. Цикл содержател
 
 ## DeepSeek — preflight пройден
 Получен через владельца ответ о прочтении TARGETED: candidate 6970ffdb613c15218e95e2f4e73d88ceda03c7cc, tree fc5819fa39b27e51d9c9f24abe5186e367329cd7; пересказ критерия 8 S01 совпадает с пакетом; конечный маркер `===== END D00 TARGETED 6970ffd | 9 FILES =====` совпадает. Это подтверждение доступности по ответу аудитора, не независимая криптографическая проверка им всех blob и не PASS. Следующий запрос — содержательный delta-review DS-01–05/ADR-015, до 300 слов, scope и SHA, без распространения одобрения на непрочитанные документы. Полный гейт остаётся WAITING_FOR_REVIEW; кандидат и счётчик содержательных циклов неизменны. Metadata only.
+
+## DeepSeek — результат targeted audit (ответ через владельца)
+SHA 6970ffdb613c15218e95e2f4e73d88ceda03c7cc; tree fc5819fa39b27e51d9c9f24abe5186e367329cd7. Фактический вердикт: PASS для targeted scope (9 файлов); полный D00 — INSUFFICIENT_EVIDENCE. Ниже конспект ответа, не дословная копия.
+- DS-01 CLOSED: manifest/base/tree/48 blob, S01 и end marker доступны. Полное дерево аудитор не сверял; перед полным PASS проверить привязку содержимого.
+- DS-02 CLOSED: README ссылается на ledger, не дублирует статус.
+- DS-03 CLOSED: custodian/anchor/threat model/demo-only/v0.2 gate; threat model и acceptance tests заморозить на S07.
+- DS-04 CLOSED: критерий 8 S01; не допускать бессрочного DEFERRED без остаточного риска.
+- DS-05 CLOSED: scope prereqs S02/S08, D00 не равен технической готовности.
+- ADR-015 CLOSED по прочитанному тексту, §4.2–4.3 MULTI_MODEL_REVIEW не прочитаны.
+ChatGPT: принимаю закрытие замечаний только в указанном scope. Остаточные требования относятся к будущим задачам и к полноте текущего аудита, новых содержательных правок не требуют. Полный CORE не прочитан; нет независимой сверки blob у DeepSeek и проверки первичных технических артефактов. Кандидат и цикл №2 неизменны. Запросить чтение полного пакета, включая §4.2–4.3, с preflight и затем итоговым вердиктом; если необходима передача частями, использовать только один pinned snapshot. Не наследовать PASS за пределами scope. Metadata only.
