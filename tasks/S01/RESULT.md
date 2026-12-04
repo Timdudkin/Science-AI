@@ -12,3 +12,5 @@ R2 independent proposals received and compared (R2-01–11); common reciprocal c
 Owner added explicit synthesis and re-evaluation step: versioned integrated concept must be independently reviewed by peers after reciprocal critique. R2 critique still pending; R1 integrated contract needs confirmation. Formal gate unchanged, no S01 SPEC accepted.
 
 R2 reciprocal critiques evaluated (R2-C01–08); integrated R1/R2 v1.0 frozen for independent repeat review. Three sequential experimental questions A/B/C, separate identifiability and utility claims. Await peer responses. No SPEC acceptance, resources, thresholds, training or RC2 changes.
+
+Synthesis v1.0: all three repeat reviews received; nine findings evaluated. v1.1 frozen for short independent delta review; old version and verdicts preserved. No consensus, SPEC acceptance, actual experiments, RC2 changes or numerical thresholds. See SYNTHESIS_V1_DISPOSITION.md.
