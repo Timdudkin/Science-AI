@@ -14,3 +14,5 @@ Owner added explicit synthesis and re-evaluation step: versioned integrated conc
 R2 reciprocal critiques evaluated (R2-C01–08); integrated R1/R2 v1.0 frozen for independent repeat review. Three sequential experimental questions A/B/C, separate identifiability and utility claims. Await peer responses. No SPEC acceptance, resources, thresholds, training or RC2 changes.
 
 Synthesis v1.0: all three repeat reviews received; nine findings evaluated. v1.1 frozen for short independent delta review; old version and verdicts preserved. No consensus, SPEC acceptance, actual experiments, RC2 changes or numerical thresholds. See SYNTHESIS_V1_DISPOSITION.md.
+
+v1.1 re-review complete; Gemini/Groq SUPPORT/SUPPORT, Claude REVISE/REVISE; five findings critically assessed and v1.2 frozen for delta review. No formal approval, resources, experiments or RC2 changes.
