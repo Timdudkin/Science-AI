@@ -23,3 +23,9 @@ Owner approval:
 - Команды и результаты тестов:
 - Не выполнено/ограничения:
 - Вердикт и следующий шаг:
+
+## Обязательные гейты общего одобрения
+- Design candidate SHA / fingerprint; Gemini PASS / DeepSeek PASS / ChatGPT PASS; Claude FINAL PASS последним; owner approval:
+- Code/document candidate SHA / fingerprint; actual diff, tests, logs; Gemini PASS / DeepSeek PASS / ChatGPT PASS; Claude FINAL PASS последним; owner approval:
+- REVIEW_LEDGER.md, исходные запросы/ответы, незакрытые замечания:
+- Если ответ отсутствует — WAITING_FOR_REVIEW, запрос владельцу; при несогласии — BLOCKED. Любые содержательные изменения аннулируют прежние PASS до повторного подтверждения.
