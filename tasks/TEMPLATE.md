@@ -25,9 +25,11 @@ Owner approval:
 - Вердикт и следующий шаг:
 
 ## Обязательные гейты общего одобрения
-- Design candidate SHA / fingerprint; Grok PASS / ChatGPT PASS; Claude FINAL PASS последним; owner approval:
-- Code/document candidate SHA / fingerprint; actual diff, tests, logs; Grok PASS / ChatGPT PASS; Claude FINAL PASS последним; owner approval:
+- Design candidate SHA / fingerprint; Active Grok/DeepSeek PASS / ChatGPT PASS; Claude FINAL PASS последним; owner approval:
+- Code/document candidate SHA / fingerprint; actual diff, tests, logs; Active Grok/DeepSeek PASS / ChatGPT PASS; Claude FINAL PASS последним; owner approval:
 - REVIEW_LEDGER.md, исходные запросы/ответы, незакрытые замечания:
 - Если ответ отсутствует — WAITING_FOR_REVIEW, запрос владельцу; при несогласии — BLOCKED. Любые содержательные изменения аннулируют прежние PASS до повторного подтверждения.
 
 - Targeted consultations (Gemini if useful): scope, required evidence, result, unresolved material findings.
+
+- ADR-018: collective phase and common prompt; active independent reviewer, any substitution reason and scope in ledger; Claude last, token budget reserved for final.

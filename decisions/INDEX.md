@@ -20,7 +20,7 @@
 
 | ADR-015 | ACCEPTED (правило владельца) | [Критическая оценка идей и краткие ответы](ADR-015.md) |
 
-| ADR-016 | ACCEPTED (правило владельца) | [Grok вместо DeepSeek, остальные гейты сохранены](ADR-016.md) |
+| ADR-016 | ACCEPTED (основной аудитор; исключительность уточнена ADR-018) | [Grok вместо DeepSeek, остальные гейты сохранены](ADR-016.md) |
 
 | ADR-017 | ACCEPTED (правило владельца) | [Gemini — точечный консультант; три обязательных аудитора](ADR-017.md) |
 
@@ -29,3 +29,5 @@
 S01 thematic proposals: R1/R2 v1.3, R3 v1.2, R4 v1.3 SUPPORT in limited conceptual scope, see closure files in discussions/S01. Existing ADR statuses unchanged until formal integrated SPEC acceptance. Not a new accepted ADR.
 
 Integrated SPEC v0.1 UNDER_REVIEW (not accepted ADR); old R01–R10 registry remains until formal gate and owner acceptance.
+
+| ADR-018 | ACCEPTED (правило владельца; документальная интеграция под ревью) | [Один общий запрос, коллективный синтез, DeepSeek резерв, Claude финальный](ADR-018.md) |
