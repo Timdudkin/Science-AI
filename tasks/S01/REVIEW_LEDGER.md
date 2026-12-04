@@ -8,7 +8,7 @@ Round S01-R1: common self-contained prompt in discussions/S01/ROUND_01_PROMPT.md
 | Grok | Received (owner label Groq) | PENDING |
 | Gemini | Received targeted consultation | Not mandatory |
 | Claude | Received targeted consultation | PENDING (final review last) |
-Next: independent S01-R4 design proposals on Research Governance and scientific autonomy. R3 v1.2 thematic SUPPORT from all four; three nonblocking Claude findings carried to SPEC, see SYNTHESIS_R3_V1_2_CLOSURE.md. Reviewed v1.2 unchanged. ROUND_04_PROMPT.md and independent ROUND_04_CHATGPT.md frozen before peer answers. Await three responses, compare, reciprocal critique, synthesis and review. No formal S01 PASS, no implementation, WIP=1; R1/R2 unchanged, RC2 frozen.
+Next: R4 reciprocal critique of ChatGPT. Three independent replies received and compared in ROUND_04_COMPARISON.md (R4-01–11); send common self-contained ROUND_04_RECIPROCAL.md. Await all three, then synthesize and independently re-review. R1/R2/R3 thematic agreement unchanged; no formal S01 PASS or implementation; WIP=1, RC2 frozen.
 
 R1 replies and comparison saved in discussions/S01. No final verdict, no actual scientific evaluation. Owner relay only; Gemini remains targeted consultant, Claude's preliminary input does not replace final audit.
 
@@ -35,3 +35,5 @@ R3 v1.1 frozen: complete versioned used-judgment dependencies, staged completene
 R3 v1.2 frozen for re-review: independent applicability proof, event lifecycle and ledger completeness, comparison admission, versioned revalidation cache and bounded scan. No empirical results or consensus.
 
 R3 v1.2 closure: supported by all four in conceptual scope; N/A admission rules, training lineage/invalidation and explicit historical axes carried forward, not new reviewed version. Two R3 correction cycles consumed. R4 distinct thematic question, no reset formal gate budget.
+
+R4 independent comparison: separate statistical guarantees from access/compute quotas and technical isolation; protocol/attempt/result/approval statuses; handle retry/crash/concurrency and unknown exposure; evaluate full-cycle nulls, alternatives, usefulness, bounded novelty. No consensus on R4 yet.
