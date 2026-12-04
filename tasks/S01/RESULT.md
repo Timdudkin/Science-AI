@@ -40,3 +40,5 @@ R4 v1.0 reviewed: Gemini/Grok SUPPORT, Claude/ChatGPT REVISE. Six findings asses
 R4 v1.1 reviewed: Gemini/Grok SUPPORT, Claude/ChatGPT REVISE. Four findings assessed; v1.2 frozen for second bounded delta review. Cross-module exposure requirements carried to SPEC, older R2/R3 unchanged. No acceptance, implementation, experiments, thresholds or RC2 changes.
 
 R4 v1.2 reviewed: Gemini/Grok SUPPORT, Claude/ChatGPT REVISE. Two findings assessed, v1.3 frozen for third bounded delta review; escalate further material disputes. No formal acceptance, implementation, experiments, thresholds or RC2 changes.
+
+R4 v1.3 thematic SUPPORT from all four; final low Claude finding accepted for integrated SPEC, no fourth cycle. All thematic rounds complete. Integrated SPEC and formal review still pending; no experiments, implementation, thresholds or RC2 changes.

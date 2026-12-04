@@ -25,3 +25,5 @@
 | ADR-017 | ACCEPTED (правило владельца) | [Gemini — точечный консультант; три обязательных аудитора](ADR-017.md) |
 
 Для новых ADR: контекст, варианты, аргументы/источники, риски, принятое решение/кто утвердил, последствия, тесты, условие пересмотра. Не переписывать историю.
+
+S01 thematic proposals: R1/R2 v1.3, R3 v1.2, R4 v1.3 SUPPORT in limited conceptual scope, see closure files in discussions/S01. Existing ADR statuses unchanged until formal integrated SPEC acceptance. Not a new accepted ADR.

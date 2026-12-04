@@ -8,7 +8,7 @@ Round S01-R1: common self-contained prompt in discussions/S01/ROUND_01_PROMPT.md
 | Grok | Received (owner label Groq) | PENDING |
 | Gemini | Received targeted consultation | Not mandatory |
 | Claude | Received targeted consultation | PENDING (final review last) |
-Next: independent delta review of R4 v1.3 (SYNTHESIS_R4_V1_3.md). v1.2 Gemini/Grok SUPPORT, Claude/ChatGPT REVISE. Two findings assessed in SYNTHESIS_R4_V1_2_DISPOSITION.md. Third bounded R4 correction: await all three same-version replies; escalate material disputes to owner, no fourth cycle. No formal PASS or implementation, R1/R2/R3 and RC2 unchanged.
+Next: assemble integrated specifications/S01/SPEC.md and freeze formal review candidate. R4 v1.3 SUPPORT by all four; nonblocking CLAUDE-R4-V13-D1 carried to SPEC, see SYNTHESIS_R4_V1_3_CLOSURE.md. All thematic rounds closed, no further R4 cycle. Formal S01 initial review not yet completed; no PASS or owner acceptance, no S02 or RC2 changes.
 
 R1 replies and comparison saved in discussions/S01. No final verdict, no actual scientific evaluation. Owner relay only; Gemini remains targeted consultant, Claude's preliminary input does not replace final audit.
 
@@ -45,3 +45,5 @@ R4 v1.1: line/program FWER allocation, partial overlap, nonrefundable default on
 R4 v1.2: planned closure before audit, emergency quarantine of outstanding permits, transitive exposure lineage across Memory/Academy/contexts/weights, external-use audit. Frozen for review. No empirical results or consensus.
 
 R4 v1.3: terminal default quarantine for outstanding frozen branches, specific experiment independence admission, limited exposure probe without proof of absence. Frozen for third bounded review. No empirical results or consensus.
+
+R4 v1.3 closure: all four SUPPORT in thematic scope. Carry forward quarantine domain fixed before access; no mutation of reviewed versions. R1/R2/R3/R4 synthesis complete, formal integrated document pending.

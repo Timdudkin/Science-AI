@@ -23,3 +23,6 @@
 
 ## Актуализация после D00 — 2026-12-04
 D00 ACCEPTED, PR #1 merged, main at acceptance 1afed89033b3fd421910cb81f607b4cbc0580f46; closing approval and audited SHA in tasks/D00/REVIEW_LEDGER.md. Earlier WAITING_FOR_REVIEW above is historical. S01 IN_PROGRESS on docs/s01-requirements, initial independent discussion; current next action and version in tasks/S01/REVIEW_LEDGER.md. No accepted SPEC yet. RC2 unchanged.
+
+## S01 — тематический этап завершён
+R1/R2 v1.3, R3 v1.2, R4 v1.3 тематически поддержаны всеми четырьмя (см. closure records). Интегрированная SPEC ещё не принята. Следующее действие и точная версия в tasks/S01/REVIEW_LEDGER.md. No S02, RC2/main unchanged.
