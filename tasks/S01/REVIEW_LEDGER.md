@@ -8,6 +8,8 @@ Round S01-R1: common self-contained prompt in discussions/S01/ROUND_01_PROMPT.md
 | Grok | Received (owner label Groq) | PENDING |
 | Gemini | Received targeted consultation | Not mandatory |
 | Claude | Received targeted consultation | PENDING (final review last) |
-Next: reciprocal critique R1. Owner explicitly requires that each peer receives ChatGPT's position and critiques it. Common self-contained ROUND_01_RECIPROCAL.md; exact original ChatGPT answer remains frozen. All three critique replies pending. Review each under §4.2, resolve material conflicts before R2 or drafting SPEC. Preserve R01–R10 and SR01–SR11, no code/training or changes to RC2. REQUIREMENTS remains preliminary until accepted S01.
+Next: R2 independent proposals on parametric knowledge acquisition; common ROUND_02_PROMPT.md, ChatGPT independent proposal frozen before responses. R1 reciprocal critiques all received, critical response/working contract in ROUND_01_RESOLUTION.md. No unanimous approval claimed; reopen any material objection before SPEC freeze. Send ChatGPT position to each peer for reciprocal critique after independent replies, as owner requires. Preserve R01–R10 and SR01–SR11, no code/training or changes to RC2. REQUIREMENTS remains preliminary until accepted S01.
 
 R1 replies and comparison saved in discussions/S01. No final verdict, no actual scientific evaluation. Owner relay only; Gemini remains targeted consultant, Claude's preliminary input does not replace final audit.
+
+R1 integration: three primary noncompensating gate families, independent ground truth, explicit partial-answer/critical-fail mapping, reproducible calculation provenance, utility threshold independent of performance, separate source support/methodological validity. R2 is a thematic design discussion within S01, not S08 implementation. All R2 peer answers pending.

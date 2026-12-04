@@ -4,3 +4,5 @@ Round 1 started: identical focused question about MVP evidence contract, metrics
 No SPEC, experimental results, numerical thresholds or formal approvals yet. No costs, code, GPU or corpus access required for this round. R01–R10/SR01–SR11 formalization and full S01 acceptance remain pending. See REVIEW_LEDGER.md for current state.
 
 R1: all independent proposals received; critical comparison saved (R1-01–11). Owner requires reciprocal criticism of ChatGPT by every peer. Shared request prepared; waiting for three responses. No frozen SPEC or accepted numerical thresholds. RC2 unchanged.
+
+R1 reciprocal replies received and assessed (R1-C01–09); provisional resolution documented, no formal consensus. R2 prompt and independent ChatGPT position prepared before peer answers. No SPEC, thresholds, training, experiments or RC2 changes. R1 subject can be reopened if peers raise substantive objections.
