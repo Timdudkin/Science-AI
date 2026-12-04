@@ -24,3 +24,5 @@ R1/R2 v1.3 thematic SUPPORT/SUPPORT from all four; unsigned peer attribution pro
 R3 independent responses received; compared with frozen ChatGPT position, R3-01–11. Reciprocal critique request prepared with self-contained context for new chats. Expanded independent prompt in chat not byte-identical to initial shorter prompt. No formal SPEC or implementation, R1/R2 unchanged.
 
 R3 reciprocal critiques received and assessed (R3-C01–09); complete R3 v1.0 synthesis frozen for independent review. New chats supported. No accepted architecture, experiments, thresholds or RC2 changes.
+
+R3 v1.0 reviewed, REVISE from all; eight findings assessed. v1.1 frozen for first bounded delta review. No acceptance/implementation/thresholds. R1/R2 and RC2 unchanged.

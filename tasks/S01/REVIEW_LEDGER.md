@@ -8,7 +8,7 @@ Round S01-R1: common self-contained prompt in discussions/S01/ROUND_01_PROMPT.md
 | Grok | Received (owner label Groq) | PENDING |
 | Gemini | Received targeted consultation | Not mandatory |
 | Claude | Received targeted consultation | PENDING (final review last) |
-Next: independent review of integrated R3 v1.0 (SYNTHESIS_R3_V1.md), self-contained for new chats. All reciprocal critiques received and evaluated R3-C01–09 in ROUND_03_RESOLUTION.md. R1/R2 v1.3 unchanged. Await all three responses; bounded corrections, no formal S01 PASS or implementation. RC2 frozen.
+Next: delta review of integrated R3 v1.1 (SYNTHESIS_R3_V1_1.md), same complete context for new chats. All three v1.0 reviews REVISE; eight findings assessed in SYNTHESIS_R3_V1_DISPOSITION.md. First bounded R3 correction. Await all three, no formal PASS/implementation. R1/R2 v1.3 unchanged, RC2 frozen.
 
 R1 replies and comparison saved in discussions/S01. No final verdict, no actual scientific evaluation. Owner relay only; Gemini remains targeted consultant, Claude's preliminary input does not replace final audit.
 
@@ -29,3 +29,5 @@ R1/R2 v1.3 review complete; thematic agreement, not whole S01 acceptance. Three 
 R3 findings: separate logical claim/result and span, uncertain cohort overlap, no unsupported conflict/confirmation, correction events vs immutable sources, bitemporal history and snapshots, new-evidence invalidation. No implementation or architecture accepted. Await reciprocal critiques.
 
 R3 synthesis: immutable raw/parsed artifacts, contextual claims/results, lazy comparison with actual versioned dependencies, query-scope/coverage guard for new evidence, versioned overlap and bitemporal history, requirement-linked minimality. No SQL/API, training or results. Peer review pending.
+
+R3 v1.1 frozen: complete versioned used-judgment dependencies, staged completeness, stable locators, entity scan, unresolved event guard and scoped watermark, lazy revalidation, mandatory coverage/cost metrics. No empirical evidence or thresholds.
