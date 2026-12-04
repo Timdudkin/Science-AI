@@ -8,7 +8,7 @@ Round S01-R1: common self-contained prompt in discussions/S01/ROUND_01_PROMPT.md
 | Grok | Received (owner label Groq) | PENDING |
 | Gemini | Received targeted consultation | Not mandatory |
 | Claude | Received targeted consultation | PENDING (final review last) |
-Next: independent delta review of R3 v1.2 (SYNTHESIS_R3_V1_2.md), identical self-contained text. v1.1 Gemini SUPPORT, Grok SUPPORT, Claude REVISE, ChatGPT REVISE. Five findings/residuals evaluated in SYNTHESIS_R3_V1_1_DISPOSITION.md. Second bounded R3 correction. Await all three same-version responses; no formal PASS, no implementation. R1/R2 unchanged, RC2 frozen.
+Next: independent S01-R4 design proposals on Research Governance and scientific autonomy. R3 v1.2 thematic SUPPORT from all four; three nonblocking Claude findings carried to SPEC, see SYNTHESIS_R3_V1_2_CLOSURE.md. Reviewed v1.2 unchanged. ROUND_04_PROMPT.md and independent ROUND_04_CHATGPT.md frozen before peer answers. Await three responses, compare, reciprocal critique, synthesis and review. No formal S01 PASS, no implementation, WIP=1; R1/R2 unchanged, RC2 frozen.
 
 R1 replies and comparison saved in discussions/S01. No final verdict, no actual scientific evaluation. Owner relay only; Gemini remains targeted consultant, Claude's preliminary input does not replace final audit.
 
@@ -33,3 +33,5 @@ R3 synthesis: immutable raw/parsed artifacts, contextual claims/results, lazy co
 R3 v1.1 frozen: complete versioned used-judgment dependencies, staged completeness, stable locators, entity scan, unresolved event guard and scoped watermark, lazy revalidation, mandatory coverage/cost metrics. No empirical evidence or thresholds.
 
 R3 v1.2 frozen for re-review: independent applicability proof, event lifecycle and ledger completeness, comparison admission, versioned revalidation cache and bounded scan. No empirical results or consensus.
+
+R3 v1.2 closure: supported by all four in conceptual scope; N/A admission rules, training lineage/invalidation and explicit historical axes carried forward, not new reviewed version. Two R3 correction cycles consumed. R4 distinct thematic question, no reset formal gate budget.

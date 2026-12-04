@@ -28,3 +28,5 @@ R3 reciprocal critiques received and assessed (R3-C01–09); complete R3 v1.0 sy
 R3 v1.0 reviewed, REVISE from all; eight findings assessed. v1.1 frozen for first bounded delta review. No acceptance/implementation/thresholds. R1/R2 and RC2 unchanged.
 
 R3 v1.1 review: Gemini/Grok SUPPORT, Claude/ChatGPT REVISE; three Claude findings, one Gemini minor and one Grok residual assessed. v1.2 frozen for second bounded delta review. No SPEC acceptance, implementation, thresholds or RC2 changes.
+
+R3 v1.2 thematic SUPPORT by all four. Three nonblocking Claude findings and Grok residual carried to future SPEC/S03/S06/S08/S09. Reviewed v1.2 unchanged. R4 independent prompt and ChatGPT position frozen. No formal acceptance, empirical results or RC2 changes.
