@@ -20,3 +20,5 @@ v1.1 re-review complete; Gemini/Groq SUPPORT/SUPPORT, Claude REVISE/REVISE; five
 v1.2 review received; attribution provisional, two SUPPORT/SUPPORT and one SUPPORT/REVISE. Two Claude findings and one Grok residual assessed; v1.3 frozen for bounded delta review. Third synthesis correction; escalate material disputes rather than reset. No SPEC acceptance or RC2 changes.
 
 R1/R2 v1.3 thematic SUPPORT/SUPPORT from all four; unsigned peer attribution provisional. CLAUDE-V13-D1 low carried into future SPEC/SIB as separate natural/injected recall; v1.3 unchanged. R3 common question and independent ChatGPT proposal frozen. No S01 formal PASS, actual experiments, thresholds, resources or RC2 changes.
+
+R3 independent responses received; compared with frozen ChatGPT position, R3-01–11. Reciprocal critique request prepared with self-contained context for new chats. Expanded independent prompt in chat not byte-identical to initial shorter prompt. No formal SPEC or implementation, R1/R2 unchanged.

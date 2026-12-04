@@ -8,7 +8,7 @@ Round S01-R1: common self-contained prompt in discussions/S01/ROUND_01_PROMPT.md
 | Grok | Received (owner label Groq) | PENDING |
 | Gemini | Received targeted consultation | Not mandatory |
 | Claude | Received targeted consultation | PENDING (final review last) |
-Next: S01-R3 independent design proposals on Scientific Memory. R1/R2 v1.3 thematic SUPPORT/SUPPORT from all four (peer attribution provisional); closure and nonblocking CLAUDE-V13-D1 carry-forward in SYNTHESIS_V1_3_CLOSURE.md. Reviewed v1.3 unchanged. Common ROUND_03_PROMPT.md and independent ROUND_03_CHATGPT.md frozen before peer answers. Await three responses, then compare, reciprocal critique, synthesis and re-review. WIP=1; no formal PASS or S02/S03 implementation. RC2 unchanged.
+Next: R3 reciprocal critique of ChatGPT. Three independent answers received and compared (R3-01–11, ROUND_03_COMPARISON.md). Owner asked for self-contained prompts for new chats; expanded R3 prompt in conversation retained scope/example, not byte-identical to frozen short prompt. Send common ROUND_03_RECIPROCAL.md; await all three, then evaluate and synthesize, re-review. R1/R2 v1.3 unchanged, no formal S01 PASS, RC2 frozen.
 
 R1 replies and comparison saved in discussions/S01. No final verdict, no actual scientific evaluation. Owner relay only; Gemini remains targeted consultant, Claude's preliminary input does not replace final audit.
 
@@ -25,3 +25,5 @@ Synthesis v1.2 frozen for review: separate reliability of severity labels, indep
 v1.3 frozen: independent enriched rare-critical controls separate from natural prevalence and dev calibration, common repeated training/uncertainty rule across A/B/C. Await same-version peer review. No training, experiment results, numerical thresholds or formal S01 PASS.
 
 R1/R2 v1.3 review complete; thematic agreement, not whole S01 acceptance. Three correction cycles consumed; no further R1/R2 cycles unless escalated for material dispute. R3 is a distinct thematic question, not reset of formal gate budget.
+
+R3 findings: separate logical claim/result and span, uncertain cohort overlap, no unsupported conflict/confirmation, correction events vs immutable sources, bitemporal history and snapshots, new-evidence invalidation. No implementation or architecture accepted. Await reciprocal critiques.
