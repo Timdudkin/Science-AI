@@ -1,0 +1,45 @@
+D00 — part 9/9, SAME pinned candidate
+Candidate: 8607fbd5756015615953c530fb417ee3ef14050d
+Tree: e9b2941369d414c685a569744df7a1ec40ea8c2b
+Base: 11ed55f410101265496b999d7cec2b8d9c2d4b9c
+Manifest metadata snapshot: 9e74a0ee2dbacf7d644c96271a7c6bcdf725c857
+Exact source texts verified against Git blob SHA-1. Current manifest is explicitly metadata. Candidate ledger is mutable metadata, available separately at https://github.com/Timdudkin/Science-AI/blob/bbdccfa22009e8c13286759f4d1c0b632bd35b70/tasks/D00/REVIEW_LEDGER.md; four unchanged historical source texts omitted from these core parts; their hashes and paths are in manifest. No overlay. This part alone is not full-scope evidence.
+Files: 1
+tasks/TEMPLATE.md | 318d9254e280e9366a78d4c95cd38e644abe0b02
+
+===== BEGIN FILE: tasks/TEMPLATE.md | blob 318d9254e280e9366a78d4c95cd38e644abe0b02 =====
+# TASK-<ID> — <название>
+Status: PLANNED
+Base commit / branch:
+Owner approval:
+## Цель и минимальный результат
+## In scope / Out of scope
+## Входы и доказательство доступности
+- Файлы, версии, SHA, лицензии, доступ:
+- Зависимости и условия:
+## Ресурсы и реализуемость
+- Инструменты/железо/память/сеть:
+- Smoke/benchmark:
+- Бюджет и согласованный предел:
+- Ограничения/блокеры и упрощённый вариант:
+## Выходы (пути и формат)
+## Процедура реализации
+## Acceptance tests (команда или ручная проверка, ожидаемое поведение)
+## Stop / rollback / safety
+## Аудиты и исправления
+## Результат
+- Что фактически выполнено:
+- Коммиты/артефакты:
+- Команды и результаты тестов:
+- Не выполнено/ограничения:
+- Вердикт и следующий шаг:
+
+## Обязательные гейты общего одобрения
+- Design candidate SHA / fingerprint; Gemini PASS / Grok PASS / ChatGPT PASS; Claude FINAL PASS последним; owner approval:
+- Code/document candidate SHA / fingerprint; actual diff, tests, logs; Gemini PASS / Grok PASS / ChatGPT PASS; Claude FINAL PASS последним; owner approval:
+- REVIEW_LEDGER.md, исходные запросы/ответы, незакрытые замечания:
+- Если ответ отсутствует — WAITING_FOR_REVIEW, запрос владельцу; при несогласии — BLOCKED. Любые содержательные изменения аннулируют прежние PASS до повторного подтверждения.
+
+===== END FILE: tasks/TEMPLATE.md =====
+
+===== END D00 PART 9/9 | 1 FILES | 8607fbd =====
