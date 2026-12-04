@@ -8,7 +8,7 @@ Round S01-R1: common self-contained prompt in discussions/S01/ROUND_01_PROMPT.md
 | Grok | Received (owner label Groq) | PENDING |
 | Gemini | Received targeted consultation | Not mandatory |
 | Claude | Received targeted consultation | PENDING (final review last) |
-Next: independent review of complete R4 v1.0 (SYNTHESIS_R4_V1.md), same self-contained context for fresh chats. All three reciprocal critiques received and evaluated R4-C01–09 in ROUND_04_RESOLUTION.md. Await all three same-version responses before closure or bounded corrections. R1/R2/R3 unchanged; no formal S01 PASS, implementation, or reset of formal review budget.
+Next: independent delta review of R4 v1.1 (SYNTHESIS_R4_V1_1.md). v1.0 Gemini/Grok SUPPORT, Claude/ChatGPT REVISE; six findings evaluated in SYNTHESIS_R4_V1_DISPOSITION.md. First bounded R4 correction, await all three same-version replies. No formal PASS, no implementation; R1/R2/R3 unchanged, RC2 frozen.
 
 R1 replies and comparison saved in discussions/S01. No final verdict, no actual scientific evaluation. Owner relay only; Gemini remains targeted consultant, Claude's preliminary input does not replace final audit.
 
@@ -39,3 +39,5 @@ R3 v1.2 closure: supported by all four in conceptual scope; N/A admission rules,
 R4 independent comparison: separate statistical guarantees from access/compute quotas and technical isolation; protocol/attempt/result/approval statuses; handle retry/crash/concurrency and unknown exposure; evaluate full-cycle nulls, alternatives, usefulness, bounded novelty. No consensus on R4 yet.
 
 R4 synthesis: preallocated fixed confirmatory program and distinct budgets, crash-aware tokens and audit rerun without feedback, separate statistical/security/utility reports, full-cycle simulations and bounded novelty. R4 v1.0 frozen for review, no consensus or empirical results.
+
+R4 v1.1: line/program FWER allocation, partial overlap, nonrefundable default on invalidation, audit status/metadata and human disclosure controls. Frozen for review; no empirical results or agreement claimed.
