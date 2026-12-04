@@ -1,0 +1,64 @@
+D00 current pinned source part 9/9
+Candidate 29cf72e22b233f1a955fe00c1449d806d045a526; tree 82a53c6daa65b514b2cb3ea02f13d1b36d1cddc2; base 11ed55f410101265496b999d7cec2b8d9c2d4b9c. Exact full source files, verified Git blob SHA-1. Not a new candidate. Historical source originals omitted from core, available at pinned SHA.
+
+===== BEGIN FILE: tasks/REVIEW_LEDGER_TEMPLATE.md | blob 9f65c107053d878227843798b8bfa3c93a2fb39e =====
+# REVIEW LEDGER — <task-id>
+Candidate type: DESIGN / IMPLEMENTATION / FINAL_DOCUMENT
+Reviewed candidate SHA / content manifest:
+Scope / exclusions:
+Base SHA:
+Mandatory tests and evidence:
+| Reviewer | Version reviewed | Verdict | Date | Evidence path |
+|---|---|---|---|---|
+| ChatGPT | — | PENDING | — | — |
+| Grok | — | PENDING | — | — |
+| Claude (last) | — | PENDING | — | — |
+Open findings / accepted minor risks:
+Owner authorization (after consensus):
+Gate status: WAITING_FOR_REVIEW
+Next actual outreach / required materials:
+Version change and invalidation log:
+Do not enter PASS without a real recorded response. Separate ledger sections for design and implementation.
+
+Targeted consultations (Gemini or others): scope / required evidence? / input version / outcome / unresolved findings. No general PASS required; necessary evidence and material findings must be resolved.
+
+===== END FILE: tasks/REVIEW_LEDGER_TEMPLATE.md =====
+
+===== BEGIN FILE: tasks/TEMPLATE.md | blob 31bc7de16f02e6003b675487c0f2b184496d7ef6 =====
+# TASK-<ID> — <название>
+Status: PLANNED
+Base commit / branch:
+Owner approval:
+## Цель и минимальный результат
+## In scope / Out of scope
+## Входы и доказательство доступности
+- Файлы, версии, SHA, лицензии, доступ:
+- Зависимости и условия:
+## Ресурсы и реализуемость
+- Инструменты/железо/память/сеть:
+- Smoke/benchmark:
+- Бюджет и согласованный предел:
+- Ограничения/блокеры и упрощённый вариант:
+## Выходы (пути и формат)
+## Процедура реализации
+## Acceptance tests (команда или ручная проверка, ожидаемое поведение)
+## Stop / rollback / safety
+## Аудиты и исправления
+## Результат
+- Что фактически выполнено:
+- Коммиты/артефакты:
+- Команды и результаты тестов:
+- Не выполнено/ограничения:
+- Вердикт и следующий шаг:
+
+## Обязательные гейты общего одобрения
+- Design candidate SHA / fingerprint; Grok PASS / ChatGPT PASS; Claude FINAL PASS последним; owner approval:
+- Code/document candidate SHA / fingerprint; actual diff, tests, logs; Grok PASS / ChatGPT PASS; Claude FINAL PASS последним; owner approval:
+- REVIEW_LEDGER.md, исходные запросы/ответы, незакрытые замечания:
+- Если ответ отсутствует — WAITING_FOR_REVIEW, запрос владельцу; при несогласии — BLOCKED. Любые содержательные изменения аннулируют прежние PASS до повторного подтверждения.
+
+- Targeted consultations (Gemini if useful): scope, required evidence, result, unresolved material findings.
+
+===== END FILE: tasks/TEMPLATE.md =====
+
+===== END D00 SOURCE 9/9 | 2 FILES | 29cf72e =====
