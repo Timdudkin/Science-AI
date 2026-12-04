@@ -1,6 +1,6 @@
 # S01 — журнал проектирования и ревью
 Base: 1afed89033b3fd421910cb81f607b4cbc0580f46. Branch: docs/s01-requirements. D00 ACCEPTED, PR #1 merged. Scope: S01 documentary requirements specification; WIP=1; RC2 frozen.
-Status: WAITING_FOR_REVIEW (formal integrated S01 v0.1 candidate frozen). No PASS claimed.
+Status: WAITING_FOR_REVIEW (formal S01 v0.2 first correction). No PASS claimed.
 Round S01-R1: common self-contained prompt in discussions/S01/ROUND_01_PROMPT.md. ChatGPT proposal fixed independently in discussions/S01/ROUND_01_CHATGPT.md before peer replies. Owner requested equal context, independent proposals and comparative evaluation. Grok/Claude/Gemini replies to be relayed by owner; no direct channel verified. Gemini and Claude here consult on the narrow MVP evidence contract, not full repository review or final approval. Formal gate remains ChatGPT/Grok PASS and Claude FINAL_PASS last, then owner approval.
 | Model | R1 proposal | Formal S01 verdict |
 |---|---|---|
@@ -8,7 +8,7 @@ Round S01-R1: common self-contained prompt in discussions/S01/ROUND_01_PROMPT.md
 | Grok | Received (owner label Groq) | PENDING |
 | Gemini | Received targeted consultation | Not mandatory |
 | Claude | Received targeted consultation | PENDING (final review last) |
-Next: initial independent formal review of integrated S01 SPEC v0.1 by Grok; candidate aaee00da8ad8555cdb264059c4057c849a4f4099, SPEC blob a73e6ab64ef1c915b47001962f239730fa7afd90; manifest tasks/S01/CANDIDATE_V0_1.md. See specifications/S01/SPEC.md and prompts/S01/SPEC_V0_1_GROK.md. Preliminary self-review only, no PASS. Gemini targeted if necessary; Claude last after ChatGPT/Grok PASS. Formal correction counter 0 after initial candidate, thematic loops not reset; no S02/RC2 changes.
+Next: independent delta-review S01 v0.2 by Grok xAI; first formal correction (1/3). v0.1 CHANGES_REQUIRED. Owner label GROQ needs clarification; Claude preliminary only. Candidate manifest after freeze. See audits/S01/v0.1-disposition.md and prompts/S01/SPEC_V0_2_GROK.md. No S02/RC2 changes.
 
 R1 replies and comparison saved in discussions/S01. No final verdict, no actual scientific evaluation. Owner relay only; Gemini remains targeted consultant, Claude's preliminary input does not replace final audit.
 
@@ -51,3 +51,5 @@ R4 v1.3 closure: all four SUPPORT in thematic scope. Carry forward quarantine do
 S01 integrated v0.1 assembled; R01–R10/SR01–SR11 and carry-forwards integrated, old REQUIREMENTS unchanged, all stage resources unconfirmed. Formal initial audit pending.
 
 Formal candidate v0.1 commit aaee00da8ad8555cdb264059c4057c849a4f4099; tree ea9fc7c710ceb55a514faecaf6a8ebaf4eab3905; SPEC blob a73e6ab64ef1c915b47001962f239730fa7afd90; Grok request blob b1fd302b7cb2b6f96922c74b1159c5d391e6fff0; full pinned manifest CANDIDATE_V0_1.md. 10/10 unique R and 11/11 unique SR rows verified; main unchanged. Formal corrections used 0. Await Grok initial review; no ChatGPT PASS or Claude final review yet. Direct raw transfer to local TXT unavailable; pinned GitHub source is authoritative.
+
+v0.1 reviews received; 15 findings assessed and corrected in v0.2. Formal corrections 1/3. No final PASS, no empirical readiness or results.

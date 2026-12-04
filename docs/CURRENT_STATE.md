@@ -28,3 +28,5 @@ D00 ACCEPTED, PR #1 merged, main at acceptance 1afed89033b3fd421910cb81f607b4cbc
 R1/R2 v1.3, R3 v1.2, R4 v1.3 тематически поддержаны всеми четырьмя (см. closure records). Интегрированная SPEC ещё не принята. Следующее действие и точная версия в tasks/S01/REVIEW_LEDGER.md. No S02, RC2/main unchanged.
 
 S01 SPEC v0.1 candidate in specifications/S01/SPEC.md, WAITING_FOR_REVIEW (integrated formal gate). Current version and next step in tasks/S01/REVIEW_LEDGER.md. Preliminary self-check only; S02 blocked until acceptance.
+
+S01 v0.2 first formal correction, UNDER_REVIEW. v0.1 CHANGES_REQUIRED, see ledger/disposition; no accepted SPEC or S02 readiness.
