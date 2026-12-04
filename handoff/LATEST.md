@@ -26,3 +26,6 @@ R1/R2 v1.3, R3 v1.2, R4 v1.3 supported; проверенные версии не
 S01 integrated candidate v0.1 exists at specifications/S01/SPEC.md. Read ledger for pinned SHA and audit order. First formal Grok, ChatGPT/Grok approval and Claude last; Gemini targeted. Do not implement or merge before owner acceptance.
 
 S01 v0.2, first formal correction. Read ledger and disposition; Grok xAI delta-review first, Claude preliminary not final. No implementation before accepted SPEC.
+
+## Latest resume checkpoint — S01 v0.2
+Main remains 1afed89033b3fd421910cb81f607b4cbc0580f46; D00 accepted/merged. Active branch docs/s01-requirements, frozen candidate 35f62678ec861436dc3ecb9f2d364e5d8232dec6, SPEC unchanged. 156 frozen manifest entries and 151 pinned blobs verified. WAITING_FOR_REVIEW; 1/3 formal corrections used. Next: relay prompts/S01/SPEC_V0_2_GROK.md with pinned SPEC, disposition and CANDIDATE_V0_2.md (links in tasks/S01/REVIEW_LEDGER.md). Actual Grok xAI reply required; then ChatGPT/Grok approval and Claude final, owner approval. Do not start S02 or modify RC2. On next chat inspect active branch rather than relying on stale main handoff.
