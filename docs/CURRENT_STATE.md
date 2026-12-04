@@ -19,3 +19,7 @@
 Стратегическая работа: D00 WAITING_FOR_REVIEW (внешние вердикты, текущий кандидат и следующий шаг только в tasks/D00/REVIEW_LEDGER.md; приёмка D00 не означает техническую готовность); S01 только после общего PASS и решения владельца. Новый GitHub — память проекта, не миграция исходного кода/весов. См. ../experiments/classifier_rc2/STATUS.md и SOURCE_REGISTER.md.
 
 Состав обязательных аудиторов: ChatGPT, Grok, Claude последним (ADR-016/017). Gemini — точечный консультант, без обязательного общего PASS. Предыдущие аудиты DeepSeek остаются историческими; новый состав не означает PASS D00.
+
+
+## Актуализация после D00 — 2026-12-04
+D00 ACCEPTED, PR #1 merged, main at acceptance 1afed89033b3fd421910cb81f607b4cbc0580f46; closing approval and audited SHA in tasks/D00/REVIEW_LEDGER.md. Earlier WAITING_FOR_REVIEW above is historical. S01 IN_PROGRESS on docs/s01-requirements, initial independent discussion; current next action and version in tasks/S01/REVIEW_LEDGER.md. No accepted SPEC yet. RC2 unchanged.

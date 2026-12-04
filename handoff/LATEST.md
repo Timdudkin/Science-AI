@@ -15,3 +15,7 @@
 10. Уточнение владельца: ChatGPT обязан критически оценивать каждое предложение до правок и просить коллег о коротких предметных ответах; см. MULTI_MODEL_REVIEW §4.2–4.3, prompts/REVIEW_REQUESTS.md и ADR-015. Не менять научную архитектуру автоматически вслед за аудиторами. Результаты переоценки Gemini в audits/D00/Gemini-critique.md. Новый кандидат включает это уточнение; pinned SHA и актуальный пакет в ledger.
 
 11. ADR-017: владелец ограничил Gemini точечными проверками результатов, статистики, экспериментов и алгоритмов из-за недоступности больших GitHub-пакетов. Обязательные PASS ChatGPT/Grok и FINAL_PASS Claude последним; не считать прежние Gemini INSUFFICIENT_EVIDENCE одобрением. Существенные прежние замечания перепроверить по фактическим документам. Актуальный кандидат в ledger.
+
+
+## Актуализация после D00 — 2026-12-04
+D00 ACCEPTED, PR #1 merged, main at acceptance 1afed89033b3fd421910cb81f607b4cbc0580f46; closing approval and audited SHA in tasks/D00/REVIEW_LEDGER.md. Earlier WAITING_FOR_REVIEW above is historical. S01 IN_PROGRESS on docs/s01-requirements, initial independent discussion; current next action and version in tasks/S01/REVIEW_LEDGER.md. No accepted SPEC yet. RC2 unchanged.
