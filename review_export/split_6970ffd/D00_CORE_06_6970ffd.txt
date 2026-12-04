@@ -1,0 +1,211 @@
+# D00 CORE part 6/7
+Candidate: 6970ffdb613c15218e95e2f4e73d88ceda03c7cc
+Tree: fc5819fa39b27e51d9c9f24abe5186e367329cd7
+Base: 11ed55f410101265496b999d7cec2b8d9c2d4b9c
+Snapshot: b4aae489ad42cdeb5445ae29f71dc7d022ccc729
+Source: verified CORE blob 8920281443f7d056742a0f81f476d3819594cd99. Not a new candidate. File texts copied without modification. Historical files omitted from CORE; earlier manifests are historical. This part is not whole-scope evidence.
+Files (11):
+docs/WORKFLOW.md | ccc2cb25f9286fd2bcb0d1febd0895bb46fd3f8b
+experiments/classifier_rc2/STATUS.md | 6d11e667bcc496245e38f4513aae56e94aa41b3a
+handoff/LATEST.md | c25ad34cdcb2fa20fa810d190946149d0d743940
+handoff/LITE.md | b5d4dac5207c7f72ac42a43a3e2f3ffe218958fa
+prompts/NEXT_CHAT.md | d7cd018b16d370565f255beb30d73163a471d8ae
+prompts/REVIEW_REQUESTS.md | 4dfc29616b8d71414330505b0550ee3798c1b24d
+README.md | 396af9edd6b4c7a0b542000ba739e66cf89dc8ba
+specifications/README.md | 9bf19de182085732fcf43af9727fafbe3c9d4c08
+tasks/D00/RESULT.md | 180f2ae53f86a7f1c322de0fecb629267f23c765
+tasks/REVIEW_LEDGER_TEMPLATE.md | 8b88e86127cd61ca0d09641b243699032269383b
+tasks/TEMPLATE.md | 115e560abe79eab98b1759d81bb9e19b3409ecfc
+
+===== BEGIN FILE: docs/WORKFLOW.md | blob ccc2cb25f9286fd2bcb0d1febd0895bb46fd3f8b =====
+# Регламент сохранения знаний и работы агентов
+Статус: предложенный регламент для ревью D00. Выполнять в пределах доступных прав.
+
+## Что вносить после каждой существенной работы
+| Событие | Куда | Обязательное содержимое |
+|---|---|---|
+| Предложение/архитектура | specifications/<task-id>/SPEC.md | цель, scope, альтернативы, предпосылки, тесты, версия |
+| Исходный диалог/ответ модели | discussions/<task-id>/<round>-<model>.md | дата, модель, входная версия/промпт, оригинал либо честно помеченный конспект |
+| Аудит | audits/<task-id>/<revision>-<model>.md | дефекты с ID, severity, доказательство, исправление, тест; verdict |
+| Изменение решения | decisions/<ADR-id>.md и INDEX.md | варианты, аргументы, статус, основание, кто утвердил |
+| Реализация | соответствующая ветка кода; tasks/<id>/RESULT.md | commit SHA, изменённые пути, что сделано/нет |
+| Эксперимент | experiments/<id>/ | frozen protocol, data/model/env manifest, seeds, хэши, метрики, все прогоны, ограничения |
+| Незакрытый риск/вопрос | docs/OPEN_QUESTIONS.md и task | ID, причина, что нужно для закрытия |
+| Завершение сессии | docs/CURRENT_STATE.md, handoff/LATEST.md, при необходимости ROADMAP | текущий SHA, статус, точка продолжения, блокеры и следующая выполнимая задача |
+
+Не сохранять лишнюю личную переписку, секреты, токены, полные статьи без разрешённой лицензии. Большие веса/корпуса вне Git, в manifest указать безопасное местоположение, версию, размер, SHA256, лицензию и доступ. Не удалять оригиналы при обновлении. Изменения статуса только на основании наблюдаемого результата.
+
+## Порядок
+Проверить актуальную ветку и LATEST → выбрать один task → зафиксировать входы и scope → создать ветку → спецификация → независимые обращения к Gemini и DeepSeek → исправления и подтверждение версии → финальный Claude → общий PASS + решение владельца → реализация → фактические тесты → отдельный аудит кода Gemini и DeepSeek → исправления и повторные тесты/проверки → финальный Claude → общий PASS + решение владельца → обновление документов и PR. Не сливать самостоятельно. Изолировать RC2.
+Если нет доступа к GitHub: сформировать именованные Markdown/patch, список путей и версию base; не заявлять запись. В следующем чате передать LATEST, не полную историю.
+## Аудит
+ID, severity CRITICAL/MAJOR/MINOR/SUGGESTION, location, evidence, impact, fix, acceptance_test, status OPEN/FIXED/REJECTED/DEFERRED. Major/Critical блокируют гейт; изменение scope требует утверждения. Claude — полноценный финальный независимый аудит после Gemini/DeepSeek с компактным пакетом контекста, доступом к нужным исходникам/логам и правом INSUFFICIENT_EVIDENCE. Сокращается объём передачи, не глубина необходимых проверок; не считать согласие доказательством.
+## Когда обновлять
+После принятого решения, каждого аудита с исправлением, завершённого/неудачного прогона и перед сменой чата. Не оставлять значимые сведения только в чате. Не обязано быть по одному коммиту на сообщение; логически целостный пакет предпочтителен.
+
+## Обязательный внешний аудит
+Полный порядок, правила обращения к коллегам, привязка вердиктов к версиям и блокировка при разногласиях: [MULTI_MODEL_REVIEW.md](MULTI_MODEL_REVIEW.md). В каждом новом чате ChatGPT восстанавливает незакрытые ревью и сам готовит очередное обращение. Владелец переносит запрос/ответ вручную, если прямой интеграции нет. Отдельно сохранять исходные запросы и ответы, REVIEW_LEDGER.md, diff, тестовые логи. Не завершать задачу по самооценке автора.
+
+## Минимальный чек-лист завершения шага (предложение ChatGPT; GEM-D00-010 получен частично)
+1. Определить task, base/candidate SHA, тип события и scope. Если это ответ коллеги — сохранить его оригинал либо обозначенный конспект в audits/<task-id>/ или discussions/<task-id>/; не изменять исходный вердикт.
+2. Записать ID замечаний, исправления и фактические проверки в RESULT/аудит; при новом кандидате обновить manifest и ledger. Для реализации приложить diff, команды/логи; для решения обновить ADR/INDEX. Не создавать пустые файлы по всем категориям.
+3. Обновить REVIEW_LEDGER и статус задачи, затем CURRENT_STATE/LATEST: что изменилось, что блокирует, кто следующий, какие файлы передать. Метаданные не меняют кандидат только при неизменности содержательных файлов по регламенту.
+4. Проверить доступность файлов, отсутствие секретов/закрытых данных, diff и SHA. Коммит/PR на отдельной ветке. При отсутствии доступа — один компактный пакет: task ID, base SHA, точные пути, новые тексты или patch, реальные проверки, неполученные ответы, следующий шаг; попросить владельца перенести, не заявлять публикацию.
+Пример: Gemini вернул замечания D00 → audits/D00/<candidate>-Gemini.md + tasks/D00/REVIEW_LEDGER.md; исправленные документы в новой ревизии; LATEST показывает ожидаемое действие. Для неполного ответа не придумывать вердикт; при полученном итоговом вердикте, но пропущенном фрагменте отдельного замечания явно записать неполноту, не считать это замечание закрытым и запросить точечное подтверждение в следующем ревью.
+
+===== END FILE: docs/WORKFLOW.md =====
+
+===== BEGIN FILE: experiments/classifier_rc2/STATUS.md | blob 6d11e667bcc496245e38f4513aae56e94aa41b3a =====
+# RC2 — замороженный эксперимент
+Источник: предыдущие аудиты и локальный handoff; первичные ZIP/отчёты нужно перенести отдельно. P1 разрешён ранее по статическому аудиту; refit/sealed test не разрешены без ручных гейтов.
+- 481 кандидатов Silver: dev 358 (исторические train299+val59), calibration60, sealed test63. Grouped 5-fold OOF; 19 классов, 11 headline. Внутренние сплиты обучения/early stopping/порогов.
+- 13 конфигураций: B0, E00_title, E00_body, E01, E01_projected, E02, E03, E04, E05, E06, E07, E07_projected, E08. BiomedBERT и MedCPT заморожены; train heads. E00 и neural могут получать разные поля; не чистая абляция.
+- Seed0 все 65 фолдов; после ручного отбора финалистов seed1/2 и ensemble OOF. Freeze finalists, без искусственной квоты. Micro-P≥0.80 guardrail по pooled OOF; невалидный recall comparison помечать, paired bootstrap delta recall, macro AP/F1 и primary/secondary, evidence necessity/sufficiency/random control; пороги только согласно протоколу. Сначала отчёты и решение, затем refit/cal, затем отдельно sealed. Не добавлять новые статьи в P1.
+- Статусы из обсуждения PROMISING_SILVER/INCONCLUSIVE, TECHNICAL_FAIL, SILVER_UNDERPERFORMER, DEPLOYMENT_FAIL, GOLD_REJECT. Не заменять Gold слабой разметкой.
+- Сообщалось 34/34 тестов, проверка хэшей, 418 доступных dev/cal, 0/63 test; реальные GPU/энкодеры/обучение и Gold не подтверждены. Технический GO не качество модели.
+- Локальные пакеты ScienceAI_RC2_Local_Full.zip / ScienceAI_RC2_Local_Runner.zip: Windows Python 3.11, torch CUDA12.4, GPU check, verify input hashes, prepare, embed, train, export. Не подтверждён Windows запуск; не менять batch/CPU fallback, версии среды без отдельного run. Следующий шаг пользователя: 00_install.bat, 01_check_gpu.bat, передать лог; затем только при успехе.
+- В RC2 локальные номера BAT не равны Colab этапам. Не запускать refit/sealed случайно.
+
+===== END FILE: experiments/classifier_rc2/STATUS.md =====
+
+===== BEGIN FILE: handoff/LATEST.md | blob c25ad34cdcb2fa20fa810d190946149d0d743940 =====
+# Science AI — вход в новый чат
+Срез 2026-12-04, документация v1.0 draft. Репозиторий Timdudkin/Science-AI.
+1. Прочитай AGENTS.md, docs/PROJECT_VISION.md, docs/CURRENT_STATE.md, docs/ROADMAP.md, decisions/INDEX.md. Для любой задачи — docs/WORKFLOW.md и docs/TASK_PROTOCOL.md.
+2. Миссия: собственный обучаемый научный ИИ для медицины: ответы с доказательствами, критика, новые знания, гипотезы и воспроизводимые статьи. Гибридная память и CPT/SFT — гипотезы, не доказанные решения.
+3. Фактическое состояние: Workbench 0.7.2, Classifier 1.0.0, Silver v0.1; RC2 разрешён только P1, реальные GPU результаты не подтверждены. Не трогать sealed/refit без гейтов.
+4. Текущая стратегическая задача D00 — принять документацию и правила (tasks/D00/RESULT.md, audits/D00/SELF_REVIEW.md). Следующая S01: **tasks/S01/TASK.md** — ограниченная спецификация фундаментальных требований с feasibility и последовательным аудитом. Не начинать параллельную разработку S02–S11. RC2 продолжается по собственному замороженному протоколу.
+5. Дискуссии R1/R2 в discussions; прежнее параллельное распределение задач отменено. ChatGPT обязан инициировать независимые обращения к Gemini и DeepSeek, затем организовать последовательные проверки и исправления; Claude всегда финальный аудитор. Отдельные гейты общего одобрения для спецификаций и фактического кода ChatGPT/Codex. Codex — реализация только после согласования. Прочитай docs/MULTI_MODEL_REVIEW.md и восстанови незакрытые ревью. Если нет прямого канала к коллегам, подготовь запросы для передачи владельцем; не имитируй ответы.
+6. Не хватает первичных архивов/логов; см. docs/SOURCE_REGISTER.md. Не считать досье дословным архивом всех чатов.
+7. Перед уходом из чата сохранить результаты, обновить LATEST и CURRENT_STATE. Ветка/PR, без автоматического merge. Если нет записи — patch и пути. Проверить base SHA и статус PR перед работой.
+
+8. D00 тоже ожидает настоящих внешних аудитов. Самопроверка ChatGPT не является общим PASS. См. tasks/D00/REVIEW_LEDGER.md. Не объединять PR #1 до прохождения гейта и решения владельца.
+
+9. Первый аудит Gemini: CHANGES_REQUIRED на 5d8f1bd. DeepSeek: INSUFFICIENT_EVIDENCE на запрошенном 4194c83, CHANGES_REQUIRED на фактически прочитанном fd1b3a8; пакет версий был воспринят неполно. См. ledger и отчёты. D00 WAITING_FOR_REVIEW, S01 и merge запрещены. Следующий шаг — единый зафиксированный пакет без наложения версий, подтверждение доступности S01 и manifest, проверка замечаний DeepSeek и повторное согласование Gemini/DeepSeek, Claude последним. Актуальный SHA и ссылки только в ledger.
+
+10. Уточнение владельца: ChatGPT обязан критически оценивать каждое предложение до правок и просить коллег о коротких предметных ответах; см. MULTI_MODEL_REVIEW §4.2–4.3, prompts/REVIEW_REQUESTS.md и ADR-015. Не менять научную архитектуру автоматически вслед за аудиторами. Результаты переоценки Gemini в audits/D00/Gemini-critique.md. Новый кандидат включает это уточнение; pinned SHA и актуальный пакет в ledger.
+
+===== END FILE: handoff/LATEST.md =====
+
+===== BEGIN FILE: handoff/LITE.md | blob b5d4dac5207c7f72ac42a43a3e2f3ffe218958fa =====
+# Compact context for Claude / short audit
+Science AI: обучаемая научная LLM для медицины + provenance-память + независимый verifier + вычислительная лаборатория + governance + контролируемый learning. Цели: доказательные ответы, критика, новые знания, гипотезы, реальные исследования. Не клиническое назначение лечения.
+Сейчас Workbench 0.7.2, Classifier 1.0.0, Silver v0.1, RC2 только P1; LLM и остальные компоненты — проект. Не менять RC2. Следующий стратегический шаг S01, затем SIB pilot до обучения. CPT/SFT/retrieval сравнить, не предрешать 32B+.
+Аудит одного артефакта: только Critical/Major и самые полезные Minor. Для каждого ID, дефект, последствие, исправление, тест. Укажи недостающие данные и непроверяемые предположения. Не пересказывай документ. Не считай согласие LLM доказательством. Ответ компактный.
+
+Claude — финальный аудитор после Gemini и DeepSeek. Получи версию артефакта, краткий контекст, изменения, замечания и фактические тесты. Проверяй и спецификацию, и фактический код на соответствующем гейте. Вердикт FINAL_PASS / CHANGES_REQUIRED / INSUFFICIENT_EVIDENCE с указанием SHA/fingerprint и scope. Не подтверждай непроверенный код; запроси точечные файлы или верни INSUFFICIENT_EVIDENCE.
+
+===== END FILE: handoff/LITE.md =====
+
+===== BEGIN FILE: prompts/NEXT_CHAT.md | blob d7cd018b16d370565f255beb30d73163a471d8ae =====
+# Промпт передачи проекта
+Продолжи Science AI из репозитория Timdudkin/Science-AI. Прочитай handoff/LATEST.md, AGENTS.md, docs/WORKFLOW.md, docs/TASK_PROTOCOL.md. Уточни текущую ветку/SHA. Отличай цели, предложения, реализацию и проверенные результаты. Работай только над текущей задачей. Перед реализацией проверь наличие данных, прав, ресурсов, ограничений бюджета и acceptance tests. Если нет доступа или задача невозможна — зафиксируй BLOCKED и предложи минимальный выполнимый вариант. Не менять RC2. По итогам сохрани артефакты, аудит, результаты, ограничения и обнови handoff/CURRENT_STATE; если запись недоступна, верни patch с путями. Не сливай PR без владельца.
+
+Обязательно прочитай docs/MULTI_MODEL_REVIEW.md. Сам инициируй независимые обращения к Gemini и DeepSeek по каждому существенному решению. Подготовь запросы и пакет для владельца, если прямой интеграции нет. Организуй отдельный последовательный аудит спецификации и фактического кода ChatGPT/Codex; Claude всегда последний. Не принимать решение, не переходить к реализации/следующему этапу и не объединять PR без явных PASS всех четырёх моделей на актуальной версии, реальных проверок и разрешения владельца. Не имитировать ответы коллег. Сохрани REVIEW_LEDGER и незакрытые вопросы.
+
+До внесения правок проведи собственную критическую оценку каждого предложения аудитора по MULTI_MODEL_REVIEW §4.2: доказательство дефекта отдельно от severity и качества решения, контрпример, альтернатива, цена/риски, тест; ACCEPT/MODIFY/REJECT/DEFER/NEED_EVIDENCE с аргументом. Не принимать предложения автоматически; не закрывать возражения единолично. Проси коллег отвечать кратко по prompts/REVIEW_REQUESTS.md, без повторов, сохраняя доказательства и блокеры.
+
+===== END FILE: prompts/NEXT_CHAT.md =====
+
+===== BEGIN FILE: prompts/REVIEW_REQUESTS.md | blob 4dfc29616b8d71414330505b0550ee3798c1b24d =====
+# Короткие обращения к коллегам
+Заполнить TASK, SHA, scope, материалы, ограничения, фактические тесты. Приложить минимально достаточные исходники/логи; ссылки на точную версию. Никаких фиктивных проверок.
+## Gemini / DeepSeek
+Коллега, независимо проверь TASK, SHA, scope по приложенным исходникам. Найди реальные дефекты и контрпримеры, проверь осуществимость, научную/математическую корректность и тесты. Сравни предлагаемое исправление с более простым вариантом; укажи цену, риск и проверку. Не соглашайся с автором автоматически. Сначала собственные замечания, затем сверка прежних ID. Ответ до 400–600 слов по возможности, без пересказа: ID | severity | путь/строка | доказательство | минимальная правка | тест. В конце SHA, PASS / CHANGES_REQUIRED / INSUFFICIENT_EVIDENCE, что не проверено. При необходимости продолжи отдельным завершённым блоком; не скрывай важные дефекты.
+## Claude — финальный аудит
+TASK/SHA/scope, реальные предыдущие PASS, изменения, тесты и остаточные риски: ... . Ты последний аудитор. Независимо проверь блокеры и фактические исходники, запроси недостающее. До 250–400 слов по возможности: ID | severity | evidence | fix/test; SHA, FINAL_PASS / CHANGES_REQUIRED / INSUFFICIENT_EVIDENCE, непроверенное. Не повторяй закрытое.
+## Delta-review (все модели)
+SHA, изменённые файлы/diff, ID и аргументы/тесты: ... . Проверь каждое исправление, новые регрессии и остаточные риски. До 200–300 слов по возможности: ID | CLOSED/OPEN/NEED_EVIDENCE | причина; SHA и явный вердикт. Не наследовать PASS без проверки новой версии.
+
+===== END FILE: prompts/REVIEW_REQUESTS.md =====
+
+===== BEGIN FILE: README.md | blob 396af9edd6b4c7a0b542000ba739e66cf89dc8ba =====
+# Science AI — Master Documentation v1.0 (draft)
+
+Исследовательский проект с приоритетом медицины: обучаемый научный интеллект, доказательные ответы, критика публикаций, самостоятельное приобретение знаний, проверяемые гипотезы и воспроизводимые исследования.
+
+**Начать работу:** [handoff/LATEST.md](handoff/LATEST.md) → [AGENTS.md](AGENTS.md) → [правила ведения репозитория](docs/WORKFLOW.md) → [требования к задачам](docs/TASK_PROTOCOL.md).
+
+[Миссия](docs/PROJECT_VISION.md) · [Архитектура](docs/ARCHITECTURE.md) · [Состояние](docs/CURRENT_STATE.md) · [Дорожная карта](docs/ROADMAP.md) · [Решения](decisions/INDEX.md) · [Архив](discussions/INDEX.md).
+
+Срез 2026-12-04. Это документация для ревью, не релиз научного ПО. Код, корпуса, веса и логи не мигрированы. Не клинический инструмент.
+
+===== END FILE: README.md =====
+
+===== BEGIN FILE: specifications/README.md | blob 9bf19de182085732fcf43af9727fafbe3c9d4c08 =====
+# Спецификации
+Новая спецификация начинается с tasks/TEMPLATE.md и проходит gates docs/TASK_PROTOCOL.md. Не считать концепции в research/ утверждёнными техническими заданиями.
+
+===== END FILE: specifications/README.md =====
+
+===== BEGIN FILE: tasks/D00/RESULT.md | blob 180f2ae53f86a7f1c322de0fecb629267f23c765 =====
+# D00 — постоянная память проекта
+Статус: UNDER_REVIEW. Scope: документация, не реализация Scientific AI и не миграция RC2.
+Созданы миссия, концепции, состояние, roadmap, ADR, инструкции агентам, регламент задач, handoff, архив доступных дискуссий и исторического досье. Независимый аудит владельца/коллег не выполнен. Первичные ZIP, данные, веса и полная выгрузка чатов не перенесены. Следующее: проверить PR, утвердить D00, затем S01 по одному артефакту. Проверка структуры/коммитов не подтверждает научную работоспособность.
+
+Дополнение по прямому указанию владельца: docs/MULTI_MODEL_REVIEW.md, ADR-014 и REVIEW_LEDGER фиксируют обязательные внешние обращения, согласование и отдельный аудит кода, Claude последним. D00 остаётся UNDER_REVIEW; внешние ответы ещё не получены. Не считать добавление регламента его независимой приёмкой.
+
+Первый внешний аудит Gemini исходного кандидата 5d8f1bd: CHANGES_REQUIRED (итог получен). 001/002 закрыты по подтверждённой доступности; 003–009 и 011 FIX_PROPOSED; 010 частично получен, чек-лист предложен ChatGPT и требует проверки. Матрица SR01–SR11 добавлена, S01 не запущен. Следующий независимый аудитор DeepSeek; общий PASS отсутствует. См. REVIEW_LEDGER.md.
+
+DeepSeek: INSUFFICIENT_EVIDENCE для 4194c83; CHANGES_REQUIRED для фактически прочитанного fd1b3a8. DS-D00-01–05 сохранены, критически оценены; правки предлагаются, не приняты. Не считать этот аудит подтверждением 4194c83. См. audits/D00/DeepSeek-4194c83.md и актуальный ledger. RC2 без изменений.
+
+===== END FILE: tasks/D00/RESULT.md =====
+
+===== BEGIN FILE: tasks/REVIEW_LEDGER_TEMPLATE.md | blob 8b88e86127cd61ca0d09641b243699032269383b =====
+# REVIEW LEDGER — <task-id>
+Candidate type: DESIGN / IMPLEMENTATION / FINAL_DOCUMENT
+Reviewed candidate SHA / content manifest:
+Scope / exclusions:
+Base SHA:
+Mandatory tests and evidence:
+| Reviewer | Version reviewed | Verdict | Date | Evidence path |
+|---|---|---|---|---|
+| ChatGPT | — | PENDING | — | — |
+| Gemini | — | PENDING | — | — |
+| DeepSeek | — | PENDING | — | — |
+| Claude (last) | — | PENDING | — | — |
+Open findings / accepted minor risks:
+Owner authorization (after consensus):
+Gate status: WAITING_FOR_REVIEW
+Next actual outreach / required materials:
+Version change and invalidation log:
+Do not enter PASS without a real recorded response. Separate ledger sections for design and implementation.
+
+===== END FILE: tasks/REVIEW_LEDGER_TEMPLATE.md =====
+
+===== BEGIN FILE: tasks/TEMPLATE.md | blob 115e560abe79eab98b1759d81bb9e19b3409ecfc =====
+# TASK-<ID> — <название>
+Status: PLANNED
+Base commit / branch:
+Owner approval:
+## Цель и минимальный результат
+## In scope / Out of scope
+## Входы и доказательство доступности
+- Файлы, версии, SHA, лицензии, доступ:
+- Зависимости и условия:
+## Ресурсы и реализуемость
+- Инструменты/железо/память/сеть:
+- Smoke/benchmark:
+- Бюджет и согласованный предел:
+- Ограничения/блокеры и упрощённый вариант:
+## Выходы (пути и формат)
+## Процедура реализации
+## Acceptance tests (команда или ручная проверка, ожидаемое поведение)
+## Stop / rollback / safety
+## Аудиты и исправления
+## Результат
+- Что фактически выполнено:
+- Коммиты/артефакты:
+- Команды и результаты тестов:
+- Не выполнено/ограничения:
+- Вердикт и следующий шаг:
+
+## Обязательные гейты общего одобрения
+- Design candidate SHA / fingerprint; Gemini PASS / DeepSeek PASS / ChatGPT PASS; Claude FINAL PASS последним; owner approval:
+- Code/document candidate SHA / fingerprint; actual diff, tests, logs; Gemini PASS / DeepSeek PASS / ChatGPT PASS; Claude FINAL PASS последним; owner approval:
+- REVIEW_LEDGER.md, исходные запросы/ответы, незакрытые замечания:
+- Если ответ отсутствует — WAITING_FOR_REVIEW, запрос владельцу; при несогласии — BLOCKED. Любые содержательные изменения аннулируют прежние PASS до повторного подтверждения.
+
+===== END FILE: tasks/TEMPLATE.md =====
+
+===== END D00 CORE PART 6/7 | 11 FILES | 6970ffd =====
