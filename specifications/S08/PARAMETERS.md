@@ -1,4 +1,4 @@
-# S08 A0 — parameter/admission register v0.3
+# S08 A0 — parameter/admission register v0.4
 No values below are accepted merely by this file. Immutable S01 controls remain mandatory; design-specific selections PROPOSED. UNKNOWN blocks the corresponding execution gate, not documentary critique. No numeric performance threshold inferred from R1/R2.
 | Item | Working proposal / status | Evidence / must freeze by |
 |---|---|---|
@@ -15,5 +15,17 @@ No values below are accepted merely by this file. Immutable S01 controls remain 
 | Rights/roles | Custodian, independent evaluator/statistician as applicable, private runner/storage/access UNKNOWN | Explicit appointments, competence/conflict/access manifests, rights, threat boundary, negative fixtures prior to applicable admission. |
 | Isolation | Frozen M0; exact train/exam lineages, no protected access to training/developer; DS-A2 | Private key, manifest and evaluator independent recomputation; blind run IDs, no network/tools/state. Before any scored run incl pilot. |
 | Stop | No unregistered retry, no adaptive sealed tuning; rollback adapter | Preapproved cap, exact checkpoint resume policy, failure taxonomy/invalidations, independent rerun plan, all attempts, actual logs. |
+## v0.4 mandatory additional registers
+| Item | Freeze/evidence |
+|---|---|
+| Variance | Comparable independent dev pairs, n_var>=2, n−1 df, exact min/cap/adequacy criterion, upper range/sensitivity; n=1 no estimate; conservative bound or justified external scenario. Procedure pre-dev, exact N/CI/precision/power evidence before confirm. |
+| Format | Same-interface nonprotected independent known-answer control, per-model/family validity floor, minimum positive-control accuracy, invalid/refusal ceilings, parser/decoding and routing pre-dev; no sealed switch. |
+| Denominator | All registered facts/within-fact paraphrases equal weight, invalid/refusal wrong on answerable, missing technical; separate direct/probes/old/unknown/false/calibration. Exact rubric pre-dev and manifest before protected. |
+| Matrix | Recipe×pair×model×world/stratum×probe/family×protocol×item keys, full C/K per recipe, explicit N/A, exact M0 pointer; schema and fixtures pre-dev, exact manifest before scoring. |
+| Error control | Single primary IUT, valid component tests and separate negative/secondary/selection/look claims, program/line/parent/branch FWER allocations and separate compute/disclosure caps before protected; margins/method pre-dev. |
+| Status | Technical FAIL/INVALIDATED distinct; measurement floor BLOCKED/INCONCLUSIVE, precise excluded benefit/clear harm only registered inference -> scientific FAIL, straddle INCONCLUSIVE, descriptive never confirm PASS. Lock pre-dev. |
+| Access | Actual identities/ACL/mounts/one-way exports, assigned fact allowed, key/other arm/exam/feedback/log/metadata denied; quarantine/closure and fixtures before admission. |
+| Full cost | Actual representative measured full profile and stage/whole-program matrix costs incl retries, failures, rerun, before scored-dev and update before each reserve; 0h now. |
+| Selection | Finite ordered config list, fit/floor criteria, attempt/time caps before probe; exact dev pair count/matching/cost tie before scored-dev. |
 ## Required stage evidence
-F0 current: documentary synthesis and critique only; not full pre-dev DESIGN approval. Before model download/compute/implementation: owner/coordinator specific scope and budget, relevant accepted design and permissions; non-scored technical calibration only explicit separate admission. Before scored-dev: no TBD in applicable metrics/margins/rubric/budget/selection/rights/roles/model/data/config/fixtures; freeze accepted DESIGN hash and code admission evidence. Before protected reservation/access: exact N, seed plan, configuration, claims/CI/power, manifest procedure, rights/roles, approvals and costs fixed; after M0 freeze generate protected worlds privately, verify manifest and oracle before scoring. No post-reveal changes. S01 §7 governs. 
+F0 current: documentary synthesis and critique only; not full pre-dev DESIGN approval. Before model download/compute/implementation: owner/coordinator specific scope and budget, relevant accepted design and permissions; non-scored technical calibration only explicit separate admission. Before scored-dev: no TBD in applicable metrics/margins/rubric/budget/selection/rights/roles/model/data/config/fixtures; freeze accepted DESIGN hash and code admission evidence. Before protected reservation/access: exact N, seed plan, configuration, claims/CI, prospective justified precision/power/coverage for confirm, exact descriptive plan for pilot, program error/disclosure/compute allocations, manifest procedure, rights/roles, approvals and costs fixed; after M0 freeze generate protected worlds privately, verify manifest and oracle before scoring. No post-reveal changes. S01 §7 governs. 

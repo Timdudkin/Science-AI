@@ -1,0 +1,19 @@
+# S08 v0.4 — independent Learning-author dispositions
+v0.3 4980f8eb95fa34b61d0a2bddc00933db432cfcf0, metadata 95c4a45ec840562bbc06012e08e277cb905b5f9d; source main df7eca7a32d7e9dfea5c969fb4ab62d05cb11838. Correction 1/3 on publication; no inherited PASS. 
+| ID | Severity / decision | Rationale and correction | Verification planned |
+|---|---|---|---|
+| AUD-SCOPE-01 | BLOCKER transport ACCEPT | Access failure not scientific defect. Exact self-contained text packet with document boundaries, normative verbatim, manifest, diff and history; no permission change. | Reader confirms all required blocks, missing -> insufficient evidence. |
+| A08-01 | MAJOR ACCEPT/MODIFY | n=1 ZERO df. Comparable independent dev pairs, min>=2 plus adequacy/precision/cap, sensitivity and bounded fallback, no fact variance. Protected pilot default no reuse. | n=1 rejects, n=2 not automatic adequacy, unaffordable N blocks; statistician. |
+| A08-02 | MAJOR ACCEPT/MODIFY | Same-interface nonprotected known-answer control, format floor, valid wrong vs invalid vs missing, no false scientific null. | all-invalid/control fail vs valid precise and uncertain null; no sealed reformat. |
+| A08-03 | MINOR ACCEPT/EXTEND | IUT one conjunction only; negative-claim union and other claims require own error control. Explicit S01 §5 program/lineage alpha/access/compute and no reset. | component levels, global/mixed null, overlap, negative union. |
+| A08-04 | MINOR ACCEPT | Explicit per-recipe/pair matrix keys/strata/N/A/exact M0 pointer, missing technical. | missing K2/cross/probe/item block, valid N/A pass. |
+| A0-01 | MINOR MODIFY | K required every recipe in THIS design; reject universal unconditional S01 change. | per-recipe matrix and normative §4. |
+| A0-02 | MINOR MODIFY | Exact descriptive plan before protected, prospective precision/power/coverage for confirm; not power for N=1 or actual simulation now. | pre-dev variance procedure and pre-confirm N evidence. |
+| A0-03 | MINOR ACCEPT | Explicit actual measured profile and full matrix budget pre-dev; no compute now. | pre-dev evidence/over-cap block. |
+| C08-01 | Material prerequisite ACCEPT | Separate stage + aggregate costs/attempt caps incl full C/K/probes/eval/retries/rerun. | measured full accounting, over-cap block. |
+| C08-02 | MAJOR clarification ACCEPT/EXTEND | Own mapping allowed, key artifact denied; per-arm identities/mounts/export, shared developer no protected data, inference/scorer separated; side channels and closure. | positive own-fact, negative other/key/list/feedback/cache/network/metadata/relay. |
+| C08-03 | MAJOR ACCEPT | All-fact denominator, fixed parser, separate invalid/refusal/missing, per-pair D/G/E/U and K/probe priors, precise fail vs uncertainty, descriptive never confirm. | collapse/K-only, floor, null and harm-straddle fixtures. |
+| C08-04 | ACCEPT | Finite candidate/config/fit rules/caps before probe, locked dev selection, retain failures. | unauthorized attempt blocks. |
+| SELF-V04-01 | MAJOR clarification | S01 §5 audit feedback, atomic reserve/closure/quarantine, unknown exposure and retry/rerun, no alpha return. | race/metadata/alias/retry fixtures. |
+| SELF-V04-02 | MAJOR clarification | IUT positive conjunction not union of negative assertions; separate error control or descriptive, precautionary rollback allowed. | statistician validates negative-claim procedure. |
+Gemini access INSUFFICIENT_EVIDENCE; Qwen advisory CHANGES_REQUIRED and incomplete S01 §§4–5; DeepSeek limited PASS omitted required norms/ledger/history, reserve appointment unconfirmed; coordinator CHANGES_REQUIRED. No votes or verdict transfer. R1/R2 dispositions unchanged, DS-A2 OPEN (key ≠ B3, evaluator-only, block/invalidate, tests pending). All findings author-addressed pending independent verification, not closed. G0-HW/ROLE/BUDGET remain execution blockers. No training, weights, tests, simulations, protected access or external send.

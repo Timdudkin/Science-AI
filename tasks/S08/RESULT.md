@@ -3,3 +3,6 @@
 
 ## R1/R2 synthesis (2026-12-04)
 Read main 55c2e005da4db03e259db623f0ed5e356179e9c4, actual R1/R2 records and both S08 coordinator comments, STREAMS and S01 §§4/7. Main vs common base +5 coordination commits, all 13 frozen pins unchanged (API comparison). Own dispositions in audits/S08/R1_R2_DISPOSITION.md, integrated DESIGN v0.3 and PARAMETERS, feasibility delta, audit prompt. Original R1/R2 records copied exactly by blob from main, prior v0.2 files archived. No code, training, corpus or weight download, no benchmark/tests, no compute or paid expenditure, no new reviewer transmission. No actual hardware/role/rights measurements; no accepted numeric thresholds or recipe. Documentary critique candidate ready, not final DESIGN admission. Scope files only; candidate SHA and manifest in handoff follow-up metadata. No fundamental conflict requiring S01 amendment identified.
+
+## v0.4 documentary correction
+Variance/floor/status/multiplicity incl negative claims and S01 §5, complete per-recipe matrix, access contract, full costs/capped selection corrected. Review originals and v0.3 archived. First correction batch 1/3 on publication; no implementation/training/weights/data generation, tests/simulation/compute/protected access or spend. No PASS or executable DESIGN approval. 

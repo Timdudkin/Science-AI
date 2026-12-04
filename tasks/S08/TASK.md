@@ -13,3 +13,6 @@ See REVIEW_LEDGER; no formal S08 verdict, 0/3 formal corrections, historical par
 
 ## R1/R2 completed — integrated documentary pre-design
 Main 55c2e005da4db03e259db623f0ed5e356179e9c4 original responses and coordinator comments read; own disposition and integrated DESIGN v0.3 + PARAMETERS + FEASIBILITY, exact snapshot package for independent audit. Gate 0 remains documentary; no executable approval, resource/role/rights unknown. Next independent critique of integrated candidate only; no repeated R1/R2. Coordinator dispatches, no uncoordinated sends. No new task.
+
+## v0.4 correction 1/3
+Batched review findings, preserve v0.3, S01 and DS-A2, prepare independent re-review text. No repeated R1/R2, no experiment or scope expansion; coordinator-only dispatch.
