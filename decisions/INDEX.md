@@ -27,3 +27,5 @@
 Для новых ADR: контекст, варианты, аргументы/источники, риски, принятое решение/кто утвердил, последствия, тесты, условие пересмотра. Не переписывать историю.
 
 S01 thematic proposals: R1/R2 v1.3, R3 v1.2, R4 v1.3 SUPPORT in limited conceptual scope, see closure files in discussions/S01. Existing ADR statuses unchanged until formal integrated SPEC acceptance. Not a new accepted ADR.
+
+Integrated SPEC v0.1 UNDER_REVIEW (not accepted ADR); old R01–R10 registry remains until formal gate and owner acceptance.

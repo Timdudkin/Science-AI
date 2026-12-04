@@ -42,3 +42,5 @@ R4 v1.1 reviewed: Gemini/Grok SUPPORT, Claude/ChatGPT REVISE. Four findings asse
 R4 v1.2 reviewed: Gemini/Grok SUPPORT, Claude/ChatGPT REVISE. Two findings assessed, v1.3 frozen for third bounded delta review; escalate further material disputes. No formal acceptance, implementation, experiments, thresholds or RC2 changes.
 
 R4 v1.3 thematic SUPPORT from all four; final low Claude finding accepted for integrated SPEC, no fourth cycle. All thematic rounds complete. Integrated SPEC and formal review still pending; no experiments, implementation, thresholds or RC2 changes.
+
+Integrated S01 SPEC v0.1 candidate assembled. 10/10 R and 11/11 SR row presence, closure traceability, MVP, stage constraints and future pointer reviewed statically; no formal PASS, empirical tests or owner acceptance. Grok first, ChatGPT/Grok current version, Claude last. RC2/main unchanged.

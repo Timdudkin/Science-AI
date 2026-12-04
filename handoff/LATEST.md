@@ -22,3 +22,5 @@ D00 ACCEPTED, PR #1 merged, main at acceptance 1afed89033b3fd421910cb81f607b4cbc
 
 ## S01 — завершение тематических обсуждений
 R1/R2 v1.3, R3 v1.2, R4 v1.3 supported; проверенные версии не изменять. Собрать единый SPEC, затем formal ChatGPT/Grok PASS и Claude FINAL_PASS последним, owner acceptance. Gemini точечно. Ledger содержит текущий кандидат/следующий шаг. Не начинать S02, не изменять RC2.
+
+S01 integrated candidate v0.1 exists at specifications/S01/SPEC.md. Read ledger for pinned SHA and audit order. First formal Grok, ChatGPT/Grok approval and Claude last; Gemini targeted. Do not implement or merge before owner acceptance.

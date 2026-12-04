@@ -8,7 +8,7 @@ Round S01-R1: common self-contained prompt in discussions/S01/ROUND_01_PROMPT.md
 | Grok | Received (owner label Groq) | PENDING |
 | Gemini | Received targeted consultation | Not mandatory |
 | Claude | Received targeted consultation | PENDING (final review last) |
-Next: assemble integrated specifications/S01/SPEC.md and freeze formal review candidate. R4 v1.3 SUPPORT by all four; nonblocking CLAUDE-R4-V13-D1 carried to SPEC, see SYNTHESIS_R4_V1_3_CLOSURE.md. All thematic rounds closed, no further R4 cycle. Formal S01 initial review not yet completed; no PASS or owner acceptance, no S02 or RC2 changes.
+Next: initial independent formal review of integrated S01 SPEC v0.1 by Grok; candidate SHA/blob to be recorded separately after freeze. See specifications/S01/SPEC.md and prompts/S01/SPEC_V0_1_GROK.md. Preliminary self-review only, no PASS. Gemini targeted if necessary; Claude last after ChatGPT/Grok PASS. Formal correction counter 0 after initial candidate, thematic loops not reset; no S02/RC2 changes.
 
 R1 replies and comparison saved in discussions/S01. No final verdict, no actual scientific evaluation. Owner relay only; Gemini remains targeted consultant, Claude's preliminary input does not replace final audit.
 
@@ -47,3 +47,5 @@ R4 v1.2: planned closure before audit, emergency quarantine of outstanding permi
 R4 v1.3: terminal default quarantine for outstanding frozen branches, specific experiment independence admission, limited exposure probe without proof of absence. Frozen for third bounded review. No empirical results or consensus.
 
 R4 v1.3 closure: all four SUPPORT in thematic scope. Carry forward quarantine domain fixed before access; no mutation of reviewed versions. R1/R2/R3/R4 synthesis complete, formal integrated document pending.
+
+S01 integrated v0.1 assembled; R01–R10/SR01–SR11 and carry-forwards integrated, old REQUIREMENTS unchanged, all stage resources unconfirmed. Formal initial audit pending.
