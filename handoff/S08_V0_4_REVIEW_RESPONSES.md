@@ -1,0 +1,12 @@
+# S08 v0.4 — received re-review reports (2026-12-04)
+Candidate 9ff82c2b1a18bba41ece4c0fe5a8414efac8b23c. Owner-relayed responses, model identities/read scopes self-reported. Below is a faithful structured summary of received substantive findings and limitations (not verbatim transcript); exact user messages remain in conversation. No inherited PASS.
+## DeepSeek
+Reported CHANGES_REQUIRED, claimed independent reviewer. Read CROSS_REVIEW L0–43; DESIGN L0–288 of claimed 432; PARAMETERS L0–48; CANDIDATE_V0_3 L0–34; handoff/S08 L0–31. Explicitly missing full DESIGN §§8–9, FEASIBILITY, REVIEW_LEDGER, RESULT, S01 §§2–3 supplement. No declared read of S01 §§4–5/ADR-018/019 or candidate v0.4 manifest. 
+A08-03 MAJOR: actual alpha/statistician plan pending, asks exact alpha, adjustments, test ordering/stop and named approver in PARAMETERS.
+DS-A2 MAJOR: status OPEN, asks positive/negative fixtures, PASS/FAIL, responsible person, execution before scored-dev.
+TRANSPORT-01 MAJOR: claims handoff uses v0.3 SHA and manifest v0.4 absent; asks update handoff and create new manifest.
+A0-03/C08-01 MINOR: zero budget/unknown hardware, claims measurement obligation not explicit; asks pre-dev trigger forward/backward/save/reload and cap block.
+C08-02 MINOR: ACL roles/tests pending; asks list positive own-fact, negative other-arm/key/feedback and PASS criteria.
+Reports other earlier items closed: A0-01/02, A08-01/02/04, C08-01/03/04, SELF-V04-01/02; overlap C08-01 both closed and minor finding retained as reported.
+## Qwen3.6
+Advisory only, INSUFFICIENT_EVIDENCE due read scope, not scientific design defects. Candidate SHA/tree/metadata/packet correctly cited. Reports full DESIGN §§1–9, PARAMETERS, V0_4_DISPOSITION, FEASIBILITY, REVIEW_LEDGER, SOURCE_REGISTER, TASK, audit prompt, manifest v0.4 and original v0.3 review/corrections/cross-review; ADRs and R1_R2_DISPOSITION previously read. Packet header/pins/change inventory, CORE-1/2, HISTORY-11..14, DIFF read; CORE-3..12, S01, HISTORY-1..10 truncated. S01 §§4–5 not obtained verbatim, final marker missing, diff not replayed, RESULT content covered only by ledger. GitHub metadata not independent rehash. Reports all 14 prior IDs addressed in text; no new material contradiction. DS-A2 and hardware/roles/budget intentionally staged. Notes conservative variance bound/Hoeffding may be unaffordable, independent statistician should verify adequacy; confirm interface identity between dev and protected; ACL/DS-A2/alpha actual evidence pending. Cannot supply mandatory PASS. 

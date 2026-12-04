@@ -1,0 +1,202 @@
+После принятия только организационный WIP=1 (включая историческую преамбулу SPEC) и требование переноса при BLOCKED для независимого A0 в S01 §0, §4, §9 (включая readiness/status) заменяются ограниченным исключением. Внутренние фазы S02 последовательны. Все R/SR, логические зависимости, научные критерии, права, экспозиция/sealed и гейты неизменны. Исторический принятый SPEC сохраняется побайтно. Канонический указатель явно ссылается на это исключение. ADR-018 сохраняется; два чата ChatGPT не независимые внешние аудиторы.
+## Координация
+Основной чат — единственный координатор и редактор общих CURRENT_STATE/LATEST/INDEX/контрактов. В handoff/STREAMS.md до активации каждого task записать slot, task ID, ответственного, branch, base/contract SHA, разрешённые write paths и read-only зависимости, ресурс/очередь, права и exposure scope, статус/next gate. Для feasibility допускаются явно UNKNOWN входы/ресурсы/роли как предмет проверки; до регистрации scope, прав на саму проверку, разрешённых путей и лимита feasibility работа не начинается. UNKNOWN не разрешает scored-dev, training, protected или иной этап, требующий подтверждённого входа. Изменения реестра сериализовать через expected SHA; конфликт — перечитать. WAITING_FOR_REVIEW/BLOCKED занимают слот до явного defer/stop. При отсутствии координатора — только уже допущенный scope, не новые task/контракты/merge. Каждый поток имеет TASK/RESULT/REVIEW_LEDGER и отдельный handoff. Второй чат сообщает изменения через GitHub/владельца; прямой связи не предполагать.
+## Допуски и интеграция
+До запуска и merge проверять реальные зависимости, непересечение write scopes, права, независимость данных/экспозиции и ресурсы. Новый чат не очищает утечку. Один GPU — согласованная очередь, никаких двойных резервов/платных ресурсов без разрешения. Общие эксперты/custodian только при доказанной независимости, правах и ёмкости. Конфликт — приостановить затронутую работу. DESIGN и отдельно IMPLEMENTATION (для кода) проходят ChatGPT + активный Grok/DeepSeek + Claude последним + владелец; отдельные SHA и вердикты, один общий запрос на фазу. Координатор ведёт FIFO по готовым frozen пакетам на каждого общего аудитора (включая Claude): не более одного отправленного незавершённого пакета на аудитора и не более одного ожидающего пакета на слот/гейт; объединять два scope в один пакет только если оба готовы, с отдельными SHA и вердиктами. При лимите действуют ADR-018 и WAITING_FOR_REVIEW, без переноса PASS/пропуска Claude. Следующий пакет после ответа либо явной записи недоступности/закрытия текущего; при недоступности Claude не отправлять повторно до восстановления доступа. Владелец до активации согласует предельную нагрузку (число переносимых запросов за выбранный период) и денежный/compute бюджет; при неизвестной квоте не обещать доступ, работать только в разрешённом объёме. Краткость не сокращает глубину обязательного аудита. Интегратор проверяет фактический diff, совместимость, актуальный base и применимые тесты, merge последовательно и с разрешением владельца. Изменение существенных входов/контрактов/артефактов требует повторного аудита затронутого scope. При смене base по умолчанию короткий delta-review обязательных аудиторов (Claude последний). Узкое исключение только для независимой интеграции в пилоте: до первого ревью фиксировать полный список существенных входов/зависимостей (включая транзитивные, общие контракты, env/lockfiles, данные/manifest, тесты, права и exposure scope) и их версии/хэши. Перед merge сравнить старую/новую base и итоговое дерево, проверить, что весь diff base вне этих путей/зависимостей и write scope, все существенные входы и содержательные файлы кандидата идентичны, конфликтов нет, повторить применимые интеграционные/acceptance checks и сохранить evidence в ledger. Только при выполнении всех условий прежний PASS сохраняется в прежнем scope (не PASS всей новой base); иначе, включая неполный manifest, неизвестные зависимости или изменение общих правил, новый delta-review. Не подменять проверку заявлением координатора. Повторная проверка не раскрывает sealed повторно; если нельзя провести безопасно, BLOCKED либо новый независимый план по S01.
+## Проверки и stop
+T1 два независимых слота допускаются, третий отклонён; T2 конфликт write paths/GPU/stale ref блокируется; T3 A0 без oracle/ролей/ресурса/своего DESIGN не допускается; T4 PASS одного слота не разблокирует чужой гейт, shared sealed/exposure блокирует подтверждение; T5 общий контракт и несовместимый merge требуют согласования/повторной проверки; T6 возврат WIP=1 без утраты результатов. На контрольной точке записать реальные принятые артефакты, конфликты, ожидание ресурсов/аудита и нагрузку владельца; не заявлять причинное ускорение из одного наблюдения. До активации зафиксировать в STREAMS.md численные лимиты владельца для compute/расходов и передачи запросов аудиторам (единица, период, расход и остаток); платный бюджет по умолчанию 0, неизвестный ресурс не даёт допуска к затратному действию. При первом конфликте немедленно блокировать затронутое действие до разрешения и записать incident ID/причину; два отдельных подтверждённых организационных инцидента за пилот (не повтор одного сбоя/повтор запроса) — stop расширения, контрольная точка и согласование возврата WIP=1. Нарушение/угроза безопасности, превышение согласованного бюджета или отсутствие допуска — немедленно остановить затронутый scope, при неизвестной области шире по S01. Лимит аудитора — WAITING_FOR_REVIEW, при невозможности продолжить в согласованном бюджете передач — stop/решение владельца, без ослабления гейтов. На stop не активировать новые задачи; зафиксировать судьбу обоих слотов с владельцем, не продолжать небезопасный эксперимент.
+DS-A2: обязательный перенос в S08 DESIGN и ledger «A0 oracle-key ≠ B3 oracle evidence», ключ только оценщику, не модели; contaminated key BLOCKED перед scored A0. 
+===== END CORE-13 =====
+
+===== BEGIN HISTORY-1 | FULL FILE | discussions/S08/history/R1_RESPONSES.md | blob 70e78a11d2c222a9fec556ca6e82043e59130151 | JS UTF-16 units 9413 =====
+# Combined R1 — actual owner-relayed responses, 2026-12-04
+Input package 1ff9cfed2d884588fc36b417462e0556e8c54465 handoff/R1_COMBINED.md; S02 7ea329556e20890ead11dc92ccc1a25c640b695b; S08 46d82862767ec3377ac4f6341ad5948227138f13. Self-reported models and access scopes, not independently authenticated. Three actual responses; Markdown inline code delimiters on paths normalized, substantive text retained. No formal verdict. Gemini partial/no repository; DeepSeek summary scope, line offsets self-reported; Qwen3.6 optional extra outside approved roster, partial scope. Grok current availability not confirmed; DeepSeek ideas useful but no automatic reserve appointment/PASS. 
+## Response 1
+Модель: Gemini | Прочитанные материалы: handoff/R1_COMBINED.md (по предоставленной ссылке прямой доступ отсутствует; база — спецификация задачи, контекст S01/ADR-019, ограничения домена Science AI).
+
+## S02 — Scientific Intelligence Benchmark
+
+**Минимальный экзамен и эталоны:** Трехкомпонентный набор ($N \ge 300$, стратифицированный по уровням Блума): (1) экстракция фактов/механизмов, (2) синтез противоречий из пары абстрактов, (3) фальсификация ложных гипотез. Независимые эталоны: двойная слепая аннотация профильными специалистами ($\kappa \ge 0.8$) + автоматическая генерация контрфактических дистракторов из ретрагированных статей (Retraction Watch) и свежих препринтов после cutoff-даты модели.
+
+**Выборка и контроль ошибок:** $N=300$ дает доверительный интервал $\pm 5.5\%$ при $95\%$ надежности, чего достаточно для детекции дельты точности $\ge 8\%$. Контроль ошибок: перекрестная проверка (A/B перестановка вариантов для исключения position bias), LLM-as-a-Judge с калибровкой по золотому стандарту (50 задач) и обязательный индекс галлюцинаций (доля ссылок на несуществующие механизмы/источники).
+
+**Альтернатива:** Вместо статического QA-бенчмарка — динамический *Perturbation Benchmark* (мутация ключевых переменных/условий в реальных статьях с проверкой инвариантности выводов).
+
+**Риски и проверка:**
+
+1. *Утечка данных (Data Contamination):* Проверка через n-gram overlap с обучающим корпусом и добавление статей 2026 года.
+2. *Эвристическое угадывание:* Введение метрики Balanced Accuracy с штрафом за уверенные ложные ответы (Calibration Error / ECE).
+3. *Смещение судьи (Judge Bias):* Слепая оценка двумя разными семействами моделей + ручной аудит $15\%$ выборки.
+
+---
+
+## S08 A0 — Parametric Learning
+
+**Минимальный эксперимент:** Дообучение базовой модели (7B–8B, QLoRA $r=16$, 4-bit) на изолированном корпусе синтетических/узкоспециализированных научных фактов ($50–100$ новых сущностей/связей, отсутствующих в претрейне, например, закрытые или сгенерированные биомедицинские протоколы). Оценка проводится по трем срезам: *Direct Recall* (прямой вопрос), *1-Hop Reasoning* (вывод следствия без контекста) и *General Capabilities* (контроль катастрофического забывания на MMLU-STEM).
+
+**Обязательные контрольные условия:**
+
+1. *Baseline (Zero-shot):* Та же модель без дообучения (доказывает новизну знаний).
+2. *RAG-контроль:* Та же модель с подачей фактов в контекст (верхняя планка).
+3. *Shuffle/Noise LoRA:* Дообучение на перемешанных фактах (отсекает эффект адаптации стиля вместо запоминания).
+
+**Альтернатива:** Вместо стандартного SFT на текстах — *Targeted Knowledge Editing* (ROME/MEMIT) или *Continued Pretraining* с перефразированием каждого факта в 5–10 синтаксических вариациях (Reversal Curse mitigation).
+
+**Риски и проверка:**
+
+1. *Поверхностное заучивание (Memorization без генерализации):* Проверка через инвертированные вопросы ($B \rightarrow A$ после обучения на $A \rightarrow B$).
+2. *Катастрофическое забывание:* Мониторинг перплексии на контрольном валидационном наборе общих научных текстов (порог деградации $< 3\%$).
+3. *Ограничения VRAM (16–24 ГБ):* Использование Unsloth/gradient checkpointing и фиксация random seed across 3 прогонов для оценки дисперсии.
+## Response 2
+**Модель:** DeepSeek. **Прочитанные материалы:** R1_COMBINED.md (строки 0–40), поисковые выдачи по S02/S08 (использованы только для контекста, не как источник предложений).
+
+---
+
+### S02 — Scientific Intelligence Benchmark
+
+**Альтернатива:** минимальный экзамен на узком корпусе UGT1A1/Gilbert, очищенном от прав, с разделением на development/sealed. Независимые эталоны — синтетические неоцениваемые калибровочные примеры плюс два независимых рейтера с арбитражем. Выборка: ≥30 кластеризованных кейсов (статья = кластер), мощность обосновать через ожидаемый SESOI. Контроль ошибок: B0–B3-гейты (корректность/критичность/покрытие), инъецированные контроли отдельно от натуральных, предрегистрация рубрики.
+
+**Риски:** (1) скрытое перекрытие прав/данных; (2) смещение или сговор рейтеров; (3) недостаточная мощность из-за кластеризации; (4) несправедливые базовые линии. **Аргументы:** R1_COMBINED.md уже фиксирует «narrow new rights-cleared corpus plus separate synthetic non-scored calibration and injected controls» (L21–L22), «independent two raters/arbitration» (L23). **Проверка:** предрегистрация, анализ мощности до сбора, аудит прав, межрейтеровая надёжность (κ), сравнение с наивными базовыми линиями.
+
+---
+
+### S08 A0 — Parametric Learning
+
+**Альтернатива:** минимальный воспроизводимый эксперимент: заморозить M0; независимо сгенерировать синтетические S1/S2; изолированные C1/C2 учат только свои факты при одинаковом протоколе/бюджете; полное перекрёстное тестирование M0/C1/C2×S1/S2 в закрытом режиме (без retrieval/tools/hints). Обязательные контроли K1/K2 — симметричные no-info/structure, old/unknown/false; метрика D=0.5[(C1(S1)−C2(S1))+(C2(S2)−C1(S2))] с отдельным учётом вреда.
+
+**Риски:** (1) загрязнение через evaluator-only ключи (A0 oracle-key ≠ B3 evidence); (2) недостаточная мощность при 0 выделенных вычислениях; (3) неконтролируемое смешение структуры и фактов; (4) скрытая деривация из противоположного плеча. **Аргументы:** R1_COMBINED.md задаёт «Frozen M0, then independent random synthetic S1/S2; isolated C1/C2 learn only their own facts» (L33–L34) и «contaminated key blocks» (L37). **Проверка:** предрегистрация, хеширование ключей, аудит утечек, анализ чувствительности к размеру S1/S2, воспроизведение на CPU-уровне.
+## Response 3
+Пакет прочитан. Теперь открою оба DESIGN.md на указанных снапшотах, чтобы предложения опирались на реальные спецификации, а не только на сводку.
+**Модель:** Qwen3.6 — вне ростера пакета (Grok/DeepSeek/Gemini); отклонение зафиксировать в журнале диспетчеризации.
+**Прочитано:** handoff/R1_COMBINED.md @ 1ff9cfed2d884588fc36b417462e0556e8c54465; specifications/S02/DESIGN.md @ 7ea329556e20890ead11dc92ccc1a25c640b695b (v0.1 PROPOSED); specifications/S08/DESIGN.md @ 46d82862767ec3377ac4f6341ad5948227138f13 (carryover). **Не читал:** tasks/S02, tasks/S08, полные тексты S01 v0.4 / ADR-019 v0.2 (приняты как инварианты по пакету) — частичный scope. Раунд независимых предложений, не аудит; PASS не запрашивается.
+
+## S02
+
+Альтернатива «сначала семьи»: инвентаризация прав и экспозиции → 8–12 независимых правочищенных семей UGT1A1/Гильберт/билирубин → по 4–6 задач G/E/K/S на семью с чистыми контролями того же формата (~50–60 позиций); dev/sealed делится только по семьям. Эталоны: атомарные утверждения с локаторами; два независимых слепых эксперта, согласие (κ) до арбитража; инъекции — детерминированные мутации чистых пунктов, учёт отдельно от естественных ошибок. Достаточность: единица анализа — семья; парный кластерный бутстрэп; предрегистрация SESOI и единственного первичного исхода (разница B1↔B2), остальное описательно; мало кластеров — сужаем заявление до пилота, три некомпенсирующих гейта не смягчаем.
+
+Риски:
+- S02-R1 | высокий | 83/116 не верифицированы, 0 допущенных лидов | аудит прав/экспозиции до генерации, карантин семей | экспертные часы
+- S02-R2 | высокий | дефицит независимых кластеров, широкие CI | кластерный расчёт N/SESOI до scored-dev | бутстрэп-симуляция, CPU, ~0 руб.
+- S02-R3 | средний | зависимость/дрейф оценщиков | внешние двойные слепые метки, порог κ предрег | двойная разметка 20%
+- S02-R4 | средний | B3 из ошибок кандидата, неравные бюджеты | независимая заморозка evidence B3, равный протокол | аудит provenance
+
+## S08 A0
+
+Инварианты сохраняю: M0 заморожен; случайные S1/S2; изолированные C1/C2, равный бюджет; полный closed-book M0/C1/C2×S1/S2 direct/paraphrase; evaluator-only ключ ≠ B3; K1/K2; D; одна пара — описательно; фикстуры DS-A2 до scored-прогона.
+
+Альтернатива: feasibility-проба 30 мин (VRAM/RAM, 0 руб.); CPU-only fallback — SmolLM2-135M, LoRA r8; при VRAM≥6 ГБ — Qwen3-0.6B-Base. Dev-only: CPT (декларативный LM-loss) против completion-SFT, одна база, паритет processed+supervised токенов (~1–3 млн/плечо), рецептура заморожена до экзамена; лог токенов/шагов/времени. 64–128 фактов/мир; экзамен direct+2 paraphrase, детерминированный скоринг по ключу; old/unknown/false и harm отдельно от exposed-gain. Подтверждение: ≥2 независимых мира/сида, предрег SESOI/N/CI/стоп.
+
+Риски:
+- S08-R1 | высокий | SFT учит QA-формату, CPT не извлекается | формат-контроль (чужие QA того же шаблона) + K1/K2 no-info/structure | те же прогоны, дёшево
+- S08-R2 | высокий | VRAM RTX3050 неизвестна, 0 руб./0 ч | 135M CPU-fallback, лог ресурсов | dry-run 30 мин
+- S08-R3 | средний | паритет по шагам ≠ токенам | матчинг обоих счётчиков токенов | аудит логов
+- S08-R4 | средний | единица — факт; одна пара не подтверждает | кластерный бутстрэп по фактам, фикс-стоп, 2 мира | симуляция, CPU
+===== END HISTORY-1 =====
+
+===== BEGIN HISTORY-2 | FULL FILE | discussions/S08/history/R2_RESPONSES.md | blob 52a63de68fc8fbcb87d5f684e2818e589262b3ad | JS UTF-16 units 7066 =====
+# Combined R2 — actual owner-relayed responses, 2026-12-04
+Input R2 package d41c0dd281a9f784c43385e3326fe03c24a204eb; S02 R1 design 7ea329556e20890ead11dc92ccc1a25c640b695b; S08 46d82862767ec3377ac4f6341ad5948227138f13. Self-reported identities and reading scope. No audit verdict; Qwen advisory only. Original text (formatting normalized only).
+
+**Модель:** DeepSeek. **Прочитано:** R1_RESPONSES.md (Gemini, Qwen3.6, мой R1), R2_COMBINED.md, R1_COMBINED.md.
+
+### S02 — Scientific Intelligence Benchmark
+
+Не согласен с **Gemini**: N≥300 i.i.d.-единиц не решает проблему кластеризации — при 8–12 семействах эффективный размер выборки определяется числом семейств, а не задач. 15% human checks недостаточно для эталона: при редких классах ошибка разметки смещает B1/B2-сравнение. С **Qwen3.6**: 8–12 семейств — разумный минимум, но grouped bootstrap не создаёт независимость, если семьи связаны общей литературой; 20% двойной аннотации лучше, но дорого. С **ChatGPT**: отказ от числового N/κ до обоснования верен, но «family-first» без операционного критерия независимости семьи оставляет лазейку для скрытого перекрытия. Минимальное решение: 10 семейств, **100%** эталонов двумя слепыми экспертами (не 15–20%), арбитраж только при расхождении; мощность считать по семействам через SESOI на пилоте, а не по задачам.
+
+### S08 A0 — Parametric Learning
+
+Не согласен с **Gemini**: 7–8B r16 и 3% perplexity — произвольные пороги; zero-shot не доказывает приобретение знаний, а лишь отсутствие утечки. С **Qwen3.6**: 64–128 фактов и 2 мира недостаточны для оценки дисперсии; паритет processed+supervised токенов при CPT/SFT может быть недостижим из-за разного маскирования — нужно логировать оба счётчика и предрегистрировать бюджет, как у ChatGPT. С **ChatGPT**: «no fixed N/margin» делает дизайн неверифицируемым; фиксированный минимум (128 фактов, 3 независимых сида, 135M CPU fallback) практичнее. Минимальное решение: 135M CPU, 128 фактов/мир, 3 сида, CPT vs SFT с паритетом по **processed** токенам, формат-контроль через K1/K2 (чужие QA того же шаблона).
+
+Модель: Gemini | Прочитано: handoff/R1_RESPONSES.md, handoff/R2_COMBINED.md (commit d41c0dd281a9f784c43385e3326fe03c24a204eb).
+
+## S02 — Scientific Intelligence Benchmark
+
+**Критика:**
+
+* **DeepSeek (≥30 статей):** несостоятельно — одна когорта или авторская группа порождает коррелированные статьи. Единица независимости — *семейство/когорта*, а не документ.
+* **Qwen3.6 (20% двойной разметки, 8–12 семейств):** противоречит требованию 100% двойного слепого эталона; 8–12 кластеров дают широкие ДИ, что допустимо лишь как *описательный пилот*.
+* **ChatGPT (отказ от численных порогов $\kappa$ и $N$):** без предрегистрированного минимального порога согласия (например, AC1 Гвета для редких классов) и целевого SESOI невозможно отличить шум разметки от деградации модели.
+
+**Минимальное решение (S02-FIX):**
+
+1. Группировка по *независимым семьям публикаций* (единый авторский/когортный граф = 1 кластер); деление dev/sealed строго по кластерам.
+2. **100% двойная слепая разметка** scored-пула с арбитражем по атомарным утверждениям; для редких классов (ошибки) вместо $\kappa$ использовать Gwet's AC1.
+3. Мощность считать кластерным бутстрэпом по парной разнице B1 vs B2 до открытия sealed.
+
+---
+
+## S08 A0 — Parametric Learning
+
+**Критика:**
+
+* **Qwen3.6 (одновременный паритет processed и supervised токенов):** математически невозможен без искажения батчей — CPT учится на всех токенах контекста, а completion-SFT маскирует промпт.
+* **DeepSeek (отсутствие контроля шаблона):** кросс-экзамен C1/C2 × S1/S2 без валидных семантически нейтральных дистракторов (K1/K2) не отделяет запоминание фактов от выучивания синтаксиса ответа.
+* **ChatGPT (жёсткий запрет инверсий/переноса в A0):** исключение базового парафраза сводит A0 к проверке точного строкового совпадения (memorization), а не усвоения факта.
+
+**Минимальное решение (S08-FIX):**
+
+1. **Бюджет CPT vs SFT:** фиксировать паритет по *вычислительному бюджету (FLOPs / wall-clock)* и *общему числу обработанных токенов*, логируя supervised-токены как ковариату, без искусственной подгонки масок.
+2. **Контроль формата:** добавить плечо *Format-Only SFT* на валидных синтетических фактах вне S1/S2 (изолирует эффект шаблона от знания).
+3. **Повторы и железо:** минимум 3 независимых пары миров (S1_i, S2_i) на компактной модели (0.5B–1.5B, QLoRA r=8, 0 руб. на локальном GPU/CPU) с иерархическим бутстрэпом (факты внутри миров).
+
+**Модель:** Qwen3.6 (advisory; владелец явно включил в раунд).
+**Прочитано:** handoff/R1_RESPONSES.md и handoff/R2_COMBINED.md @ d41c0dd281a9f784c43385e3326fe03c24a204eb; ранее — DESIGN.md S02 @ 7ea3295…, S08 @ 46d8286…. Оговорка: тезисы Gemini «N≥300, κ≥.8, 7–8B r16» есть только в пересказе R2, не в filed-ответе R1 — критикую оба источника. Взаимная критика, не аудит; PASS не запрашивается.
+
+## S02
+
+- **C1 | Gemini:** пертурбации реальных статей не создают независимых семей (те же когорты/версии) → псевдорепликация, мощность завышена; фикс: мутации — только валидированные парные контроли внутри замороженных семей.
+- **C2 | Gemini:** LLM-судьи двух семейств не независимы (общие предобучающие корпуса, коррелированные ошибки); эталон — люди, LLM вспомогательно; 15% аудит пропускает редкие критические ошибки → 100% двойная слепая разметка критического/инъецированного среза.
+- **C3 | DeepSeek:** статья≠кластер; единица — семья (когорты/версии); ≥30 статей могут дать ~10 семей → мощность завышена; синтетическая калибровка — не эталон scored-позиций.
+- **C4 | ChatGPT «N/κ позже» + мой R1 (20% дублей):** риск вечного откладывания и пропуска редких классов; фикс: пилот 10–15 позиций ×2 разметчика (~5 ч) → κ/ICC и кластерная дисперсия → расчёт N для парного SESOI; парный B1↔B2 экономит мощность.
+
+Бюджет: ~60 позиций ×2×12 мин ≈ 24 эксперто-часа + арбитраж.
+
+## S08 A0
+
+- **C1 | Gemini:** ROME/MEMIT — прямая правка весов, обходит контракт равных бюджетов C1/C2, не A0-acquisition; 7–8B r16 (по R2) и VRAM 16–24 ГБ несовместимы с RTX3050/0 руб.; 3 прогона с одним seed не измеряют дисперсию → ≥2 независимых мира/сида.
+- **C2 | Gemini:** zero-shot-провал ≠ доказательство новизны (формат/элицитация); перплексия <3% произвольна → поведенческие old/unknown/false + предрег SESOI; инверсные вопросы — A1, не A0; 5–10 перефразов обучения рискуют пересечь экзамен-шаблоны → непересекающийся пул шаблонов, проверка disjointness.
+- **C3 | ChatGPT прав против моего R1:** двойной паритет processed+supervised токенов невозможен при разном masking → первичный бюджет processed, supervised логируем + sensitivity; bootstrap по фактам занижает неопределённость (факты вложены в мир) → уровень мира; 2 мира — описательно + sign-consistency.
+- **C4 | DeepSeek:** чувствительность к размеру S1/S2 не заменяет независимые повторы; «CPU-воспроизведение» без размера модели/бюджета — не план.
+
+Record correction: Qwen's R1-file caveat is contradicted by actual main handoff/R1_RESPONSES.md blob 70e78a11d2c222a9fec556ca6e82043e59130151: Gemini's original N≥300, κ≥.8 and 7B–8B r16 are present. No change to Qwen's original text.
+===== END HISTORY-2 =====
+
+===== BEGIN HISTORY-3 | FULL FILE | prompts/S08/history/R1_COMBINED.md | blob f0d3a20cc98c5c90dc5ff89548b97980bafc8c20 | JS UTF-16 units 4135 =====
+# Combined R1 — S02 Reviewer + S08 A0 Learning
+Queued by coordinator 2026-12-04T21:31:34Z; exact independent snapshots S02 7ea329556e20890ead11dc92ccc1a25c640b695b, S08 46d82862767ec3377ac4f6341ad5948227138f13, common accepted base 9404ee0629d665fe42cd67bd05e9ccf598f20303. One packet, separate scopes; independent proposals, not formal audit, no PASS requested. S01 v0.4 and ADR-019 v0.2 accepted, unchanged. 0 paid/dedicated compute now; actual feasibility inputs and roles missing. 
+## S02 — scientific benchmark
+Source: https://github.com/Timdudkin/Science-AI/tree/7ea329556e20890ead11dc92ccc1a25c640b695b/tasks/S02 and https://github.com/Timdudkin/Science-AI/blob/7ea329556e20890ead11dc92ccc1a25c640b695b/specifications/S02/DESIGN.md
+UGT1A1/Gilbert/bilirubin proposed; legacy 83 articles/116 examples unverified and possible exposure; 6 public metadata leads, 0 admitted, family counts/rights unknown. Narrow new rights-cleared corpus plus separate synthetic non-scored calibration and injected controls. G/E/K/S, H/R deferred, independent two raters/arbitration, group dev/sealed, B0–B3 and three noncompensating correctness/critical/coverage gates, natural/injected separate, S05/S06 joint sealed. N/SESOI/thresholds to be justified, not fixed now. Propose simplest scientifically valid approach and 2–4 material risks: rights/overlap, independent rubric/roles, sample-size/cluster uncertainty, fair baselines.
+## S08 A0 — parametric acquisition
+Source: https://github.com/Timdudkin/Science-AI/tree/46d82862767ec3377ac4f6341ad5948227138f13/tasks/S08 and https://github.com/Timdudkin/Science-AI/blob/46d82862767ec3377ac4f6341ad5948227138f13/specifications/S08/DESIGN.md
+# A0 R1 continuation — one common request, ready for coordinator only
+Not formal audit; remaining independent ideas, not a restart. Coordinator supplies exact package commit SHA, logs actual dispatch within combined daily quota. If repo inaccessible, use this self-contained summary and explicitly declare partial scope.
+S01 v0.4 and ADR-019 v0.2 accepted, immutable. Frozen M0, then independent random synthetic S1/S2; isolated C1/C2 learn only their own facts, same protocol/budget, full M0/C1/C2×S1/S2 closed-book direct/paraphrase, no retrieval/tools/hints. Independent deterministic evaluator-only key (A0 oracle-key ≠ B3 oracle evidence), contaminated key blocks. Exam Q/A/templates/keys/withheld and opposite-arm derivability forbidden; target value intentionally allowed. K1/K2 matched decoy controls, symmetric no-info/structure, old/unknown/false, D=0.5[(C1(S1)-C2(S1))+(C2(S2)-C1(S2))], exposed vs M0/K and harm separately. One pair descriptive, independent worlds/runs for confirmation, prereg SESOI/N/CI/stop. 
+RTX3050 VRAM unknown, free Colab not guaranteed, 0 RUB/0 dedicated hours now. Original ChatGPT proposal Qwen3-0.6B-Base declarative LM-loss LoRA, smaller 360M/0.5B fallback, QLoRA if needed. First anonymous partial response favours completion-SFT but supplies no matched evidence; prior disposition proposes capped dev-only CPT vs SFT same base and controls, one recipe frozen before exam, processed/supervised tokens, steps and compute logged. No weights/experiments authorized.
+Give your independent cheapest valid A0 alternative, then 2–4 material risks of this proposal: objective/format confounds, matched budget and dev choice, random assignments/controls, statistical unit/margins/stop. Cite evidence where available; distinguish mandatory invariants from proposed choices. Actual model, exact read scope/SHA or lack of access; ID | severity | evidence | alternative | test/cost. 150–300 words. Grok default; DeepSeek only if documented unavailable; Gemini targeted statistics/controls. Claude not requested now. No PASS request.
+
+## Response
+Return two separately labeled scopes S02 and S08, each 150–200 words if sufficient, exact SHA and actual reading scope or lack of access. Own independent alternative first; risks ID | severity | evidence | minimum change | test/cost. No fabricated review. Grok primary (DeepSeek if unavailable, report reason); Gemini optional targeted scientific/statistical critique. Claude not yet.
+===== END HISTORY-3 =====
+
+===== BEGIN HISTORY-4 | FULL FILE | prompts/S08/history/R2_COMBINED.md | blob c3fc82b354c5659818905cc721e3287fed1cbfee | JS UTF-16 units 2424 =====
+# Combined R2 — reciprocal critique, NOT formal design audit
+Input: exact R1 snapshots S02 7ea329556e20890ead11dc92ccc1a25c640b695b, S08 46d82862767ec3377ac4f6341ad5948227138f13; S01/ADR-019 immutable. Actual R1 reports Gemini (no repo), DeepSeek (summary), Qwen3.6 (two drafts; optional consultant outside roster). No PASS requested. Challenge each other's proposals AND ChatGPT dispositions, not merely agree.
+## S02
+Gemini N≥300, κ≥.8, 15% human checks, dynamic perturbations; DeepSeek ≥30 clusters (article=cluster); Qwen 8–12 families/~50–60 tasks, 20% double annotation, primary B1/B2 and grouped bootstrap. ChatGPT: family-first not article count; all scored references double blind + arbitration; no numerical N/κ until justified, 300 iid halfwidth not power for paired difference, 8–12 families descriptive only unless evidence; rare-class agreement and three mandatory gates, B0–B3 arms, natural/injected/clean separate, independent B3. Retractions/cutoff/n-grams not truth or proof no pretraining; perturbations only validated paired controls, frozen families. LLM judge auxiliary. Identify cheapest valid annotation/family/uncertainty plan and attack weakest assumptions.
+## S08 A0
+Gemini proposes 7–8B r16, zero-shot proves novelty, RAG ceiling, shuffle/noise, inverse questions, 3% perplexity, 3 same-seed runs. DeepSeek preserves cross exam/controls; Qwen 135M CPU or 0.6B at ≥6GB, matched CPT/SFT, 64–128 facts, ≥2 worlds. ChatGPT: no fixed model/VRAM/rank/N/margin; random S1/S2 AFTER M0 freeze, matched arms, evaluator-only key, no RAG/hints, zero-shot not proof novelty; RAG diagnostic outside scored A0 if approved; matched valid decoys, no contradictory facts unless separately justified; rule/inverse transfer A1, retention behavioral + diagnostics; distinct repeated training pairs/worlds, facts nested, not just bootstrap facts; simultaneous processed+supervised token parity may be impossible under different masking, predeclare budget and log both. 0 dedicated compute until admitted. Attack method/control/estimand/budget alternatives, not weaken S01.
+Return only changes, contradictions, best minimal fix/test, IDs, actual model/scope. 100–180 words per stream. If links inaccessible use this text and declare limited scope. No Claude now; Grok default, DeepSeek reserve only on documented unavailability; Gemini targeted; Qwen advisory only if owner explicitly wants extra. No automatic PASS. 
+
+===== END HISTORY-4 =====
+
+===== BEGIN HISTORY-5 | FULL FILE | audits/S08/history/S08_R1_COMMENTS.md | blob 53b3941d48ad08a33c6bec72337621ce4f2bf6cf | JS UTF-16 units 3453 =====
+# S08 — coordinator methodological comments on received R1 (not substitute for Learning author)
+Own Learning proposal 46d82862767ec3377ac4f6341ad5948227138f13; actual responses in handoff/R1_RESPONSES.md. Second chat must critique independently and own synthesis, no edits to Learning branch by coordinator. S01 §4/7/9 and DS-A2 unchanged.
+| ID | Disposition / rationale / verification |
+|---|---|
+| G08-01 | REJECT fixed 7–8B, r16, 4-bit, 16–24GB assumption. NEED_EVIDENCE hardware and full memory/throughput costs; smaller base candidate not predetermined. 50–100 facts only scenario. |
+| G08-02 | REJECT replacement A0 with real/closed biomedical protocols or single adapted arm. Random worlds after M0 freeze, C1/C2 matched and full matrix; no synthetic medical checkpoints in working model. Zero-shot failure does not prove novelty, chance success not leak by itself. |
+| G08-03 | ACCEPT M0 and retention/false/unknown checks. MODIFY RAG only separate diagnostic (if separately approved), never scored A0; not guaranteed ceiling. Shuffle/noise may introduce incorrect associations or different difficulty; use matched irrelevant valid facts/structure controls K1/K2 where needed, check cross-arm derivability and target exposure. |
+| G08-04 | DEFER one-hop rule/reversal transfer to A1 if goes beyond direct fact/paraphrase; inverse relation not always valid or uniquely invertible. ROME/MEMIT alternative separate future feasibility, not automatic substitute. |
+| G08-05 | MODIFY retention: perplexity may diagnose but not sole proxy for capability, MMLU-STEM optional rights/exposure verified; arbitrary 3% not approved, specify task-level harm margin and uncertainty independent of candidate. Fixed identical seed across three runs not independent repetition; use distinct registered seeds/worlds and matched pair design. |
