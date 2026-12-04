@@ -8,7 +8,7 @@ Round S01-R1: common self-contained prompt in discussions/S01/ROUND_01_PROMPT.md
 | Grok | Received (owner label Groq) | PENDING |
 | Gemini | Received targeted consultation | Not mandatory |
 | Claude | Received targeted consultation | PENDING (final review last) |
-Next: R3 reciprocal critique of ChatGPT. Three independent answers received and compared (R3-01–11, ROUND_03_COMPARISON.md). Owner asked for self-contained prompts for new chats; expanded R3 prompt in conversation retained scope/example, not byte-identical to frozen short prompt. Send common ROUND_03_RECIPROCAL.md; await all three, then evaluate and synthesize, re-review. R1/R2 v1.3 unchanged, no formal S01 PASS, RC2 frozen.
+Next: independent review of integrated R3 v1.0 (SYNTHESIS_R3_V1.md), self-contained for new chats. All reciprocal critiques received and evaluated R3-C01–09 in ROUND_03_RESOLUTION.md. R1/R2 v1.3 unchanged. Await all three responses; bounded corrections, no formal S01 PASS or implementation. RC2 frozen.
 
 R1 replies and comparison saved in discussions/S01. No final verdict, no actual scientific evaluation. Owner relay only; Gemini remains targeted consultant, Claude's preliminary input does not replace final audit.
 
@@ -27,3 +27,5 @@ v1.3 frozen: independent enriched rare-critical controls separate from natural p
 R1/R2 v1.3 review complete; thematic agreement, not whole S01 acceptance. Three correction cycles consumed; no further R1/R2 cycles unless escalated for material dispute. R3 is a distinct thematic question, not reset of formal gate budget.
 
 R3 findings: separate logical claim/result and span, uncertain cohort overlap, no unsupported conflict/confirmation, correction events vs immutable sources, bitemporal history and snapshots, new-evidence invalidation. No implementation or architecture accepted. Await reciprocal critiques.
+
+R3 synthesis: immutable raw/parsed artifacts, contextual claims/results, lazy comparison with actual versioned dependencies, query-scope/coverage guard for new evidence, versioned overlap and bitemporal history, requirement-linked minimality. No SQL/API, training or results. Peer review pending.

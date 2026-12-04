@@ -22,3 +22,5 @@ v1.2 review received; attribution provisional, two SUPPORT/SUPPORT and one SUPPO
 R1/R2 v1.3 thematic SUPPORT/SUPPORT from all four; unsigned peer attribution provisional. CLAUDE-V13-D1 low carried into future SPEC/SIB as separate natural/injected recall; v1.3 unchanged. R3 common question and independent ChatGPT proposal frozen. No S01 formal PASS, actual experiments, thresholds, resources or RC2 changes.
 
 R3 independent responses received; compared with frozen ChatGPT position, R3-01–11. Reciprocal critique request prepared with self-contained context for new chats. Expanded independent prompt in chat not byte-identical to initial shorter prompt. No formal SPEC or implementation, R1/R2 unchanged.
+
+R3 reciprocal critiques received and assessed (R3-C01–09); complete R3 v1.0 synthesis frozen for independent review. New chats supported. No accepted architecture, experiments, thresholds or RC2 changes.
