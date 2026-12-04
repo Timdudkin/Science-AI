@@ -13,3 +13,5 @@ Next: R2 reciprocal critique of ChatGPT. All independent peer proposals received
 R1 replies and comparison saved in discussions/S01. No final verdict, no actual scientific evaluation. Owner relay only; Gemini remains targeted consultant, Claude's preliminary input does not replace final audit.
 
 R1 integration: three primary noncompensating gate families, independent ground truth, explicit partial-answer/critical-fail mapping, reproducible calculation provenance, utility threshold independent of performance, separate source support/methodological validity. R2 is a thematic design discussion within S01, not S08 implementation. R2 independent answers received; reciprocal critiques pending. No frozen SPEC or formal PASS.
+
+Owner process clarification: after reciprocal critique, synthesize a versioned coherent proposal with dispositions/traceability, send identical revised proposal to each peer for independent re-evaluation, then resolve remaining defects. See discussions/S01/SYNTHESIS_REVIEW_PROTOCOL.md. R2 critique pending; after replies synthesize and review R2 and the still-unconfirmed R1 contract. Formal gate unchanged. No new candidate frozen.

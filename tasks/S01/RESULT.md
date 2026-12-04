@@ -8,3 +8,5 @@ R1: all independent proposals received; critical comparison saved (R1-01–11). 
 R1 reciprocal replies received and assessed (R1-C01–09); provisional resolution documented, no formal consensus. R2 prompt and independent ChatGPT position prepared before peer answers. No SPEC, thresholds, training, experiments or RC2 changes. R1 subject can be reopened if peers raise substantive objections.
 
 R2 independent proposals received and compared (R2-01–11); common reciprocal critique request prepared. No experiments, numeric thresholds, model selection or S08 implementation. RC2 unchanged. No final S01 verdict.
+
+Owner added explicit synthesis and re-evaluation step: versioned integrated concept must be independently reviewed by peers after reciprocal critique. R2 critique still pending; R1 integrated contract needs confirmation. Formal gate unchanged, no S01 SPEC accepted.
