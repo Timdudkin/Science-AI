@@ -1,0 +1,9 @@
+# RC2 — замороженный эксперимент
+Источник: предыдущие аудиты и локальный handoff; первичные ZIP/отчёты нужно перенести отдельно. P1 разрешён ранее по статическому аудиту; refit/sealed test не разрешены без ручных гейтов.
+- 481 кандидатов Silver: dev 358 (исторические train299+val59), calibration60, sealed test63. Grouped 5-fold OOF; 19 классов, 11 headline. Внутренние сплиты обучения/early stopping/порогов.
+- 13 конфигураций: B0, E00_title, E00_body, E01, E01_projected, E02, E03, E04, E05, E06, E07, E07_projected, E08. BiomedBERT и MedCPT заморожены; train heads. E00 и neural могут получать разные поля; не чистая абляция.
+- Seed0 все 65 фолдов; после ручного отбора финалистов seed1/2 и ensemble OOF. Freeze finalists, без искусственной квоты. Micro-P≥0.80 guardrail по pooled OOF; невалидный recall comparison помечать, paired bootstrap delta recall, macro AP/F1 и primary/secondary, evidence necessity/sufficiency/random control; пороги только согласно протоколу. Сначала отчёты и решение, затем refit/cal, затем отдельно sealed. Не добавлять новые статьи в P1.
+- Статусы из обсуждения PROMISING_SILVER/INCONCLUSIVE, TECHNICAL_FAIL, SILVER_UNDERPERFORMER, DEPLOYMENT_FAIL, GOLD_REJECT. Не заменять Gold слабой разметкой.
+- Сообщалось 34/34 тестов, проверка хэшей, 418 доступных dev/cal, 0/63 test; реальные GPU/энкодеры/обучение и Gold не подтверждены. Технический GO не качество модели.
+- Локальные пакеты ScienceAI_RC2_Local_Full.zip / ScienceAI_RC2_Local_Runner.zip: Windows Python 3.11, torch CUDA12.4, GPU check, verify input hashes, prepare, embed, train, export. Не подтверждён Windows запуск; не менять batch/CPU fallback, версии среды без отдельного run. Следующий шаг пользователя: 00_install.bat, 01_check_gpu.bat, передать лог; затем только при успехе.
+- В RC2 локальные номера BAT не равны Colab этапам. Не запускать refit/sealed случайно.
