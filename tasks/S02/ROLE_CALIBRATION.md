@@ -1,0 +1,18 @@
+# S02 — role and non-scored calibration admission checklist (draft)
+No appointments or test results. S01 §2/7/9 and ANNOTATION_GUIDE.md govern. Aim is a practical low-cost route, not a loophole for replacing independent gold with model consensus.
+| Function | Proposed availability / required evidence | Access |
+|---|---|---|
+| Owner / project developer | owner known; competency for narrow dev annotation not assessed | public material, approved dev only; no protected labels/items |
+| Dev rater A | owner possible if competency, independence/blindness and conflict conditions documented; otherwise independent external rater | open dev items, own labels only before lock |
+| Dev rater B | UNASSIGNED competent separate person, not tested component | same items; no A labels or arm identities |
+| Independent arbiter | UNASSIGNED; competence and conflict disclosure, S01-permitted overlap only if actually independent | locked labels and sources; no candidate tuning |
+| Sealed custodian / evaluator | UNASSIGNED; independent of candidate development, actual private storage and permissions; document allowed role overlaps per S01 | protected materials only authorized roles |
+| Sealed raters A/B | UNASSIGNED two independent competent raters, no developer | independently assigned protected labels, blind to each other and arms |
+| Statistician/evaluator | UNASSIGNED where applicable | approved analysis/aggregate design evidence, no unauthorized test exposure |
+LLMs may propose questions/rubrics or independently critique documentary design; their outputs alone do not satisfy two competent independent reference roles. Do not equate two chat instances with two independent human experts. Owner can identify volunteers among peers/teachers; no names/private details necessary in public repo (opaque IDs and verified competence/conflict records privately). No assumed institutional participation.
+## Non-scored calibration proposal, pending explicit roles/time admission
+Use 12 fictional open calibration items (three per G/E/K/S), balanced across known errors/clean/underdetermined cases, no clinical claims, separate from future scored families. At 12 min/item/rater, 4.8 person-hours plus arbitration/creation. Could use shorter initial 4-item orientation (~1.6 person-hours at same rate) to identify instruction problems, not measure reliable agreement. Public examples already exposed cannot be scored or used as proof of blind agreement; prepare independent fresh calibration variants with locked labels and separate answer submissions only after role/time approval. No exercise executed. 
+Record each response independently before discussing; compare answerability, atom boundaries, support classification, severity, and rationale. Record disagreement categories (ambiguity, missing context, units, effect definition, inference, evidence locator, scope), time, unresolved uncertainty. Independent arbitration and rubric version log; any substantive rubric change requires new independent calibration before freeze. Compute agreement only after actual labels, report per-class denominators and uncertainty, no arbitrary .8 threshold selected; exact criterion chosen with independent evaluator before scored-dev, not tuned to model outcomes. Calibration is not estimate of paired model effect variance. 
+## Gate decision
+If no second competent independent rater, no scored reference. If no protected custodian/raters, sealed BLOCKED even if open dev eventually approved. Continue public non-scored preparation and feasibility only; owner decision on whether realistic external roles/time can be obtained. No code/compute/training admission, no reviewer dispatch, no final design approval.
+
