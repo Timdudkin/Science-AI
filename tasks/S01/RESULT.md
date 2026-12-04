@@ -44,3 +44,5 @@ R4 v1.2 reviewed: Gemini/Grok SUPPORT, Claude/ChatGPT REVISE. Two findings asses
 R4 v1.3 thematic SUPPORT from all four; final low Claude finding accepted for integrated SPEC, no fourth cycle. All thematic rounds complete. Integrated SPEC and formal review still pending; no experiments, implementation, thresholds or RC2 changes.
 
 Integrated S01 SPEC v0.1 candidate assembled. 10/10 R and 11/11 SR row presence, closure traceability, MVP, stage constraints and future pointer reviewed statically; no formal PASS, empirical tests or owner acceptance. Grok first, ChatGPT/Grok current version, Claude last. RC2/main unchanged.
+
+Frozen candidate aaee00da8ad8555cdb264059c4057c849a4f4099, SPEC blob a73e6ab64ef1c915b47001962f239730fa7afd90. Full manifest CANDIDATE_V0_1.md. Initial independent formal review by Grok pending; no final approvals. Main unchanged; download via pinned repository if local transfer unavailable.
