@@ -1,4 +1,4 @@
-# S02 — consolidated F0 eligibility register v0.1 (2026-12-04)
+# S02 — consolidated F0 eligibility register v0.2 (2026-12-05)
 Exactly 30 existing candidate IDs, no expansion. Reconciles INVENTORY_F0.md, INVENTORY_WORKBENCH.md, FAMILY_FOLLOWUP.md with targeted new publisher/indexed checks below. This is a documentary screening register, NOT admission, independent family certification or task reference. Per-use rights for actual evaluation/export/training, full version checks, correction/retraction status and legacy exposure remain unresolved for all candidates. No additional full text retained; no protected/score/training data. 
 Rights codes: P = article-level CC BY verified on previously accessed publisher/PMC HTML; X = CC BY stated in supplied XML, publisher cross-check pending; I = attribution indexed only, version/rights check pending; R = restricted notice (some indexed only), HOLD under conservative CC BY/CC0 preference; U = unknown, HOLD. Not a legal conclusion that all factual extraction is prohibited. Scope codes CORE = directly relevant adult/GS or UGT1A1 mechanisms; ADJ = adjacent clinical/genetic study, assess applicability; SECONDARY = dependent review/consensus; CASE = individual case, no population inference. Scope classification preliminary, not authoritatively verified scientific relevance.
 | ID | Rights | Scope | Family/dependency review flag | Next |
@@ -27,13 +27,13 @@ Rights codes: P = article-level CC BY verified on previously accessed publisher/
 | C22 | X | ADJ | physiological model; simulated subjects not independent clinical participants | trace calibration/validation datasets |
 | C23 | X | SECONDARY | CVD review, constituent studies | trace dependencies, no new cohort |
 | C24 | X | SECONDARY | translational review | trace dependencies |
-| C25 | X | ADJ | Yuebei neonates, compare C27/C29 | sites/dates and samples |
-| C26 | X | CORE | expression study, Poland; actual biological sample provenance unknown | ascertain methods |
-| C27 | X | ADJ | newborn screening, affiliations only; compare C25/C29 | ascertain cohort |
+| C25 | P | ADJ | Yuebei, 56 infants Jan 2022–Jul 2024; distinct reported center | version/exposure and family |
+| C26 | P | CORE | liver tissue, ethics KB-006/06/2025; prior collection refs 34–36 | trace reused samples; no cohort independence claim |
+| C27 | X | ADJ | Haidian Beijing, 1019 screened Jul 2022–Nov 2023 (indexed Methods); possible C29 | direct license/overlap check |
 | C28 | X | CASE | drug injury differential diagnosis case | individual scope only |
-| C29 | X | ADJ | northern China seven centers; compare C25/C27 | site/enrollment list |
+| C29 | P | ADJ | seven northern China hospitals Oct 2023–May 2025; Haidian affiliation and possible C27 | site/enrollment overlap unresolved |
 | C30 | P | CORE | BiliMetHealth, Vienna 2023; same project with parent identified in FAMILY_FOLLOWUP | link project derivatives; C20 possible |
-Counts P=6, X=10, I=1, R=4, U=9. 16 article-level or XML CC BY signals, one indexed attribution signal. Not equivalent rights confidence; zero admitted, zero independently certified families. Preliminary scope counts (explicit rows, not inferred eligibility): CORE C01,02,03,04,05,07,08,09,11,16,17,20,26,30 =14; ADJ C10,12,13,14,15,22,25,27,29=9; SECONDARY C06,18,23,24=4; CASE C19,21,28=3; total 30. Only 5 core with P? C02,C03,C09,C20,C30=5; C12 adjacent; core X C26 only. This limits strong first pilot, especially after family and rights exclusion. No final N or partition.
+Counts P=9, X=7, I=1, R=4, U=9. 16 article-level or XML CC BY signals, one indexed attribution signal. Not equivalent rights confidence; zero admitted, zero independently certified families. Preliminary scope counts (explicit rows, not inferred eligibility): CORE C01,02,03,04,05,07,08,09,11,16,17,20,26,30 =14; ADJ C10,12,13,14,15,22,25,27,29=9; SECONDARY C06,18,23,24=4; CASE C19,21,28=3; total 30. Six core with P: C02,C03,C09,C20,C26,C30; C12,C25,C29 adjacent. This limits strong first pilot, especially after family and rights exclusion. No final N or partition.
 ## New evidence and limitations
 C01: Wiley full-text HTML https://onlinelibrary.wiley.com/doi/full/10.1002/mgg3.1958 and PubMed https://pubmed.ncbi.nlm.nih.gov/35426266/ identify Ruijin Hospital and 117 confirmed patients. Indexed license metadata https://openalex.org/W4223892989 and https://www.researchgate.net/publication/359974678_Genetic_testing_of_UGT1A1_in_the_diagnosis_of_Gilbert_syndrome_The_discovery_of_seven_novel_variants_in_the_Chinese_population report CC BY-NC-ND; not verified license version, no reuse approval. C09 publisher https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2023.1265268/full and earlier methods confirm Ruijin source, shared hospital alone not proof of shared subjects. Register POSSIBLE, keep from independent allocation until resolved/group conservatively.
 C04: PMC full HTML https://pmc.ncbi.nlm.nih.gov/articles/PMC11900718/ lines 105–108 (CC BY-NC-ND 4.0), Methods §2.1 (Cathay, 178/200, IRB CT-9317). C05 direct access CAPTCHA; earlier Cathay dates retained. No proof exact overlap.
@@ -45,3 +45,4 @@ Sources not opened as PDFs, indexed records/HTML only. No new systematic check o
 ## Admission decision
 A small open dev feasibility scope appears plausible but not established. Prefer direct core P/X for further independent rights/version/overlap review; do not force adjacent/secondary/case into primary cohort counts. No change to 30-record cap. Need legacy DOI/PMID list and Workbench export provenance if available, independent expert and custodian roles; no actual scoring. If source breadth insufficient, explicitly narrow claims or request scope expansion, not silently switch domain.
 
+2026-12-05: see FAMILY_FOLLOWUP_02.md for new targeted evidence and explicit limitations; no admission.
