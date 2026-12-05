@@ -16,3 +16,6 @@ Main 55c2e005da4db03e259db623f0ed5e356179e9c4 original responses and coordinator
 
 ## v0.4 correction 1/3
 Batched review findings, preserve v0.3, S01 and DS-A2, prepare independent re-review text. No repeated R1/R2, no experiment or scope expansion; coordinator-only dispatch.
+
+## v0.5 bounded correction 2/3
+Address only S08-N1–N3 and linked registers/fixtures; preserve v0.4 and S01, no new alternatives or controls removed. Segmented audit transport and handoff; no external dispatch, no execution scope expansion.

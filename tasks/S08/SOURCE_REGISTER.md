@@ -30,3 +30,6 @@ Main 55c2e005da4db03e259db623f0ed5e356179e9c4 is ahead 5/behind 0 vs accepted ba
 
 ## v0.4 input and transport
 Main df7eca7a32d7e9dfea5c969fb4ab62d05cb11838: three full review/correction/cross-review records read, exact originals archived by blob. S01 §§4,5,7,9 verbatim with §§0,1,8 context, full ADR-018/019 in text packet; source text separated from commentary. Candidate metadata separate to avoid circular hash. No new literature verification or hardware measurement; GitHub object IDs not independent cryptographic rehash. 
+
+## v0.5 sources
+Main 1a0265762dd1b2eeb238d5c33d1ca6a88c896180: exact Claude advisory 1ce9b5c3a542ff43001cdf2e93f9d7318708136c and coordinator corrections 020d6a62dff34f4dc10154444cba639ee6ddfc75 read; v0.4 review disposition and transport index read, originals preserved. 13 normative pins unchanged at observed main/branch/base. No external literature review or new empirical source. Segmented audit packet includes exact applicable S01 §§0–5,7–9 (not §§6,10), full ADR-018/019, current full texts, previous review records and diff/pins. Object metadata not independent Git rehash; slices verified losslessly. No permission change.

@@ -6,3 +6,6 @@ Read main 55c2e005da4db03e259db623f0ed5e356179e9c4, actual R1/R2 records and bot
 
 ## v0.4 documentary correction
 Variance/floor/status/multiplicity incl negative claims and S01 §5, complete per-recipe matrix, access contract, full costs/capped selection corrected. Review originals and v0.3 archived. First correction batch 1/3 on publication; no implementation/training/weights/data generation, tests/simulation/compute/protected access or spend. No PASS or executable DESIGN approval. 
+
+## v0.5 documentary correction
+N1 empirical conditional-prior ceiling, contrast/null and fact-specific gate; N2 separate measurement validity and trained-format harm; N3 screen versus variance and cost. Prior advisory and v0.4 incomplete reviews preserved. Correction 2/3 upon publication. No formal PASS, no implementation, weights/data generation, tests/simulation/compute/training/protected access/spend or external sends.
