@@ -1,0 +1,175 @@
+Candidate 4980f8eb95fa34b61d0a2bddc00933db432cfcf0; metadata head 95c4a45ec840562bbc06012e08e277cb905b5f9d. Model identity and scope self-reported. Markdown inline code delimiters normalized; actual substantive text preserved. No confirmed current Grok unavailability/appointment, no complete mandatory independent PASS. Gemini targeted consultant access failure, Qwen advisory, DeepSeek reported PASS limited to read scope.
+
+## Gemini
+**Модель:** Gemini
+
+**Кандидат (SHA):** 4980f8eb95fa34b61d0a2bddc00933db432cfcf0
+
+**Манифест (SHA):** 95c4a45ec840562bbc06012e08e277cb905b5f9d (tasks/S08/CANDIDATE_V0_3.md)
+
+### Фактически прочитанные материалы
+
+1. prompts/S08/A0_INDEPENDENT_AUDIT.md (88d4cb308585678bdafb822894f893d32c8fd162) — успешно прочитано.
+2. tasks/S08/CANDIDATE_V0_3.md (95c4a45ec840562bbc06012e08e277cb905b5f9d) — успешно прочитано.
+
+### Непрочитанные обязательные материалы (заблокированы)
+
+Прямой доступ к остальным файлам репозитория на коммите 4980f8eb95fa34b61d0a2bddc00933db432cfcf0 технически заблокирован (PERMISSION_DENIED со стороны внешнего шлюза доступа к GitHub):
+
+* specifications/S08/DESIGN.md (8a60c381ade0eb5b0b2a65d623433bfc53754a80)
+* specifications/S08/PARAMETERS.md (1de44f8c24c639cc989b3a9d6b08659cbd97ae18)
+* tasks/S08/FEASIBILITY.md (806a414840271d098ee758f3ca89340698cd1cba)
+* audits/S08/R1_R2_DISPOSITION.md (607fa9936f1c43558873ba674759a91bcd2911f6)
+* tasks/S08/REVIEW_LEDGER.md (3d9baf5d51b3690ec444e5e597afe645150ea133)
+* tasks/S08/SOURCE_REGISTER.md (76d5af340edadaff905fd7954052bb16def8036e)
+* Нормативные пины: specifications/S01/SPEC.md, decisions/ADR-018.md, decisions/ADR-019.md, а также архивы discussions/S08/history/ и audits/S08/history/.
+
+### Вердикт
+
+**INSUFFICIENT_EVIDENCE**
+
+### Обоснование и дефекты доступа
+
+* **Дефект:** AUD-SCOPE-01
+* **Серьёзность:** Critical (Блокер аудита)
+* **Расположение:** Окружение доступа к репозиторию (commit 4980f8eb95fa34b61d0a2bddc00933db432cfcf0)
+* **Аргументация:** Согласно инструкции в prompts/S08/A0_INDEPENDENT_AUDIT.md, вынесение вердикта PASS или CHANGES_REQUIRED требует полной проверки specifications/S08/DESIGN.md, PARAMETERS.md, FEASIBILITY.md, R1_R2_DISPOSITION.md, реестров и применимых разделов S01/ADR-018/ADR-019. При попытке чтения указанных артефактов инструмент получения страниц вернул ошибку PERMISSION_DENIED. В соответствии с правилом инструкции («No access -> INSUFFICIENT_EVIDENCE, state exact scope»), вынесение содержательного вердикта без чтения этих текстов недопустимо.
+* **Минимальное исправление:** Передать содержимое ключевых файлов (DESIGN.md, PARAMETERS.md, FEASIBILITY.md, R1_R2_DISPOSITION.md) напрямую в контекст запроса (единым текстовым бандлом, по аналогии с R1_COMBINED.md / R2_COMBINED.md) либо снять ограничения доступа на уровне репозитория/ссылок.
+* **Способ проверки:** Подтверждение чтения всех обязательных blob-объектов из манифеста CANDIDATE_V0_3.md с последующим проведением полного аудита по пунктам (1)–(5) задания.
+
+## Qwen3.6
+# Независимый документальный аудит S08 A0 v0.3
+
+**Модель:** Qwen3.6. **Роль по ADR-018/пакету: advisory only** — этот ответ не заменяет обязательного независимого аудитора Grok (или DeepSeek при документированной недоступности) и не является FINAL_PASS Claude.
+**Кандидат:** 4980f8eb95fa34b61d0a2bddc00933db432cfcf0; манифест прочитан @ 95c4a45ec840562bbc06012e08e277cb905b5f9d.
+**Вердикт (в прочитанном documentary scope): CHANGES_REQUIRED.** Исполняемые гейты не оценивались и не могли быть PASS; фактических результатов обучения не требовал.
+
+## Фактически прочитано
+
+При кандидате: prompts/S08/A0_INDEPENDENT_AUDIT.md, specifications/S08/DESIGN.md (полностью, §§1–9), specifications/S08/PARAMETERS.md (полностью), tasks/S08/FEASIBILITY.md, audits/S08/R1_R2_DISPOSITION.md, tasks/S08/REVIEW_LEDGER.md, SOURCE_REGISTER.md, TASK.md, RESULT.md, discussions/S08/history/R1_RESPONSES.md (blob 70e78a11…), R2_RESPONSES.md, audits/S08/history/S08_R1_COMMENTS.md, S08_R2_COMMENTS.md, decisions/ADR-018.md, ADR-019.md, specifications/S01/SPEC.md — **частично**.
+
+**Ограничения scope (честно):** (1) S01 SPEC — 166 КБ; инструмент извлечения устойчиво обрезает середину файла: §§0–3 (частично), 6–10 прочитаны, **§§4–5 дословно не получены** (4 попытки, разные URL). Применимые требования §4 сверены косвенно: строка SR04, строка S08 A0 в §9, чек-лист аудит-промпта, carryover-контракт. (2) Пины — метаданные GitHub, не криптографический пересчёт (как и заявлено автором). (3) Не читаны: handoff/S08.md, R1_RESPONSE_01.md (прежний анонимный), R1_DISPOSITION_01.md, pre-r2-архивы, history/A0_PROTOCOL.md; статьи ACL — только как заявленная мотивация, содержание не верифицировано. Полный PASS невозможен без дословной проверки §4 аудитором с полным доступом.
+
+## Оценка по пяти направлениям задания
+
+1. **Случайность/изоляция/DS-A2 — удовлетворительно.** Post-freeze назначение, sampling with replacement против квотной выводимости, disjoint namespaces, независимые RNG, аудит генератора на позиционные/частотные/морфологические подсказки, unknown≠false, роли custodian/evaluator/developer разведены, BLOCKED при недоступности (§4). Ключ ≠ B3, evaluator-only, независимый пересчёт «не тем же генератором», полный список positive/negative фикстур, OPEN без фиктивной готовности (§5) — соответствует DS-A2 ADR-019.
+2. **Матрица/контроли — удовлетворительно, с замечаниями A08-02/04.** Полная M0/C1/C2/K1/K2×S1/S2, trained decoys отдельно от no-info/structure пробов, оба K отдельно, без авто-вычитания, primary — open canonical completion на held-out paraphrase, MCQ только диагностика, stateless, old/unknown/false раздельно (§6). Корректно отклонены инверсии (A1) и «paraphrase=leakage».
+3. **CPT/SFT/бюджет — удовлетворительно.** Primary nonpadding processed tokens, лог supervised/padded/exposures/steps/FLOPs/wall/energy, запрет искажения масок, fallback «resource-matched bundles» или block, детерминированное правило выбора с cost-tie, one-recipe scope без сравнительного claim (§3). Арифметика FEASIBILITY проверена пересчётом: 122 880/плечо, 491 520/пара, 1 474 560 на 3 пары; 2.73/1.37/0.68 ч и 8.19/4.10/2.05 ч при 50/100/200 tok/s; GB-оценки и AdamW 7.2–10.8 ГБ — **все совпадают**. Заявок «4/6 ГБ достаточно» нет — соответствует R09.
+4. **Статистика — сильная сторона, с замечаниями A08-01/03.** D/G/E/U раздельно, positive D недостаточен, некомпенсирующие гейты, SESOI≠MDE, единица — независимая пара миров/прогонов, одна пара описательно, 2–3 не гарантия, запрет fact-bootstrap как независимости, BLOCKED/INCONCLUSIVE при недостаточной точности (§7). Псевдорепликация исключена.
+5. **Ресурсы/SR12/rollback — удовлетворительно.** 0 руб./0 ч, staged F0→pre-dev→pre-sealed, train-ineligible canaries/derivatives + lineage-проверка до обучения, adapter-off rollback с numerical tolerance, отдельный implementation-аудит, узкое merge-исключение ADR-019 **не заявлено** (манифест честно фиксирует отсутствие env/data-манифестов). G0-HW/ROLE/BUDGET UNKNOWN — корректно staged blockers, не дефекты; при единственном владельце независимые custodian/evaluator — доминирующий практический блокер.
+
+## Дефекты
+
+**A08-01 | MAJOR | DESIGN §7; PARAMETERS «Pair count»**
+Аргумент: источник дисперсии назван («dev/pilot variance»), но не операционализирован: не заданы минимальное число независимых пар для оценки межпарной дисперсии (одна доступная пара даёт ≤1 df) и fallback при нехватке бюджета. Без этого precision/coverage-симуляция для confirm-N не обоснуема, а pre-sealed гейт рискует произвольным N или вечным откладыванием. Это пробел правила, не требование чисел сейчас.
+Минимальное исправление: предрегистрировать протокол оценки дисперсии (минимум независимых dev/pilot пар либо консервативная верхняя граница + sensitivity-диапазон) и обязать статистика использовать его в симуляции.
+Проверка: документально — в DESIGN/PARAMETERS указан источник, df/допущения и sensitivity; протокол симуляции ссылается на них; числовое N по-прежнему не фиксируется.
+
+**A08-02 | MAJOR | DESIGN §8 (stop/status), §6; PARAMETERS «Exam», «Harm/validity»**
+Аргумент: primary — открытая каноническая completion у base-модели 0.6B; format/elicitation floor предсказуем. Таксономия «valid evidence missing effect → FAIL» позволяет квалифицировать измерительный floor (все плечи ≈0, высокая доля invalid) как научный null — ложный FAIL основного estimand. Критерий интерпретируемости экзамена и маршрутизация floor не заданы.
+Минимальное исправление: добавить предрегистрируемый минимальный порог format-validity/positive-control в том же формате и явное правило: floor/invalid-dominant → INCONCLUSIVE или repair до нового независимого экзамена, не FAIL-null; зафиксировать в PARAMETERS до scored-dev.
+Проверка: документальные фикстуры-сценарии (all-invalid; валидный формат при нулевых эффектах; shortcut) маршрутизируются в различные корректные статусы; критерий заморожен pre-dev.
+
+**A08-03 | MINOR | DESIGN §7, правило решения**
+Аргумент: пересечение необходимых гейтов — по сути intersection–union test; текст не объясняет, что для конъюнктивной альтернативы уровень α сохраняется без поправки, а множественность нужна только для отдельных/дополнительных claims. Риск ошибочной Bonferroni-коррекции или ложного family-wise заявления будущим статистиком.
+Исправление: одно предложение с обоснованием IUT. Проверка: подпись статистика, без числовых изменений.
+
+**A08-04 | MINOR | DESIGN §6 таблица vs §3**
+Аргумент: §3 требует K-плечи для каждой рецептуры и полную матрицу per recipe, но таблица §6 показывает одни K1/K2 — рецептурное измерение неявно; проверка «missing cell fails» может быть применена к неполному тензору.
+Исправление: пометить матрицу как per-recipe и определить приёмочный тензор recipe×model×world×probe. Проверка: схема матрицы + completeness-фикстура.
+
+## Трассировка R1/R2 и исправление записи
+
+Все ID архивных комментариев и ответов прослежены: R1-01…11 + GPT-R1-12/13 → G08-01…05, D08-01, Q08-01…03, COORD-01…03, SELF-01…03, DS-A2; R2-пункты Gemini/DeepSeek/Qwen → G08-R2-budget/claims, D08-R2-novelty/size/method, Q08-R2-editing/source. Пропусков не обнаружено; dispositions не выдают предложения за approvals.
+**Верифицировано:** blob 70e78a11… действительно содержит исходные Gemini N≥300, κ≥0.8, 7–8B r16, 16–24 ГБ. Коррекция Q08-R2-source обоснована; моя оговорка в R2 была артефактом усечения извлечения, а не отсутствием текста — снимаю её. Исходный текст Qwen не переписан — корректно.
+
+## Вердикт
+
+**CHANGES_REQUIRED** (documentary scope): A08-01/02 — существенные пробелы правил, исправимые документально без изобретения чисел; A08-03/04 — уточнения. UNKNOWN-входы (hardware, роли, права, бюджет, N, margins) — намеренно staged, дефектами не считаются и результатов обучения не требуют. Для PASS необходимы: исправления, дословная проверка S01 §4, полный scope обязательного аудитора Grok/DeepSeek на той же версии, затем ChatGPT PASS и Claude FINAL_PASS; данный ответ Qwen — advisory и голосом не является.
+
+## DeepSeek
+**Модель:** DeepSeek (независимый аудитор).
+**SHA кандидата:** 4980f8eb95fa34b61d0a2bddc00933db432cfcf0.
+**Фактически прочитанные материалы:** prompts/S08/A0_INDEPENDENT_AUDIT.md (L0–32), tasks/S08/CANDIDATE_V0_3.md (L0–35), specifications/S08/DESIGN.md (L0–256), specifications/S08/PARAMETERS.md (L0–73), tasks/S08/FEASIBILITY.md (L0–57), audits/S08/R1_R2_DISPOSITION.md (L0–126).
+
+## Вердикт: **PASS (documentary scope only)**
+
+Дизайн S08 A0 v0.3 научно состоятелен в рамках документального пред-проекта, содержит полную матрицу плеч, изолированный оракул, контроль запоминания формата и план статистической оценки. Материальных дефектов дизайна не выявлено; отсутствие эмпирических результатов и точных числовых порогов является намеренно поэтапным, а не пробелом.
+
+### Незначительные замечания (не блокируют PASS)
+
+| ID | Серьёзность | Расположение | Аргументация | Минимальное исправление | Способ проверки |
+|---|---|---|---|---|---|
+| A0-01 | MINOR | DESIGN.md L155–L156 | K1/K2 названы «required in THIS proposed recipe», но не универсальным правилом S01. Это допустимо, но формулировка может быть прочитана как ослабление контроля. | Явно указать, что K1/K2 обязательны для любого сравнения CPT/SFT в A0, а не только для текущего черновика. | Сверка с R1_R2_DISPOSITION.md D08-01. |
+| A0-02 | MINOR | PARAMETERS.md L48–L49 | Точное N для подтверждения не зафиксировано; для документального этапа это приемлемо, но создаёт риск неопределённости при переходе к pre-sealed. | Добавить в план предварительной регистрации требование симуляций мощности **до** любого защищённого запуска. | Проверка наличия симуляций в будущем pre-dev пакете. |
+| A0-03 | MINOR | FEASIBILITY.md L25–L40 | Оценки памяти/времени иллюстративны и не измерены; бюджет 0 RUB/0 GPU-часов означает, что инженерная осуществимость пока не подтверждена. | Зафиксировать в PARAMETERS.md явный триггер: любой переход к pre-dev требует измеренного профиля оборудования. | Аудит pre-dev admission-документа. |
+
+### Полнота учёта R1/R2
+
+Все 13 ID из R1_R2_DISPOSITION.md прослежены:
+- **G08-01** (7–8B) → отклонено, DESIGN.md L25–L32;
+- **G08-02** (реальный корпус) → отклонено, DESIGN.md L83–L84;
+- **G08-03** (формат) → принято с модификацией, DESIGN.md L155–L160;
+- **G08-04** (парафразы) → принято, DESIGN.md L169–L170;
+- **G08-05** (3% перплексии) → отклонено, DESIGN.md L177–L180;
+- **D08-01** (контракт/оракул) → принято, DESIGN.md L134–L150;
+- **D08-R2-size** (135M/128/3 seeds) → модифицировано, PARAMETERS.md L10–L11;
+- **Q08-02** (processed vs supervised) → принято, DESIGN.md L52–L60;
+- **Q08-03** (два мира) → модифицировано, DESIGN.md L204–L205;
+- **COORD-01/02/03** → интегрированы, PARAMETERS.md L56–L60, DESIGN.md L162–L166.
+
+Голосование большинством не применялось; все замечания разрешены автором с обоснованием.
+
+**Итог:** дизайн готов к следующему этапу (pre-dev admission) без пересмотра документального проекта.
+===== END HISTORY-11 =====
+
+===== BEGIN HISTORY-12 | FULL FILE | audits/S08/history/S08_V0_4_CORRECTIONS.md | blob b9f928df1d181f03d6865cf332b4365210e0c4c2 | JS UTF-16 units 6866 =====
+# S08 v0.3 — coordinator batched disposition for next candidate
+2026-12-04; exact reviewed candidate 4980f8eb95fa34b61d0a2bddc00933db432cfcf0, metadata 95c4a45ec840562bbc06012e08e277cb905b5f9d. Read back exact DESIGN §§3–9, PARAMETERS, earlier cross-review, ADR-018; applicable S01 §4/7/9 from preceding cross-review. Actual external replies handoff/S08_V0_3_AUDIT_RESPONSES.md. Coordinator verdict CHANGES_REQUIRED (documentary pre-design only), no empirical or executable gate. Not voting; preserve all original verdicts.
+## Review status / transport
+Gemini AUD-SCOPE-01 ACCEPT as access issue, not scientific defect; no PASS, optional consultant need not repeat. Qwen CHANGES_REQUIRED advisory, explicitly incomplete S01 §§4–5; merits considered individually. DeepSeek PASS as stated for limited scope, not full mandatory PASS: list omits normative S01/ADR-018/019, ledger, source register and historical originals required by prompt; 13-ID claim covers only subset/trace groups. Grok current unavailability and reserve appointment still unconfirmed. Do not upgrade or transfer PASS; obtain exact scope and designation before next mandatory verdict. For next version prepare one self-contained permitted text bundle incl exact full DESIGN/PARAMETERS/FEASIBILITY/dispositions/ledger/source register and relevant S01 sections verbatim (§§4/7/9 and applicable §5), ADR-018/019, prior relevant review history, full pin manifest with actual SHA, change diff and all open IDs. Separate source bytes from commentary; no private keys/data, no public permissions change. Reviewer must state actual read scope; excerpts not full-file audit. Do not send additional requests until quota verified.
+## Dispositions
+- A08-01 (MAJOR) ACCEPT/MODIFY: one pair yields 0 df for between-pair variance, n-1 df generally under iid pair assumptions. Before confirmation register eligible independent dev variance sample, minimum/precision criteria and df; conservative bounded contrast range or justified external variance upper scenario plus sensitivity if dev insufficient, never pretend a variance estimate from one pair. Specify method/assumptions and prospective CI coverage/power or precision; independent statistician signs. No posthoc selection of protected pilot data to tune candidate: permitted aggregate-only planning if explicitly preregistered and approved, fresh confirm worlds, no feedback or hidden reuse; otherwise use dev or conservative bound. If infeasible -> descriptive-only or BLOCKED, not arbitrary N. Fixture n=1 rejects sample variance; small n cannot establish confirmation; conservative scenario too costly -> block. No numeric margins invented.
+- A08-02 (MAJOR) ACCEPT/MODIFY, combine C08-03: predeclare interpretability/format-validity floor and non-protected positive-control task with same response interface/parser and decoding, known independent labels; context-given diagnostic separate dev only, never feed sealed facts or key. Distinguish valid wrong answers from parse failures; no posthoc removal of invalid or M0 misses. Before scored-dev freeze thresholds/routing. All-invalid/floor -> measurement failure, BLOCKED before or INCONCLUSIVE after otherwise valid run, repair and new independent evaluation; technical invariant violation FAIL/INVALIDATED as appropriate. Valid and precise evidence excluding useful effect -> FAIL efficacy; interval straddling SESOI or harm threshold -> INCONCLUSIVE; no positive claim even if one descriptive pair has favorable point estimates. Clearly harmful candidate -> reject/rollback. Shortcut -> repair, invalidate if leak. Fixtures for all-invalid, known-format control fails, valid null with adequate precision, uncertain null, D inflated by opposite-arm collapse, K-only gain, leak. Do not confuse model failure to recall with measurement failure automatically; no switch to easier format after sealed.
+- A08-03 (MINOR) ACCEPT/MODIFY: for single prereg conjunctive claim all necessary component nulls must be rejected at their valid level alpha; IUT controls type I for conjunction without blanket Bonferroni across mandatory components, no independence needed. Individual/alternative claims, selection across recipes/worlds/analyses, repeated looks and family budget still governed by prereg multiplicity/§5, simultaneous intervals not implied. Independent statistician validates scope and actual component error rates. No relaxation S01 §5.
+- A08-04 (MINOR) ACCEPT: label per-recipe (and independent pair/run) matrix; specify required applicable recipe×pair×model×world×probe/task family combinations with explicit N/A list (not silent missing, no dummy data), distinct old/neutral/control strata; shared identical frozen M0 evaluation permitted only if same protocol and logged; no double-counted independent replicate. Fixture missing CPT K2 or SFT cross exam or mandatory probe blocks; legitimate N/A not missing.
+- DeepSeek A0-01 MODIFY: clarify K1/K2 mandatory for every recipe in CURRENT proposed comparison, and single selected recipe A0 in this design. Do not elevate to universal unconditional S01 requirement: S01 requires trained matched controls when material shortcut otherwise not excluded; preserve normative wording and no silent reduction.
+- DeepSeek A0-02 MODIFY: prospective justified power/precision/coverage plan before protected confirm, exact descriptive plan before any protected pilot; confirmatory simulation as needed, not demand power for N=1 descriptive smoke; actual simulations only authorized, not documentary execution. Pre-dev freeze method, margins, budget/selection; pre-sealed exact N/analysis with evidence. Link A08-01.
+- DeepSeek A0-03 ACCEPT clarification: actual measured representative profile/full matrix budget required before scored-dev admission, already stated in v0.3; explicit cross-reference in PARAMETERS and stage check. No compute authorized.
+- C08-01..04 from handoff/S08_V0_3_CROSS_REVIEW.md: retain all; full cost and cap, artifact-level role matrix distinguishing legitimately assigned facts vs private key/other arms, explicit denominator/status/interpretability, bounded selection; combine rather than duplicate. 
+## Author instructions
+Learning author critically evaluates each ID, records reasoned acceptance/modification/rejection and evidence/test, batches substantive edits as v0.4 with preserved v0.3 history and new pinned manifest; first substantive post-integrated correction cycle 1/3 WHEN actually made, currently 0/3. No change to accepted architecture, no implementation, no new model/data/budget authorization. Prepare exact readable packet for mandatory independent re-review, not another alternatives round; coordinator reviews same version, then Claude only after valid same-version PASSs and applicable formal gate readiness. Do not call v0.4 PASS automatically or open protected access. Send handoff and SHA to coordinator.
+===== END HISTORY-12 =====
+
+===== BEGIN HISTORY-13 | FULL FILE | audits/S08/history/S08_V0_3_CROSS_REVIEW.md | blob f9d519eb1a812d2d66b3bf57e97ad684dca22af5 | JS UTF-16 units 5301 =====
+# S08 A0 v0.3 — coordinator cross-review
+2026-12-04. Exact candidate 4980f8eb95fa34b61d0a2bddc00933db432cfcf0, tree 12295c09583893f4e9e7e0f59eda7b14f6b062a4; metadata head 95c4a45ec840562bbc06012e08e277cb905b5f9d, tree 6584e7713c4c8255868eb526689246adf3338884; common base 9404ee0629d665fe42cd67bd05e9ccf598f20303; observed main 55c2e005da4db03e259db623f0ed5e356179e9c4.
+Verdict: READY_FOR_INDEPENDENT_CRITIQUE (coordinator documentary assessment only). No formal Gate 1 DESIGN PASS or approval of execution. No material S01 architecture deviation found in reviewed scope. Do not treat as a substitute for independent Grok/DeepSeek or Claude final.
+## Checked
+Read DESIGN and PARAMETERS in full, FEASIBILITY resource/stage sections, R1_R2_DISPOSITION (retrieved across calls), TASK, RESULT, SOURCE_REGISTER, current REVIEW_LEDGER and audit prompt; applicable S01 §4 and §9 excerpts and task protocol, previous collective inputs/decisions in coordinator context. Not a line-by-line audit of every historical file or the full S01, not an independent literature review. GitHub tree identifiers verified: 55 manifest rows incl 7 duplicate archive pins, 48 unique paths, all match at candidate. At metadata head only handoff/S08.md differs among pinned paths; manifest added; no deletions. All 13 common normative pins match candidate and main. Compare accepted base→metadata head has no out-of-scope paths. GitHub object metadata, not local cryptographic rehash. No tests, hardware measurement, download or training. 
+## Findings for next candidate / executable DESIGN (carryovers; not changes to frozen candidate)
+C08-01 [material execution prerequisite, not documentary blocker] DESIGN §§3/8, PARAMETERS: bound initial dev comparison and later full A0 separately. Even illustrative 491,520 tokens per pair implies 1,474,560 for two method dev pairs + one descriptive pair; at hypothetical 100 tokens/s ~4.10 train-only hours before confirmation and all overhead. Need actual representative measured full costs, accepted max attempts and total device-hours before authorization. Keep 135M technical fallback separate from scientific capacity; if two recipes cannot fit, explicitly review one-recipe descriptive scope, no comparative claim. Fixture: entire declared matrix and control/evaluation/retry budget sum within approved cap; over-cap blocks. Do not start smoke while dedicated budget zero.
+C08-02 [clarification before scored] DESIGN §§4–6: separate roles and define concrete permissions at artifact/process level. A trainer necessarily sees assigned target mapping, which overlaps evaluator key semantically; prohibit access to key artifact, protected questions/templates, control/other-arm facts and exam feedback, not the legitimate assigned mapping. Shared candidate developer may write code but cannot inspect protected training packages or outputs enabling cross-arm leakage; specify custodian staging, per-arm service accounts/sandboxes/caches and export policy, separation of scorer and trainer. Already broadly covered, need executable role matrix + positive own-fact fixture and negative opposite-arm/key/feedback access tests. No claim current roles available.
+C08-03 [clarification before scored] DESIGN §§6–8, PARAMETERS: prereg explicit denominator/weights for held-out paraphrase primary, fixed decoding and invalid/refusal scoring, paired per-world estimands for D/G/E/U, format-only and no-info/structure contrasts and bound; freeze separate acceptance decisions for descriptive pilot and confirmation. "valid evidence missing effect FAIL" only if prespecified valid decision actually demonstrates unacceptable performance or excludes required benefit; if interval straddles SESOI or harm limit, INCONCLUSIVE for confirmation, no accept. One pair cannot pass sustained acquisition even if point gates look favorable. Fixture: high D generated by opposite-arm collapse, low D with uncertain interval, and format gain in K alone do not pass acquisition; insufficient precision vs clear failure distinguished. Existing text includes uncertainty/noncompensation, no new S01 requirement.
+C08-04 [practical carryover] selection must be bounded and auditable: choose fixed candidate ordering, exact fail/fit criteria and recipe/tie-break only before authorized trials; declare scientific floor without post hoc selecting sealed M0 failures. All eligible/failed attempts retained. Parameter register already addresses the stage; no actual choices fixed yet.
+## Disposition
+Retains fresh random worlds after M0 freeze, target exposure permitted, complete M0/C1/C2 and proposed K1/K2, evaluator-only oracle DS-A2, separate structure/no-info probes, D+exposed gains/harm, world/run-level replication and rollback. R1/R2 author critique sufficiently traceable to proceed with independent documentary review of frozen v0.3, not reopen conceptual round. Candidate must remain unchanged until independent remarks collected; Learning author owns batched disposition and next version. Missing actual hardware, role/rights manifests, resources and numerical preregistration remain execution blockers. Formal correction count remains 0/3 pending first batched correction. No final Claude now; active Grok default, DeepSeek only documented unavailability. No external send performed by coordinator.
+===== END HISTORY-13 =====
+
+===== BEGIN HISTORY-14 | FULL FILE | tasks/S08/CANDIDATE_V0_3.md | blob 6a61cd3f8e4c3c2455f350dc60700f308aed451e | JS UTF-16 units 5293 =====
+# S08 A0 pre-DESIGN v0.3 — frozen documentary critique candidate
+Candidate 4980f8eb95fa34b61d0a2bddc00933db432cfcf0
+Tree 12295c09583893f4e9e7e0f59eda7b14f6b062a4
+Common base 9404ee0629d665fe42cd67bd05e9ccf598f20303
+Previous S08 46d82862767ec3377ac4f6341ad5948227138f13
+Coordination source 55c2e005da4db03e259db623f0ed5e356179e9c4
+Scope: integrated documentary pre-design only; not accepted DESIGN/implementation/scored/protected readiness. All paths below pinned at candidate; no implicit metadata exclusions. Follow-up metadata changes only handoff/S08.md and addition of this manifest, no substantive edits. Future exact role/data/model/env manifests absent, no narrow ADR-019 merge exception claimed. No tests or external verdict. GitHub object IDs, not independent cryptographic recalculation.
+## S08 candidate blobs
+607fa9936f1c43558873ba674759a91bcd2911f6  audits/S08/R1_R2_DISPOSITION.md
+eb28ea7048ccc9d22c4ce9613cd701111f89ff84  audits/S08/history/R1_DISPOSITION_01.md
+53b3941d48ad08a33c6bec72337621ce4f2bf6cf  audits/S08/history/S08_R1_COMMENTS.md
+2f7ff16024d09ad474447611886f757c23663437  audits/S08/history/S08_R2_COMMENTS.md
+70e78a11d2c222a9fec556ca6e82043e59130151  discussions/S08/history/R1_RESPONSES.md
+68ad65762321bf666d573f01931ad21e36a8e2b2  discussions/S08/history/R1_RESPONSE_01.md
+52a63de68fc8fbcb87d5f684e2818e589262b3ad  discussions/S08/history/R2_RESPONSES.md
+b82e2d0a17bcbeb513792347a2ef69eb5fad1ceb  handoff/S08.md
